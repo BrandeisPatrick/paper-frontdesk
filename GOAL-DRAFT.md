@@ -1,8 +1,21 @@
 # Goal (DRAFT, not approved, not locked)
 
-Written 27 Dec 2026 from Pat's first message. It becomes GOAL.md only after Pat approves it in their own words. After that only Pat changes it.
+Written 27 Dec 2026 from Pat's messages. It becomes GOAL.md only after Pat approves it in their own words. After that only Pat changes it.
 
-## Aim
+## The goal in two sentences (proposed by Claude, for Pat to approve)
+Write a review paper for business readers that maps every published design of a front-desk AI agent we can find, and says for each what has been measured about false answers, about the same answer again (also when the question is reworded) and about passing to a person, and says plainly where nothing has been measured. Where the papers leave this open, test six designs and the usual company mix ourselves, by typed chat, on five made-up desks: Medicare, engineering, banking, online shopping, hotels.
+
+What this can and cannot give: it compares designs over all five desks together. It does not name a winner for one industry, and it speaks about short handbooks. Toolkits (LangGraph, OpenAI Agents SDK, CrewAI, Parlant) are a side question: do they change anything when the design is the same?
+
+A first yes covers this goal, the full review (about 2 hours of Pat's time, whenever the draft is there) and the first stage of the test: at most $20 and about 70 minutes, to see if the test works. The rest (at most $165, about 3 hours) needs a second yes. "Review only" is possible: no test, at most $5.
+
+## Changed by Pat on 27 Dec 2026
+
+What the last two change: the review is organized by the designs (architectures) that have been proposed for front-desk agents, toolkits come second, and it must look at all papers, not a selection.
+
+First change: the paper type is a review paper. Our own test is proposed as one section of evidence in it (Pat has not confirmed that part). The test covers five industries, picked by Claude: Medicare and engineering (both named by Pat), banking, online shopping, hotels. The review covers other industries in one table of published work.
+
+## Pat's first aim (27 Dec 2026, first message; the words above come first where they differ)
 A dated report for business readers on AI agents for the front desk: help centers, reception, customer support and similar desks.
 It compares the agent frameworks a business could build such an agent with, and measures two things:
 
@@ -10,7 +23,7 @@ It compares the agent frameworks a business could build such an agent with, and 
 2. Deterministic answers: how often it gives the same answer when the same question comes again, also when it is asked in other words.
 
 ## What the reader must know at the end
-Which framework to choose for which desk, what goes wrong and how often, what it costs, and when a person must take over. Every number carries its date.
+First message: "which framework to choose for which desk, what goes wrong and how often, what it costs, and when a person must take over". Proposed now: which DESIGN says fewer false things and stays the same, what goes wrong and how often, what it costs, when a person must take over; no verdict for a single industry. Every number carries its date.
 
 ## Audience
 Business: a manager deciding whether to pay for this, and the person who must build and run the desk. Low novelty is no fault. Method and numbers must be sound.

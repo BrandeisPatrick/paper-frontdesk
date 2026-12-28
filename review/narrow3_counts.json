@@ -1,0 +1,15 @@
+{
+ "dropped: nothing that answers": 259,
+ "dropped: no language model": 364,
+ "dropped: no industry word": 39,
+ "dropped: no abstract": 145,
+ "dropped: no design or test word": 84,
+ "dropped: answering named only once, in passing": 151,
+ "left": 195,
+ "by": {
+  "medicare": 42,
+  "engineering": 34,
+  "hotel": 36,
+  "banking": 83
+ }
+}

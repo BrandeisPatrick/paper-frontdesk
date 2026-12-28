@@ -1,0 +1,13 @@
+# Brief for helpers, round 3: DESIGNS of front-desk agents (27 Dec 2026, evening New York time)
+
+Read notes/00-brief-2.md first: its rules hold (primary sources, exact numbers with sample size, model, version, date and link; vendor claims marked; nothing from memory unless marked UNVERIFIED; no AI calls, no accounts, no uploads; no real help line; simple English).
+
+The question: which existing designs does the review cover? Meant is the architecture of a front-desk agent (help center, reception, customer support), not the toolkit it is written in. The review paper will be organized as a MAP OF DESIGNS. Our two measures: (1) invented facts, (2) the same answer again, also when reworded. A third: passing to a person at the right time.
+
+First sketch of design families (test it, change it, add to it):
+A one prompt with the whole handbook; B look up first, then answer (search, knowledge graph); C approved answers only (question matching, intents, templates, the model picks and does not write); D fixed flow (written procedure as a graph or state machine, the program leads); E router with specialists, or supervisor with helpers; F checker before sending (guard, verification against the source, policy sub-agent); G rules chosen for each turn (only the matching rules are shown, reasoning checklists); H several answers, then vote or pick; I hand over when unsure (confidence, abstaining); J rules as program code around the tools.
+
+For EVERY design you report, give one row: name; family; who proposed it and whether they sell it; date and version; link; how it works in two sentences; what it was tested on (data set, number of tasks, model); compared with what; exact result; did they measure invented facts? repeated or reworded answers? hand-over?; extra model calls, cost or delay if reported; code open or not, licence; what it leaves open; how you read it (full, part, abstract only).
+Then: what the evidence says about the family as a whole, results that contradict each other, and which design is most worth testing on five made-up desks (Medicare advice, engineering office, bank, web shop, hotel; questions answered by text, look-ups in a list, hand-over; no bookings or refunds) and how to build a fair, small version of it.
+Search well beyond the leads you get: papers from 2024 to December 2026, forward and backward citations of the main ones, engineering blogs, conference industry tracks (ACL, EMNLP, NAACL, KDD, SIGIR, WWW, CIKM), patents only if nothing else exists.
+At most about 25 minutes; save early. Return at most 30 lines: the findings that change the plan, best evidence first.

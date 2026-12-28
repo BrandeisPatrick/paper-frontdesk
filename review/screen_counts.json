@@ -1,0 +1,32 @@
+{
+ "counts": {
+  "design": 347,
+  "out": 610,
+  "design0": 144,
+  "test": 70,
+  "review": 34
+ },
+ "out": {
+  "people": 40,
+  "other": 306,
+  "noagent": 162,
+  "unclear": 28,
+  "opinion": 60,
+  "dup": 6,
+  "nolm": 8
+ },
+ "families": {
+  "B": 256,
+  "E": 68,
+  "T": 113,
+  "A": 51,
+  "I": 64,
+  "G": 12,
+  "C": 35,
+  "X": 77,
+  "D": 44,
+  "F": 55,
+  "H": 4,
+  "J": 20
+ }
+}

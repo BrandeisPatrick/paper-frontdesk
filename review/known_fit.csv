@@ -118,3 +118,4 @@
 "2509.02563","out","other","","","",""
 "2603.21172","out","other","","","",""
 "2401.08772","design","","I; F","it","none","Stays silent when a message is off topic or the answer looks unsure; refuses off-topic messages with 99% precision and 92% recall"
+"yanxiaozhi-2026","design","","B","education","facts","Built on Dify; full workflow scored 0.747 on correctness, 0.062 more than a simple look-up (200 test questions, three runs, AI judge checked by two people)"

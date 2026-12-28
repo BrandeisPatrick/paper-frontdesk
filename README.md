@@ -1,17 +1,31 @@
-# AI agents for the front desk: a review, a test of five published frameworks, and a new one proposed
+# AI agents for the front desk: a review, a test of five open frameworks, and a new one proposed
 
-Plan and working material for a review paper for business readers. It maps the published designs of customer service, reception and help desk agents, plans a test of five published frameworks (Parlant, MICA, Genie Worksheets, Marcel, HuixiangDou) beside one plain prompt, and ends with a proposal of its own. Two questions:
+> **Status, 28 December 2026: plan only. Do not launch.** The owner likes the plan and has said not to start yet. Nothing has been run, rented or paid for. See [PROGRESS.md](PROGRESS.md).
 
-1. how often the agent tells a customer something that is not true or not in the company's information;
-2. how often it gives the same answer when the same question comes again, also in other words.
+A paper for business readers about AI agents that answer customers: service desks, reception, help desks. It asks two things:
 
-**Status, 27 December 2026: plan stage. Nothing has been tested yet, and the plan is a draft that is not approved.**
+1. How often does the agent tell a customer something that is not true or not in the company's information?
+2. Does it give the same answer when the same question comes again in other words?
 
-- `plan/index.html`: the plan (open it in a browser)
-- `GOAL-DRAFT.md`: the goal, not approved yet
+It has three parts: a review of all papers we can find, a test of five open frameworks beside one plain prompt, and a framework of our own that is tested once on locked questions.
+
+## Start here
+
+| If you want to | Read |
+|---|---|
+| Pick up the work, as a person or an AI agent | [AGENTS.md](AGENTS.md): rules, what is allowed now, first steps |
+| Know what is done and what comes next | [PROGRESS.md](PROGRESS.md) |
+| Know what we do and why | [PLAN.md](PLAN.md), two minutes |
+| Build it | [DESIGN.md](DESIGN.md): parts, data formats, set-up of each framework, scoring, stop rules, order of work |
+| See the whole plan with sources and all papers | `plan/index.html`, open it in a browser |
+| Read the goal and the owner's own words | [GOAL-DRAFT.md](GOAL-DRAFT.md), not locked yet |
+
+## Folders
+
+- `plan/`: the full plan page
 - `notes/`: what existing work says, with sources, dates and what was not checked
-- `review/`: how papers were searched and screened: search words, rules, counts and every decision with its link (no abstracts)
-- `stats/`: sample size, verdict and cost calculations (no AI calls)
+- `review/`: how papers were searched and screened: search words, rules, counts, and every decision with its link (no abstracts)
+- `stats/`: calculations of sample size, chances and cost (no AI calls)
 
 The test questions and their answers stay hidden until the test is over, so that no model can learn them.
-The work is done with Claude, an AI model made by Anthropic. Vendors' claims are marked as claims.
+The work is done with Claude, an AI model made by Anthropic. Claims by vendors are marked as claims.

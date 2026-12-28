@@ -50,4 +50,4 @@ Tables in `work/review/` come from raw data in the private data set, folder `wor
 
 ## Git
 
-One branch, the default one. You may push corrections to it without asking. Small commits that say what changed. Look at the diff for private things before every push. Never rewrite the history, delete notes, open a pull request or push to another branch without Pat's yes. No folders inside the folders, except under `work/`. Older log lines name old places: `notes/` and `paper/sources/` are now `paper/`; `stats/` and `review/` are in `work/`; `plan/archive/` (version 9) is only in the history.
+One branch, `main`. You may push corrections to it without asking. Small commits that say what changed. Look at the diff for private things before every push. Never rewrite the history, delete notes, open a pull request or push to another branch without Pat's yes. No folders inside the folders, except under `work/`. Older log lines name old places: `notes/` and `paper/sources/` are now `paper/`; `stats/` and `review/` are in `work/`; `plan/archive/` (version 9) is only in the history.

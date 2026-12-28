@@ -1,6 +1,6 @@
 # Handoff
 
-Rewritten at every handover. Last: 28 December 2026, 17:07 New York time.
+Rewritten at every handover. Last: 28 December 2026, 18:04 New York time.
 
 ## Where we are
 
@@ -63,5 +63,5 @@ Nothing. No rented machine, no job, no scheduled task, no cost.
 
 Names only; Pat adds keys in the environment settings, never in chat:
 
-- **works:** GitHub (this repository), Pat's Hugging Face account for the private data set `BrandeisPatrick/front-desk-agents-private`. Load a table with `load_dataset("BrandeisPatrick/front-desk-agents-private", "papers", split="train")`;
+- **works:** GitHub (this repository, branch `main`), Pat's Hugging Face account for the private data set `BrandeisPatrick/front-desk-agents-private`. Load a table with `load_dataset("BrandeisPatrick/front-desk-agents-private", "papers", split="train")`;
 - **missing, needed only after the yes:** the Runpod key, saved again (the saved one was refused on 27 and 28 December, error 401), and `OPENROUTER_API_KEY` for the AI judges.

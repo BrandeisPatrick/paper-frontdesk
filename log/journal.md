@@ -30,3 +30,4 @@ What was done, what surprised us. Only add lines at the end, never edit. A mista
 - 01:21 Second handover test: goal, state, next step and limits right again. Small gaps repaired: who starts checkpoint 2, the full reading was missing on page 1, "30 flagged answers" may not exist.
 - 01:21 The entries since 01:02, here and in the decisions, were still corrected (mostly their times) before their first push. From this push on, nothing is edited.
 - 01:24 Pat approved fastWorkflow in place of GEPA. The goal, the checkpoints and the start still wait for a yes.
+- 01:28 Pat wants to review the research decisions again the next day. Goal, checkpoints and fastWorkflow are provisional until then. Nothing locked, started or spent.

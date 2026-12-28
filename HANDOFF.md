@@ -1,18 +1,18 @@
 # Handoff
 
-Rewritten at every handover. Last: 28 December 2026, 01:24 New York time.
+Rewritten at every handover. Last: 28 December 2026, 01:28 New York time.
 
 ## Where we are
 
-**Before checkpoint 1. Plan only: launch nothing, spend nothing.** Pat liked version 9 of the plan and said not to start yet. Since then the plan was turned into nine checkpoints; Pat has not approved them. fastWorkflow in place of GEPA is approved.
+**Before checkpoint 1. Plan only: launch nothing, spend nothing.** Pat liked version 9 of the plan and said not to start yet. Since then the plan was turned into nine checkpoints; Pat said yes to the goal, the checkpoints and fastWorkflow during the night, then (01:24) wanted to look at these decisions again the next day. **So every yes is provisional and nothing is locked.**
 
 Proof: [checkpoints](checkpoints/README.md), [decisions](log/decisions.md) (the lines marked "open"), [runs](log/runs.csv) (empty: nothing was ever run). Money spent: $0.
 
 ## Do this next
 
-Wait for Pat's answers to two questions:
-1. Are the nine checkpoints right, with the changes to version 9 marked "open" in [decisions](log/decisions.md)?
-2. May it start (first step, see the money line in the [goal](plan/goal.md))?
+Wait until Pat has looked at the decisions again. Then these need a clear answer:
+1. Do the goal, the five frameworks (with fastWorkflow in place of GEPA) and the nine checkpoints stand, with the changes to version 9 marked "open" in [decisions](log/decisions.md)?
+2. May it start? It needs its own yes (first step, see the money line in the [goal](plan/goal.md)).
 
 If Pat only says "yes, start", ask about 1. After a no or a change: correct the pages, write it into the decisions, ask again. Only when both are a yes:
 1. Add a line per answer to `log/decisions.md`.

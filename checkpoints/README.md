@@ -1,6 +1,6 @@
 # Checkpoints
 
-**All nine are PROPOSED. Pat has not approved them.** Each settles one scientific question and ends in a decision: go on, change or stop. The pass rules are locked at Pat's yes, together with the goal ([how](../AGENTS.md#how-one-checkpoint-runs)). Words used: "plain prompt" is one prompt with the whole handbook and the same tools, no framework; "false" is a false answer to a customer.
+**All nine are PROPOSED. Pat said yes during the night, but wants to review that again, so nothing is locked.** Each settles one scientific question and ends in a decision: go on, change or stop. The pass rules are locked at Pat's yes, together with the goal ([how](../AGENTS.md#how-one-checkpoint-runs)). Words used: "plain prompt" is one prompt with the whole handbook and the same tools, no framework; "false" is a false answer to a customer.
 
 | | Question | Pat | State |
 |---|---|---|---|

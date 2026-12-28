@@ -29,3 +29,4 @@ What was done, what surprised us. Only add lines at the end, never edit. A mista
 - 01:21 Third round. Both critics had one point on the same rule: a single judge must not overrule the two others where a comparison is decided. Now the program or two of three judges count everywhere, and the third judge must pass its own test alone. The lab lead backs the checkpoints with that; the manager's three points are taken over but not read again.
 - 01:21 Second handover test: goal, state, next step and limits right again. Small gaps repaired: who starts checkpoint 2, the full reading was missing on page 1, "30 flagged answers" may not exist.
 - 01:21 The entries since 01:02, here and in the decisions, were still corrected (mostly their times) before their first push. From this push on, nothing is edited.
+- 01:24 Pat approved fastWorkflow in place of GEPA. The goal, the checkpoints and the start still wait for a yes.

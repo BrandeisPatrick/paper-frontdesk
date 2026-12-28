@@ -2,8 +2,6 @@
 
 Written 27 and 28 December 2026 from Pat's messages. Pat locks it by saying yes in their own words to the goal, the checkpoints and the five frameworks. Then the date goes here, the fingerprint goes into [locked.txt](locked.txt), and only Pat changes it: a change is a new file, `goal-v2.md`, and this one stays.
 
-**Open question to Pat:** is fastWorkflow instead of GEPA fine? See [decisions](../log/decisions.md).
-
 ## The goal in three sentences (proposed by Claude, for Pat to approve)
 Write a review paper for business readers on AI agents for the front desk that covers all papers we can find, and says what has been measured about false answers, about the same answer again (also when the question is reworded) and about passing to a person. Test whether five general open frameworks (Parlant 4, CUGA, fastWorkflow, Eclipse ADL, and Dify as the yardstick, the most used builder) beat one plain prompt, with the same AI model, on made-up desks for Medicare, engineering, banking, online shopping and hotels. From what we see, propose a framework of our own, and test it once on questions that were locked away before.
 

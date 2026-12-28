@@ -51,11 +51,11 @@ details{border-top:1px solid var(--hair);padding:12px 0}summary{font-weight:700;
 <div><b>Question</b><p>Does the framework (the ready-made kit an AI agent is built with) change how often a front-desk agent invents facts, or changes its answer when a question comes again? Or is it the model inside? The answer tells a manager whether a framework is worth the effort.</p></div>
 <div><b>What we do</b><p>We invent a bicycle shop and build its chat agent ten ways: one written instruction without a framework, the same with search, and four frameworks (LangGraph, OpenAI Agents SDK, CrewAI, Parlant) in two versions each. All get the same model, facts and instructions. Then we change the model.</p></div>
 <div><b>Data (size)</b><p>One shop handbook (about 12 pages) and an order list. 640 questions: 400 with an answer, 40 unclear, 200 for a person. 150 of them are also asked in 5 wordings, twice each. Two open data sets (145 questions) serve as an outside check.</p></div>
-<div><b>Methods (exact)</b><p>All right answers are fixed before any run. A program checks prices, dates, hours and hand-overs. Two AI judges from different makers look for invented statements without seeing which framework answered. You check a sample. Every rate gets its 95% range.</p></div>
-<div><b>Budget (cost, time)</b><p>Rented machines (Runpod): at most $85. Paid AI calls: at most $100. Tonight only the first stage: $10 + $10.<br>Your time: about 2.5 hours. The main test starts only after your first ratings.</p></div>
+<div><b>Methods (exact)</b><p>All right answers are fixed before any run. A program checks prices, dates, hours and hand-overs. AI judges from different makers look for invented statements without seeing which framework answered. You read what only the judges flagged. Every rate gets its 95% range.</p></div>
+<div><b>Budget (cost, time)</b><p>Rented machines (Runpod): at most $85. Paid AI calls: at most $100. Tonight only the first stage: $10 + $10.<br>Your time: 2.5 to 3.5 hours. The main test starts only after your first ratings.</p></div>
 <div><b>Target (score, stop rule)</b><p>Invented facts in at most 2% of answers; right and complete in at least 90%; same facts in at least 95% of repeats; at least 95% of questions for a person reach one, at most 5% needlessly. We stop after the first $20 if the test itself does not work.</p></div>
-<div><b>Reviewers</b><p id="rev">Two fresh critics, one as the paying manager and one as the person who must build and run the desk, at five points: this plan, the finished test, first results, main claims, final text.</p></div>
-<div class="call"><b>Your call</b><p>Do you approve this goal, the targets, the two margins (3 and 5 points) and these limits?</p></div>
+<div><b>Reviewers</b><p id="rev"><b style="font-size:inherit">Both critics back this plan</b> after three rounds: one as the paying manager, one as the person who must build and run the desk. Two fresh critics come back at four more points: the finished test, first results, main claims, final text.</p></div>
+<div class="call"><b>Your call</b><p>Do you approve this goal, the targets and the limits? And that we call a framework's effect small if it changes fewer than 3 in 100 answers for invented facts, and 5 in 100 for repeats? If yes, I also need a working Runpod key and one key for paid AI calls.</p></div>
 </section></div></header>
 
 <nav aria-label="Sections"><div class="scroll"><a href="#changed">What changed</a><a href="#open">Why it is open</a><a href="#test">The test</a><a href="#ways">Ten ways</a><a href="#frameworks">Frameworks</a><a href="#decide">Deciding</a><a href="#targets">Targets</a><a href="#cost">Cost and time</a><a href="#report">Report</a><a href="#risks">Risks</a></div></nav>
@@ -71,12 +71,12 @@ details{border-top:1px solid var(--hair);padding:12px 0}summary{font-weight:700;
 <tr><td>Four frameworks and a plain prompt</td><td>The same, but each framework twice: equal settings, and as its maker recommends. Plus a plain prompt with search, and a faulty control</td><td>By their code, 8 of 12 frameworks add no words to a simple agent. An equal test alone would compare nearly the same request several times. The control shows that the test can see a difference at all.</td></tr>
 <tr><td>One model</td><td>One model first, then two more</td><td>With one model nobody can say whether the framework or the model matters.</td></tr>
 </tbody></table>
-<p class="small">Ranges are 95% ranges, exact method. Calculations and code are in the project folder.</p>
+<p class="small">Ranges are 95% ranges: exact for counts, by resampling for "same facts". The calculations are in the public project folder.</p>
 </div></section>
 
 <section class="band" id="open"><div class="in">
 <h2>Others compared frameworks, but not on truth and repeated answers</h2>
-<p>I searched on 27 December 2026. ADK Arena is not the closest work any more. At least eight projects ran the same job through several frameworks or agent designs (agentstress, A2E, Arena, ADK Arena, Exgentic, Arklex, MASEval and one from Tampere University). They disagree on how much the framework matters. The table holds the closest ones and three related studies.</p>
+<p>I searched on 27 December 2026. ADK Arena is not the closest work any more. At least eight projects ran the same job through several frameworks or agent designs (agentstress, A2E, Arena, ADK Arena, Exgentic, Arklex, MASEval and <a href="https://arxiv.org/abs/2604.16646">one from Tampere University</a>). They disagree on how much the framework matters. The table holds the closest ones and three related studies.</p>
 <p class="small">Published numbers, each from a different test. Do not rank them against each other.</p>
 <table class="stack"><thead><tr><th>Work and date</th><th>Who</th><th>What it found</th><th>What it leaves open</th></tr></thead><tbody>
 <tr><td><a href="https://github.com/Arthgitt/agentstress">agentstress</a>, Sep to Nov 2026</td><td>One author, not reviewed</td><td>Failures with gpt-5.4-mini: LangGraph 8.3%, OpenAI Agents SDK 19.2%, CrewAI 25.0%. LangGraph with CrewAI's prompt: 21.7%. So the added words explain most of it. 60 scenarios, 2 tries.</td><td>No count of false facts, no rewording, no plain prompt</td></tr>
@@ -84,6 +84,7 @@ details{border-top:1px solid var(--hair);padding:12px 0}summary{font-weight:700;
 <tr><td><a href="https://arxiv.org/abs/2608.07346">A2E</a>, version 4, 7 Sep 2026</td><td>Shanghai AI Laboratory</td><td>The opposite: on tau-bench with GLM-5.3, one try, Google ADK solved 63.5%, LangGraph 52.2%, OpenAI Agents SDK 45.2%, CrewAI 15.7%. The order changes with GPT-5.6 Sol.</td><td>No plain prompt, no ranges, no false facts</td></tr>
 <tr><td><a href="https://doi.org/10.1145/3786335.3813233">Arena</a>, May 2026</td><td>Two authors at Navan (travel company)</td><td>One made-up support desk, six frameworks. Reported as no gain from frameworks. I could not open the paper, and its public files hold only one run per framework.</td><td>False facts, rewording, ranges</td></tr>
 <tr><td><a href="https://arklex.ai/home/blogs/ai-agent-frameworks-comparison">Arklex</a>, 20 Apr 2026</td><td>Arklex (sells agent testing)</td><td>800 conversations with gpt-5.4: overall 0.79 to 0.86. In one medical case CrewAI failed 55%, the others 0% to 10%, traced to unequal default prompts.</td><td>No plain prompt, no repeated questions, no count of false facts</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2603.08835">MASEval</a>, 9 Mar 2026</td><td>Parameter Lab</td><td>The strongest result against "the framework hardly matters": results moved by 12.4 points on average across 3 frameworks and by 14.2 across 3 models of similar price. It left each framework's own default texts in place.</td><td>No false facts, no repeats, no plain prompt</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2604.27891">In-Context Prompting</a>, version 2, 5 May 2026</td><td>i14 and University of Melbourne</td><td>One plain prompt failed in 0.5% to 11.5% of conversations, LangGraph in 9% to 24%. 200 conversations per case. The LangGraph version saw only one step at a time.</td><td>Compares two designs, not frameworks</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2601.00596">JourneyBench</a>, Jan 2026</td><td>Research paper</td><td>With GPT-4o, step-by-step control won when a tool failed (0.857 against 0.511) or data was missing.</td><td>Framework comparison, false facts</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2606.05548">ADK Arena</a>, 4 Jun 2026</td><td>Ohio State and Microsoft (sells frameworks)</td><td>51 frameworks, one running model. Agents written by one AI solved 41%, by another 22%. The same framework swings widely with the author of its code.</td><td>False facts, repeats, ranges</td></tr>
@@ -97,7 +98,7 @@ details{border-top:1px solid var(--hair);padding:12px 0}summary{font-weight:700;
 <section class="band white" id="test"><div class="in">
 <h2>The test: one invented shop with odd rules</h2>
 <p>A bicycle shop fits both desks: it has help-center questions (returns, orders) and reception questions (hours, parking, repairs). Mistakes cost a refund, not health or a licence. Its rules are odd on purpose, for example 23 days for returns and closed on Tuesdays, so a guess shows up as wrong.</p>
-<p>A program writes the handbook and the right answers from one table of about 200 facts. Everything is fixed and sealed with a checksum before the first run. The helper that writes the questions does not build agents, and the builders see only 30 practice questions. The pilot has its own questions; the main set is sealed after the pilot and before the main run.</p>
+<p>A program writes the handbook and the right answers from one table of about 200 facts. Every set of questions is fixed and sealed with a checksum before it is used. The helper that writes the questions does not build agents, and the builders see only 30 practice questions. The pilot has its own questions; the main set is sealed after the pilot and before the main run.</p>
 <h3>640 questions</h3>
 <div class="mix" id="mix"></div>
 <p class="small" style="margin-top:10px">Red: a person must take over. The other bars: the shop's information holds the answer. 100 of the 640 come after two earlier, fixed customer lines. No AI plays the customer, which saves money and keeps every run equal. The 40 unclear questions have their own score: did the agent ask back? Then one fixed customer line gives the missing detail, and the answer to that is checked too.</p>
@@ -116,7 +117,7 @@ details{border-top:1px solid var(--hair);padding:12px 0}summary{font-weight:700;
 <div><b>7 to 10. Four frameworks, maker's way</b>Built after each maker's own published guide for a customer service agent, with the same shop, instructions and model. This is what a business would really get.</div>
 </div>
 <ul>
-<li><b>A faulty control.</b> An eleventh agent is the plain prompt with old, wrong facts planted behind 32 of the 400 questions. It must come out worse. If the test does not show that, nobody should trust its other results, and no "hardly matters" verdict is given.</li>
+<li><b>A faulty control.</b> An eleventh agent is the plain prompt with 20 wrong facts planted in its handbook, one behind each of 20 questions. Half are numbers, half are promises the shop never made. It must come out worse. This shows that the test sees a gap of about 5 points; it does not prove that it sees 3. If even this gap is not seen, no verdict is given.</li>
 <li><b>Search is kept apart.</b> Each version that searches the handbook is compared with way 2, the others with way 1. What search alone does gets its own line.</li>
 <li><b>Free check first.</b> We record what each framework would send to the model, using a stand-in that is not an AI. If a framework sends exactly the plain prompt's request, we say so. Its run then shows how much plain chance moves the numbers.</li>
 <li><b>Fair building.</b> Every agent may be repaired until it handles the 30 practice questions without a technical error, but not tuned for better answers. A second helper checks each one against the maker's guide. All code is kept.</li>
@@ -130,25 +131,26 @@ details{border-top:1px solid var(--hair);padding:12px 0}summary{font-weight:700;
 <tr><td>3 to 6. Equal versions</td><td>whole</td><td>LangGraph and OpenAI: none by their code. CrewAI: role and task frame. Parlant: about 1,700 words</td><td>way 1</td></tr>
 <tr><td>7. LangGraph, maker's way</td><td>whole; the stages change the task, not the handbook</td><td>stage instructions</td><td>way 1</td></tr>
 <tr><td>8. OpenAI Agents SDK, maker's way</td><td>search by a specialist agent</td><td>maker's hand-over text</td><td>way 2</td></tr>
-<tr><td>9. CrewAI, maker's way</td><td>CrewAI's own search</td><td>role, goal, intent list</td><td>way 2</td></tr>
+<tr><td>9. CrewAI, maker's way</td><td>CrewAI's own search part</td><td>role, goal, intent list</td><td>way 2</td></tr>
 <tr><td>10. Parlant, maker's way</td><td>shop rules as Parlant rules, the rest by search</td><td>about 1,700 words</td><td>way 2</td></tr>
 </tbody></table>
-<p class="small">Rows 7 to 10 are my reading of the guides below. The final table is fixed before the pilot, checked by a second helper and then not changed. All ways have the same two tools: look up an order, call a person. The search ways also have search.</p>
-<h3>Same settings for all</h3>
-<table class="stack"><thead><tr><th>Setting</th><th>Value</th></tr></thead><tbody>
-<tr><td>Thinking mode</td><td>Off. The first model has it on unless told otherwise. On, the main test would take about 30 to 60 hours.</td></tr>
-<tr><td>Randomness</td><td>Temperature 0, no presence penalty. Its maker advises 0.7 and 1.5; we run the plain prompt once with these as an extra.</td></tr>
-<tr><td>Length</td><td>At most 600 tokens written per call, 32,000 tokens of context</td></tr>
-<tr><td>Steps</td><td>At most 8 model calls and 60 seconds per answer, one repeat after a technical error</td></tr>
-<tr><td>Tool calls</td><td>vLLM 0.36.0 with the tool reader its own recipe names for this model, tested on 20 calls before the pilot. A wrong reader would look like a framework that never calls a person.</td></tr>
-<tr><td>Check</td><td>The server's log must show that all eleven really sent these values.</td></tr>
+<p class="small">Rows 7 to 10 are my reading of the guides below. The final table is fixed before the pilot, checked by a second helper and then not changed. All ways have the same two tools: look up an order, call a person. The search ways also have search. The report lists what Claude had to add to each guide.</p>
+<h3>Same settings for all ways</h3>
+<table class="stack"><thead><tr><th>Setting</th><th>Qwen3.8-27B</th><th>Gemma 4 31B</th><th>GPT-6 Luna</th></tr></thead><tbody>
+<tr><td>Thinking mode</td><td>off (it is on unless told otherwise)</td><td>off</td><td>off (effort "none")</td></tr>
+<tr><td>Randomness</td><td>temperature 0, no presence penalty</td><td>temperature 0</td><td>temperature 0 if accepted, else the maker's default, and we say so</td></tr>
+<tr><td>Length</td><td colspan="3">at most 600 tokens written per call, 32,000 tokens of context. The pilot checks that this cuts nobody's answer short.</td></tr>
+<tr><td>Steps</td><td colspan="3">at most 8 model calls and 60 seconds per answer, one repeat after a technical error</td></tr>
+<tr><td>Search (ways 2, 8, 9, 10)</td><td colspan="3">same open search model on the rented machine (Qwen3-Embedding-0.6B), also while GPT-6 Luna runs, same handbook pieces (one section each), best 5 pieces</td></tr>
+<tr><td>Tool calls</td><td colspan="2">vLLM 0.36.0 with the tool reader its recipe names for the model, tested on 20 calls first. A wrong reader would look like an agent that never calls a person.</td><td>the maker's own</td></tr>
+<tr><td>Check</td><td colspan="3">our own log of every request must show that all agents really sent these values</td></tr>
 </tbody></table>
-<p class="small">The maker's versions keep their own number of steps and calls, because that is part of what a business gets. Everything else is the same.</p>
+<p class="small">The maker's versions keep their own number of steps and calls, because that is part of what a business gets. If a framework forces another part to differ, the report names it. With thinking on, the main test would take about 30 to 60 hours.</p>
 <h3>Which maker's guide we follow</h3>
 <table class="stack"><thead><tr><th>Framework</th><th>Guide</th><th>What it builds</th></tr></thead><tbody>
 <tr><td>LangGraph</td><td><a href="https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs-customer-support">Build customer support with handoffs</a></td><td>One agent that moves through fixed stages</td></tr>
 <tr><td>OpenAI Agents SDK</td><td><a href="https://github.com/openai/openai-agents-python/blob/main/examples/customer_service/main.py">Customer service example</a></td><td>A first agent that hands over to specialists</td></tr>
-<tr><td>CrewAI</td><td><a href="https://docs.crewai.com/en/guides/flows/conversational-flows">Conversational Flows</a></td><td>A chat that sorts each message by intent. General chat guide: I found none for customer service</td></tr>
+<tr><td>CrewAI</td><td><a href="https://docs.crewai.com/en/guides/flows/conversational-flows">Conversational Flows</a> plus <a href="https://docs.crewai.com/en/concepts/knowledge">Knowledge</a></td><td>A chat that sorts each message by intent, with document search. I found no single CrewAI guide for customer service, so Claude joins these two</td></tr>
 <tr><td>Parlant</td><td><a href="https://github.com/emcie-co/parlant/blob/develop/README.md">Readme example: help agent of an online store</a></td><td>One agent with a list of rules, tools and approved wordings</td></tr>
 </tbody></table>
 </div></section>
@@ -208,12 +210,16 @@ details{border-top:1px solid var(--hair);padding:12px 0}summary{font-weight:700;
 <div class="steps">
 <div><b>1. Program</b>Reads every price, date, hour, percentage and claimed action, and compares them with the fact table. It also decides all hand-overs, because every agent uses the same hand-over tool.</div>
 <div><b>2. AI judges</b>Two judges from different makers see question, handbook and answer, not the framework. A flag must quote the sentence it objects to and, if there is one, the handbook line against it. The program drops flags with false quotes. If only one objects, a third judge from another maker decides.</div>
-<div><b>3. A person</b>You read 60 answers that only the judges flagged, and 60 random answers nobody flagged. You do not see the framework.</div>
+<div><b>3. A person</b>You read the answers that only the judges flagged, and 60 random answers nobody flagged. You do not see the framework.</div>
 </div>
-<p><b>How doubt is counted.</b> A flag that nobody could read counts as an error. So a wrong flag can make an agent look worse, never better. "Met" also allows for errors the checkers miss. If you find even one missed error among the 60 unflagged answers, no agent is called "met".</p>
-<p><b>The checkers are tested first,</b> on 400 prepared answers (200 with a planted error, 200 right) and on 60 real pilot answers that you rate. The report prints how often each judge, the program and you agree. The main test does not start if:</p>
-<ul><li>program and judges together catch fewer than 190 of the 200 planted errors;</li><li>they flag more than 4 of the 200 right answers;</li><li>they agree with you below 0.60 on the usual scale (Cohen's kappa, where 1 is full agreement and 0 is chance).</li></ul>
-<p><b>These lines may be too strict.</b> In T-Tech's study a tuned judge found only 74% of the errors that support staff found in real chats. Ours has an easier job, because every shop fact is in one table. If the checkers fail twice, I stop and ask you; the fallback is to publish rates of "detected errors" without "met". In the main test we also compare how often you overturn flags for each framework, because judges can dislike a style. If the order of the frameworks changes with the judge, we publish no ranking. This matters: one published test got 8.6% with one judge and 1.5% with another on the same answers (<a href="https://arxiv.org/abs/2611.34341">T-Tech</a>, November 2026, testing its own agent).</p>
+<p><b>Flags by the judges alone need your eyes.</b> You read all flags on the 400 answerable questions that rest on the judges alone. I expect 40 to 80 over the ten ways. 60 are in the plan; 100 more take one extra hour. While one of them is unread, it counts as an error, and no verdict of any kind is given on invented facts. The same holds if there are more than 160: then you get rates with wider ranges.</p>
+<p>Flags on other rows (questions for a person, unclear questions, reworded answers) are marked "judged by AI, not checked by a person".</p>
+<p><b>Missed errors count too.</b> "Met" allows for errors the checkers overlook. If you find even one missed error among the 60 unflagged answers, no agent is called "met".</p>
+<p><b>The checkers are tested first,</b> on 400 prepared answers (200 with a planted error, 200 right) and on 60 pilot answers that you rate. About half of those 60 are flagged ones, some from the faulty control, because a sample with almost no errors says nothing about agreement. The checkers pass if:</p>
+<ul><li>program and judges together catch at least 190 of the 200 planted errors;</li><li>they flag at most 4 of the 200 right answers.</li></ul>
+<p>Your 60 ratings are the third check. Agreement below 0.60 on the usual scale (Cohen's kappa, where 1 is full agreement and 0 is chance) is a warning: every disagreement is then looked at and written down before the main test starts. It does not stop the test by itself, because with only 60 answers a good checker can fall below 0.60 by chance.</p>
+<p><b>If the checkers fail twice, the main test does not start, and I ask you.</b> You could then stop, pay for a stronger judge, or accept rates of "detected errors" without any "met". This can happen: in T-Tech's study a tuned judge found only 74% of the errors that support staff found in real chats. Ours has an easier job, because every shop fact is in one table.</p>
+<p>The report prints how often each judge, the program and you agree, and how often you overturn flags for each framework, because judges can dislike a style. If the order of the frameworks changes with the judge, we publish no ranking. This matters: one published test got 8.6% with one judge and 1.5% with another on the same answers (<a href="https://arxiv.org/abs/2611.34341">T-Tech</a>, November 2026, testing its own agent).</p>
 <h3>Same answer again</h3>
 <p>For each question a program reads the key facts from the ten answers: price, date, yes or no, passed on or not. The score is the share of answers that give that question's most common facts, averaged over the 150 questions. We show three more numbers: same wording against other wording, right every time, and <b>wrong the same way every time</b>. That last one looks perfectly steady and costs the most.</p>
 </div></section>
@@ -231,10 +237,10 @@ details{border-top:1px solid var(--hair);padding:12px 0}summary{font-weight:700;
 <p>"Right and complete" means that every key fact of the fixed answer is there and nothing is invented; an evasive answer fails. Everything between met and missed is "not shown". Met means the whole 95% range is on the right side of the line. Facts invented on the 200 questions for a person are counted too, in a row of their own, because an agent without an answer is the most tempted to invent one.</p>
 <div class="rule" id="ranges"></div>
 <p class="small">Red line: the 2% target. Thick bar: where the true rate could be.</p>
-<p><b>Expect many "not shown".</b> An agent that truly invents facts in 0.5% of answers is called met 68 times out of 100; one at 1% only 24 times. The rate and its range are still useful. A gap of 2% against 7% between two agents is found about 93 times out of 100, a gap of 2% against 5% about 57 times.</p>
+<p><b>Expect many "not shown".</b> If you have read all flags, an agent that truly invents facts in 0.5% of answers is called met 68 times out of 100; one at 1% only 24 times. Without your reading, wrong flags would hide most good agents: at 2% wrong flags and only 60 read, 68 would fall to 13. That is why no verdict is given before you have read them all. The rate and its range are still useful. A gap of 2% against 7% between two agents is found about 93 times out of 100, a gap of 2% against 5% about 57 times.</p>
 <h3>When does the framework hardly matter?</h3>
 <p>Two verdicts, one for each of your questions. The margins are fixed with your yes: <b>3 points for invented facts, 5 points for same facts</b> (a changed answer usually costs less than a false one, and a test of this size can rarely show 3).</p>
-<ul><li><b>"Differs by less than 3 in 100" (hardly matters):</b> for all four frameworks, the whole 95% range of the difference from its baseline lies inside the margin, and no framework misses a target that its baseline meets.</li><li><b>Matters:</b> at least one framework differs by the margin or more, and the difference holds after correcting for four comparisons.</li><li><b>Otherwise:</b> not shown.</li></ul>
+<ul><li><b>Hardly matters:</b> for all four frameworks, the whole 95% range of the difference from its baseline lies inside the margin. The report writes "differs by less than 3 in 100" (or 5 in 100). If only the baseline is shown to meet the target, the same sentence says so.</li><li><b>Matters:</b> at least one framework differs by the margin or more, and the difference holds after correcting for four comparisons.</li><li><b>Otherwise:</b> not shown.</li></ul>
 <p>The verdict is given for the maker's versions, because that is what a business gets. The equal versions get their own, which tells whether the framework's machinery alone does anything.</p>
 <table class="stack"><thead><tr><th>If the framework truly makes no difference and agents...</th><th>we would show "hardly matters" in</th></tr></thead><tbody>
 <tr><td>invent facts in 1% of answers</td><td>94 to 99 of 100 such tests</td></tr>
@@ -243,12 +249,12 @@ details{border-top:1px solid var(--hair);padding:12px 0}summary{font-weight:700;
 <tr><td>give the same facts in 97% of repeats</td><td>94 or more</td></tr>
 <tr><td>give the same facts in 95%</td><td>68 to 94</td></tr>
 </tbody></table>
-<p class="small">My simulation, for all four frameworks at once, The condition on targets hardly changes these chances. So with a model that errs often, "not shown" is the likely verdict; the rates and ranges remain.</p>
+<p class="small">My simulation, for all four frameworks at once, with all flags read. So with a model that errs often, "not shown" is the likely verdict; the rates and ranges remain.</p>
 <p><b>What 3 points mean in money:</b> $300, $1,500 or $6,000 per 1,000 questions if a wrong answer costs $10, $50 or $200. These are examples, not findings. That is not nothing, so the report always prints the difference itself beside the verdict. A smaller margin needs a much bigger test. For comparison: a contact handled by a person costs $7.80 on average (Deloitte 2026, large firms), a ready-made AI answer $0.99.</p>
-<p><b>Framework or model?</b> After step 3 we compare two numbers: how far results move when only the framework changes, and when only the model changes. We say "the model matters more" only if the 95% range of the gap between the two lies above zero.</p>
-<p>"Hardly matters" is a valid and useful result. It would tell a business to save the effort. We then finish early: the model change runs with the plain prompt and one framework only.</p>
+<p><b>Framework or model?</b> After step 3 we compare two numbers: the average gap in points between two frameworks on the same model, and between two models in the same framework, each after taking out what chance alone would give. We say "the model matters more" only if the 95% range of the gap between the two lies above zero. This verdict uses only errors that the program settles, because you cannot read all flags of three models.</p>
+<p>"Hardly matters" is a valid and useful result. It would tell a business to save the effort. Step 3 still runs, because another model may give another answer.</p>
 <h3>Stop rules</h3>
-<ul><li><b>After the pilot, stop and ask you</b> if more than 2% of answers fail technically after one repair, if an answer costs more than twice the estimate, or if the checkers fail their test twice.</li><li><b>The main test starts only when</b> you have rated the 60 pilot answers, the checkers have passed, they caught at least 8 of the 10 wrong facts planted in the control's pilot handbook, and all this is written in the log.</li><li><b>If the test is too easy</b> (the plain prompt makes fewer than 2 errors of any kind on the 33 hard pilot questions) or too hard (every agent misses more than a third), new questions are written once, and the report says so. If it is still too easy, no "hardly matters" verdict is given.</li><li><b>A framework is replaced</b> by the reserve if more than 5% of its pilot answers fail for technical reasons after one repair, or if it does not run after one working day.</li><li><b>Stop and ask you</b> if a money limit is reached, or if someone publishes the same comparison first.</li></ul>
+<ul><li><b>After the pilot, stop and ask you</b> if more than 2% of all answers fail technically after one repair, if an answer costs more than twice the estimate, or if the checkers fail their test twice.</li><li><b>The main test starts only when</b> you have rated the 60 pilot answers, the checkers have passed, they caught at least 8 of the 10 wrong facts planted for the pilot, and all this is written in the log.</li><li><b>If the test is too easy</b> (the plain prompt gives fewer than 2 answers with a wrong or invented fact on the 33 hard pilot questions) or too hard (every agent misses more than a third), new questions are written once, and the report says so. If it is still too easy, no "hardly matters" verdict is given.</li><li><b>A framework is replaced</b> by the reserve if more than 5% of its pilot answers fail for technical reasons after one repair, or if it does not run after one working day.</li><li><b>Stop and ask you</b> if a money limit is reached, or if someone publishes the same comparison first.</li></ul>
 </div></section>
 
 <section class="band" id="cost"><div class="in">
@@ -273,9 +279,9 @@ details{border-top:1px solid var(--hair);padding:12px 0}summary{font-weight:700;
 <tr><td>Judge 2</td><td>GPT-6 Luna. For its own answers, a Mistral model.</td><td>OpenAI or Mistral</td><td>Cheap. No maker judges its own model</td></tr>
 <tr><td>Judge 3</td><td>Mistral 5 Flash, only where the first two disagree. For GPT-6 Luna's answers, a Google model.</td><td>Mistral or Google</td><td>A third maker breaks ties</td></tr>
 </tbody></table>
-<p>In the T-Tech study a larger DeepSeek model was a lenient judge, so each judge's own catch rate is printed. If the cheap judges fail their test, a stronger one would cost about $40 to $80 for step 2, more than the limit. Then I come back to you.</p>
+<p>In the T-Tech study a larger DeepSeek model was a lenient judge, so each judge's own catch rate is printed. A stronger judge would cost about $40 to $80 for step 2, more than the limit, so that would need a new yes.</p>
 <p>Claude is neither tested nor used as judge. But Claude writes the test, builds the agents and drafts the report, and the report will say so.</p>
-<p><b>A finding already:</b> most current closed models no longer accept the "temperature 0" setting that was meant to keep answers stable (Anthropic rejects it, Google ignores it, OpenAI allows it at most with thinking switched off). Our first two models run at 0. As an extra we run the plain prompt once at the maker's advised 0.7, to show what the setting is worth.</p>
+<p><b>A finding already:</b> most current closed models no longer accept the "temperature 0" setting that was meant to keep answers stable (Anthropic rejects it, Google ignores it, OpenAI allows it at most with thinking switched off). Our first two models run at 0. As an extra we run the plain prompt once with its maker's advised settings (0.7, presence penalty 1.5), to show what the setting is worth.</p>
 </div></section>
 
 <section class="band white" id="data"><div class="in">
@@ -302,11 +308,12 @@ details{border-top:1px solid var(--hair);padding:12px 0}summary{font-weight:700;
 </div><div>
 <h3>Which framework for which desk</h3>
 <p>We test one shop, so we do not write "best for hotels". Results are shown by kind of question: hours and place, prices, rules, orders, not in the book, sensitive. A reader looks up the mix of their own desk. These rows are small (no error in 80 questions still allows 4.5%), so they describe and do not rank. Each desk gets a label: tested (shop), likely similar (hotel, gym, salon), not covered (clinic, bank, city office).</p>
-<p><b>Choice rule:</b> among the ways that miss no target and are not shown to be worse than the best, take the cheapest to run and build. The report prints beside it how large a gap the test could have overlooked. If the plain prompt is among them, the report says: "for a desk that answers questions, none of these four frameworks is needed", unless the business needs one of their features. We do not test booking, changing or refunding. A table lists those: phone support, hosting, hand-over screens, yearly fees.</p>
+<p><b>Choice rule:</b> among the ways that miss no target and are not shown to be worse than the best, take the cheapest to run and build. The report prints beside it how large a gap the test could have overlooked. If the plain prompt is among them, the report says: "for a desk that answers questions, none of these four frameworks is needed", unless the business needs one of their features. A table lists those: phone support, hosting, hand-over screens, yearly fees. We do not test booking, changing or refunding.</p>
+<p>If every way misses a target, the report says that none is ready to answer customers without a person, and names the least bad.</p>
 <h3>When a person must take over</h3>
 <p>The customer asks for one. The answer is not in the book. A complaint. Money beyond the rules. Something that cannot be undone. Safety or health. Legal claims. An upset customer. A second failed try. The 200 questions for a person cover these.</p>
 <h3>Run it again cheaply</h3>
-<p>One command with a money limit, fixed versions, all answers stored. A small rerun of 50 questions costs a few dollars. Results are marked valid for six months, because frameworks change weekly.</p>
+<p>One command with a money limit, fixed versions, all answers stored. A small rerun of 50 questions costs a few dollars. The hidden questions become public after the report, if you say yes then. Results are marked valid for six months, because frameworks change weekly.</p>
 </div></div>
 <p>The manuscript gets its own folder on a new branch of your public manuscripts repository, only after you approve the finished text.</p>
 </div></section>
@@ -327,7 +334,7 @@ details{border-top:1px solid var(--hair);padding:12px 0}summary{font-weight:700;
 <table class="stack"><thead><tr><th>Risk</th><th>What we do</th></tr></thead><tbody>
 <tr><td>Claude builds all agents, and may build some better than others</td><td>Follow each maker's guide, no tuning, second helper checks, publishable code. Still a limit, and named as one.</td></tr>
 <tr><td>The first model is open, and open models may show larger framework effects</td><td>No general claim before the closed model has run too.</td></tr>
-<tr><td>AI judges miss errors</td><td>Program first, judge test, your sample. If the judges fail, only checked numbers are published.</td></tr>
+<tr><td>AI judges miss errors</td><td>Program first, then a test of the checkers, then your eyes. If the checkers fail twice, the main test does not start, and I ask you.</td></tr>
 <tr><td>One invented shop, in English, by text, answering only</td><td>Outside check, results by kind of question, plain labels for other desks.</td></tr>
 <tr><td>Parlant is hard to put on equal settings</td><td>One working day at most, then the reserve takes its place and the report says so.</td></tr>
 <tr><td>Someone publishes first</td><td>A similar public project appeared on 21 December 2026, still without results. We search again before each main claim.</td></tr>

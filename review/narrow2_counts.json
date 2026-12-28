@@ -1,0 +1,11 @@
+{
+ "dropped: no language model": 92,
+ "kept for a second look: desk named only once": 185,
+ "dropped: nothing that answers": 48,
+ "dropped: no desk word": 3317,
+ "dropped: no design or test word": 16,
+ "dropped: no abstract, title does not fit": 396,
+ "kept, no abstract": 9,
+ "new": 4460,
+ "left": 591
+}

@@ -1,0 +1,592 @@
+id,title,date,venue,doi,url,db
+0,AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents,2026-12-24,arXiv,,http://arxiv.org/abs/2612.40235v1,arxiv2
+1,DESIGN AND DEVELOPMENT OF AN AGENTIC AI FRAMEWORK FOR AUTONOMOUS AND ADAPTIVE WORKFLOW AUTOMATION,2026-12-24,International Journal of Advanced Research,10.84066/ijarv3i82026323,https://www.semanticscholar.org/paper/bc17579fdcef8bc5bc47e364e287e38f89f700c2,chase
+2,Community-Grounded Memory: Cold-Start Personalization for LLM Assistants from User Attributes,2026-12-22,arXiv,,http://arxiv.org/abs/2612.36431v1,arxiv2
+3,Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents,2026-12-22,,,https://arxiv.org/abs/2612.36176,chase
+4,COMPASS: A Human-in-the-Loop Framework for Academic Advising in Computing,2026-12-19,arXiv,,http://arxiv.org/abs/2612.32342v1,arxiv2
+5,DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use,2026-12-19,,,https://arxiv.org/abs/2612.32416,chase
+6,Obligo: Serving Hybrid LLM Agents via Recovery Obligations,2026-12-18,,,https://arxiv.org/abs/2612.30793,chase
+7,DuoGate: Action and Context Control for Reliable Language Agents,2026-12-18,arXiv.org,10.48550/arxiv.2612.29806,https://arxiv.org/abs/2612.29806,chase
+8,AGENTDIVER: Auditing LLM Agent Execution from a Program-Analysis Perspective,2026-12-16,,,https://arxiv.org/abs/2612.28485,chase
+9,Note to Self: Grounded Entity Memory for Conversational ASR,2026-12-15,arXiv,,http://arxiv.org/abs/2612.23471v1,arxiv2
+10,Legate: Trust-Boundary Conformance Testing for AI-Integrated Software,2026-12-15,arXiv,,http://arxiv.org/abs/2612.25269v1,arxiv2
+11,Apriel Agent Preview: Efficient Post-Training for Enterprise Agents,2026-12-15,arXiv.org,10.48550/arxiv.2612.25636,https://arxiv.org/abs/2612.25636,chase
+12,Fish Audio Realtime1-Mini Technical Report,2026-12-14,arXiv,,http://arxiv.org/abs/2612.21664v1,arxiv2
+13,When to Remember: Working-Set Scheduling for Agentic RL Rollouts,2026-12-14,,,https://arxiv.org/abs/2612.22039,chase
+14,AI Agent Governance with Formal Verification,2026-12-12,arXiv,,http://arxiv.org/abs/2612.19882v1,arxiv2
+15,Context-Guided Churn Prediction: Explainable Farmer Engagement in Agricultural Chatbots,2026-12-11,arXiv,,http://arxiv.org/abs/2612.18038v1,arxiv2
+16,Understanding Business Values and Challenges to Design an Innovative Agentic AI Solution in FinTech Data Governance,2026-12-10,arXiv,,http://arxiv.org/abs/2612.16198v1,arxiv2
+17,Agentic Skill Attribution via Causal Graph Discovery,2026-12-09,,,https://arxiv.org/abs/2612.15898,chase
+18,One More Step Makes a Difference: Trajectory Shaping via In-Context Self-Guidance for LLM Reinforcement Learning,2026-12-09,,,https://arxiv.org/abs/2612.14890,chase
+19,Ermis Voice: Listening and Turn-Boundary Control for CPU-Based Telephone Voice Agents,2026-12-08,arXiv,,http://arxiv.org/abs/2612.12906v1,arxiv2
+20,ProSPECT: Progress-State Consistency for Task Progress Tracking and Error Propagation Control in LLM Agents,2026-12-08,,,https://arxiv.org/abs/2612.12854,chase
+21,Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue,2026-12-08,,,https://arxiv.org/abs/2612.13673,chase
+22,A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference,2026-12-07,,,https://arxiv.org/abs/2612.10360,chase
+23,What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction,2026-12-07,,,https://arxiv.org/abs/2612.11568,chase
+24,Towards Dialect-Aware Arabic Conversational Commerce: A Critical Review of Multi-Agent Retrieval-Augmented Generation,2026-12-07,Journal of Computational and Cognitive Engineering,10.47852/bonviewjcce620211189,https://www.semanticscholar.org/paper/74ee457c2b2bf2c245ccca2d59044e6ffdd3c6de,chase
+25,DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs,2026-12-07,,,https://arxiv.org/abs/2612.12067,chase
+26,Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers,2026-12-04,arXiv,,http://arxiv.org/abs/2612.07806v1,arxiv2
+27,Off-Policy Hindsight Distillation,2026-12-04,,,https://arxiv.org/abs/2612.08251,chase
+28,PandaProbe: Agents That Learn from Mistakes by Revising Their Own Rules,2026-12-03,,,https://arxiv.org/abs/2612.05227,chase
+29,An Evaluation Framework for Agentic AI in Manufacturing Standard Operation and Maintenance Procedures,2026-12-03,,,https://arxiv.org/abs/2612.05633,chase
+30,AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks,2026-12-02,arXiv,,http://arxiv.org/abs/2612.04598v1,arxiv2
+31,BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents,2026-12-02,,,https://arxiv.org/abs/2612.04538,chase
+32,GovernRAG: Governance of Retrieval and Response Generation,2026-12-01,arXiv,,http://arxiv.org/abs/2612.02208v1,arxiv2
+33,"Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage",2026-11-30,arXiv,,http://arxiv.org/abs/2612.00235v1,arxiv2
+34,Measuring Session State Recovery for Crashed LLM Agents,2026-11-30,,,https://arxiv.org/abs/2612.00477,chase
+35,Knocking on Minds Door; A Mixed-Methods Field Study of a Voice LLM Companion in Older Adults Daily Lives,2026-11-25,arXiv,,http://arxiv.org/abs/2611.33727v1,arxiv2
+36,Marketing-Bench: Evaluating Frontier Models and Agents on Real-World Marketing Capabilities,2026-11-24,,,https://arxiv.org/abs/2611.32012,chase
+37,ParseGap: Testing What Coding Agents Authorize and What Shells Execute,2026-11-22,arXiv,,http://arxiv.org/abs/2611.29546v1,arxiv2
+38,Neural Agent Compiler: Learning to Schedule Soft Dependencies,2026-11-22,,,https://arxiv.org/abs/2611.29262,chase
+39,Correct Precedents Induce Policy Violations in On-Device LLM Agents,2026-11-20,,,https://arxiv.org/abs/2611.27216,chase
+40,When Should a Voice Agent Speak? End-of-Turn Detection in Turkish,2026-11-19,arXiv,,http://arxiv.org/abs/2611.25489v1,arxiv2
+41,AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?,2026-11-19,,,https://arxiv.org/abs/2611.25360,chase
+42,MEM-STRESS: Longitudinal Field Study of a Wearable-Informed AI Chatbot for Stress Management,2026-11-18,arXiv,,http://arxiv.org/abs/2611.23691v1,arxiv2
+43,RehearsalBench: Can AI Predict What Happens When You Change a Company?,2026-11-17,,,https://arxiv.org/abs/2611.22480,chase
+44,ARISE: Practical Self-Evolving Memory for Accurate and Cost-Efficient Enterprise Agents,2026-11-17,,,https://arxiv.org/abs/2611.23588,chase
+45,"How Do We Cross the Boundary of Human Knowledge? SkillBuffBench, a Benchmark for Skill-Augmented AI Agents",2026-11-17,,,https://arxiv.org/abs/2611.22017,chase
+46,Does the Voice Matter? Evaluating Frustration Detection on Deployed Clinical Voice-Agent Calls,2026-11-16,arXiv,,http://arxiv.org/abs/2611.21001v2,arxiv2
+47,"Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation: An Externally Measured Comparison of Pipecat, LiveKit and GPT-Live",2026-11-14,arXiv,,http://arxiv.org/abs/2611.19118v1,arxiv2
+48,Make Graphs Great Again: Rethinking LLM Agent Architecture via Structure-Semantic Separation,2026-11-14,Proceedings of the 2026 ACM SIGOPS Annual Technical Conference,10.1145/3828523.3857104,https://www.semanticscholar.org/paper/cd4fc6e20449b4009b9f6bedde58ae43fb3ddda6,chase
+49,Agentic On-Policy Distillation Implicitly Reshapes LLMs'ReAct Patterns,2026-11-14,,,https://arxiv.org/abs/2611.19244,chase
+50,G-CAST: Governed Continual Self-Training for E-Commerce Agents under Evolving Demands,2026-11-13,arXiv,,http://arxiv.org/abs/2611.17814v1,arxiv2
+51,"Bud WaaV Interaction Mode: an Open, Self-Hosted Runtime for Voice Agents That Keep Talking While They Work",2026-11-11,arXiv,,http://arxiv.org/abs/2612.40634v1,arxiv2
+52,"When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench",2026-11-10,arXiv,,http://arxiv.org/abs/2611.14581v2,arxiv2
+53,ReTrace: Distilling Tool-Using Agents into Planner-Free Workflows,2026-11-10,arXiv,,http://arxiv.org/abs/2611.14492v1,arxiv2
+54,SteerDistill: Quantizing LLM Agents via Closed-Loop Teacher Steering,2026-11-10,,,https://arxiv.org/abs/2611.13410,chase
+55,Explaining and interrupting collective misalignment in language model systems,2026-11-09,arXiv,,http://arxiv.org/abs/2611.11724v1,arxiv2
+56,The Indic Token Tax in 2026: Measuring Tokenizer. Disparity and Its Cost for the Languages of India,2026-11-09,arXiv,,http://arxiv.org/abs/2611.13058v2,arxiv2
+57,Separation of Skilling Context for Standard Operating Procedure-based Agents,2026-11-08,arXiv,,http://arxiv.org/abs/2611.11348v1,arxiv2
+58,Agent Architecture Cost-Success Trade-offs: A Controlled Evaluation across Enterprise-Style SOPs,2026-11-07,arXiv,,http://arxiv.org/abs/2611.12953v1,arxiv2
+59,Towards Identity-Preserving LLM Agents under Model Transition,2026-11-07,arXiv,,http://arxiv.org/abs/2611.10628v1,arxiv2
+60,Beyond Query Similarity: Safety-Conditioned Cache Routing for LLM Response Reuse,2026-11-07,arXiv,,http://arxiv.org/abs/2611.10418v1,arxiv2
+61,Keeping LLM Agents on Procedure: Executable Finite-State Control for Long-Horizon Instruction Fidelity,2026-11-07,,,https://arxiv.org/abs/2611.10884,chase
+62,Knowing When to Intervene: Causal Evaluation of AI Agents,2026-11-06,arXiv,,http://arxiv.org/abs/2611.09792v2,arxiv2
+63,Nebula: Distributed Position-Independent Caching for LLM Serving,2026-11-06,,,https://arxiv.org/abs/2611.09474,chase
+64,Decision Context: Persistent Behavioral Learning for AI Agents,2026-11-05,arXiv,,http://arxiv.org/abs/2611.08644v1,arxiv2
+65,DelegateEval: Evaluating Platforms for Personal External Service Agents,2026-11-05,,,https://arxiv.org/abs/2611.07508,chase
+66,SLATE: A Large-Scale Benchmark for Long-Horizon API Selection in E-commerce Tool Use,2026-11-02,arXiv,,http://arxiv.org/abs/2611.03982v1,arxiv2
+67,An Agentic Framework for Automated Power System Studies and Grid Connection Assessment,2026-11-02,,,https://arxiv.org/abs/2611.03534,chase
+68,Learning by Doing: Autonomously Compiling and Curating Agent Skills from Verified Traces,2026-11-01,,,https://arxiv.org/abs/2611.01386,chase
+69,Agentic Context Management for Multi-Turn Human-AI Conversations,2026-10-31,arXiv,,http://arxiv.org/abs/2611.00518v1,arxiv2
+70,Constraint Dependency Graph Retrieval for Compliance Detection on Long SKILL Documents,2026-10-31,arXiv,,http://arxiv.org/abs/2611.01042v1,arxiv2
+71,Multi-Turn Semantic Caching for Low-Cost LLM Serving,2026-10-31,arXiv,,http://arxiv.org/abs/2611.01077v2,arxiv2
+72,From cost-of-pass to cost per successful task: A task-level accounting protocol for agentic AI products,2026-10-31,Journal of business and management studies,10.32996/jbms.2026.8.11.5,https://www.semanticscholar.org/paper/ccc31de615a077a9a2d7017d8374c5ce652c7ac3,chase
+73,Capability-Grounded Agentic Planning,2026-10-29,arXiv.org,10.48550/arxiv.2610.41040,https://arxiv.org/abs/2610.41040,chase
+74,Think Before You Act: Decision Gate for LLM Agents,2026-10-28,arXiv,,http://arxiv.org/abs/2610.38620v1,arxiv2
+75,"Free to Look, Free to Reason: Simple LLM Harnesses Outdiagnose Hand-Crafted Root Cause Analysis Agents",2026-10-26,arXiv,,http://arxiv.org/abs/2610.35767v1,arxiv2
+76,CoSA: The Conflict of Skills Attack in Real-World LLM Agent Ecosystems,2026-10-26,arXiv,,http://arxiv.org/abs/2610.35082v1,arxiv2
+77,Heard Enough to Act: Early Tool Calling in Spoken Dialogue Systems,2026-10-26,arXiv.org,10.48550/arxiv.2610.34653,https://arxiv.org/abs/2610.34653,chase
+78,AT-AT: Automatic Tool Optimization from Agent Traces,2026-10-26,arXiv.org,10.48550/arxiv.2610.34679,https://arxiv.org/abs/2610.34679,chase
+79,AgentOrch: How Close Can Global Orchestration Come to Step-by-Step Interaction?,2026-10-24,arXiv.org,10.48550/arxiv.2610.33375,https://arxiv.org/abs/2610.33375,chase
+80,CRM-Agent-Bench: Benchmarking Tool-Using Agents in Stateful Enterprise Environments,2026-10-23,arXiv,,http://arxiv.org/abs/2610.32004v2,arxiv2
+81,Agentic Systems Need Multi-Run Evaluation: A Study of Retrieval and Response Variability in a Deployed Enterprise RAG System,2026-10-21,,,https://arxiv.org/abs/2611.31266,chase
+82,Bridging Foundational and Agentic Capabilities of LLMs,2026-10-21,arXiv.org,10.48550/arxiv.2610.29751,https://arxiv.org/abs/2610.29751,chase
+83,AgenTest: Mining Business Rules to Test LLM Agents for Business Logic Bugs,2026-10-20,arXiv,,http://arxiv.org/abs/2610.28116v1,arxiv2
+84,Does Multi-Agent Collaboration Pay When Agents Serve Users? Testing Agent Scaling in Dual-Control Settings,2026-10-20,arXiv.org,10.48550/arxiv.2610.27655,https://arxiv.org/abs/2610.27655,chase
+85,Recoverability and Verifier Strength: Two Measured Preconditions for Unattended Agent Self-Improvement,2026-10-20,arXiv.org,10.48550/arxiv.2610.27465,https://arxiv.org/abs/2610.27465,chase
+86,RITE: Evaluating End-to-End Resilience to Silent Tool Errors in E-Commerce Agentic Systems,2026-10-20,arXiv.org,10.48550/arxiv.2610.27777,https://arxiv.org/abs/2610.27777,chase
+87,GRADUS: Discovering and Recovering Agent Lessons from the Environment's Latent Syllabus,2026-10-20,arXiv.org,10.48550/arxiv.2610.27781,https://arxiv.org/abs/2610.27781,chase
+88,Conversational AI for Perceived Cognitive Decline Screening in Older Adults,2026-10-19,arXiv,,http://arxiv.org/abs/2610.27344v1,arxiv2
+89,You Are the Trigger: Speaker-Activated Backdoors,2026-10-19,arXiv,,http://arxiv.org/abs/2610.27210v1,arxiv2
+90,Symbolic Constraint Agents: Mining Formal Tool-Call Constraints to Prevent Agent Errors,2026-10-18,arXiv.org,10.48550/arxiv.2610.25552,https://arxiv.org/abs/2610.25552,chase
+91,HABIT-Bench: Evaluating Habit Induction from Longitudinal Weak Evidence in Agent Memory,2026-10-17,arXiv,,http://arxiv.org/abs/2610.24520v2,arxiv2
+92,Pronouncing Hard Words: Phoneme Adaptation of a Pretrained Conversational Text to Speech Model,2026-10-16,arXiv,,http://arxiv.org/abs/2610.24164v1,arxiv2
+93,PROBE: Learning to Audit Policy Compliance in Tool-Using LLM Agents,2026-10-15,arXiv,,http://arxiv.org/abs/2610.22124v1,arxiv2
+94,VoxTurn: Answering Several Turn-Taking Questions in One Pass with One Model,2026-10-15,arXiv,,http://arxiv.org/abs/2610.21150v1,arxiv2
+95,MemComposer: Learning to Assemble Memories for LLM Agents via Reinforcement Learning,2026-10-15,arXiv.org,10.48550/arxiv.2610.21091,https://arxiv.org/abs/2610.21091,chase
+96,Trajectory-Level Speculation with Semantic Verification for Tool-Using Agents,2026-10-15,arXiv.org,10.48550/arxiv.2610.21463,https://arxiv.org/abs/2610.21463,chase
+97,Divergent Paths: Learning an Outcome-Predictive Representation of LLM Agent Trajectories,2026-10-14,arXiv,,http://arxiv.org/abs/2610.19614v1,arxiv2
+98,EpiGuard: An Autonomous Infectious-Disease Early Warning Agent Platform,2026-10-14,arXiv,,http://arxiv.org/abs/2610.19396v1,arxiv2
+99,Co-Evolving Acting and Forecasting for Language Agents,2026-10-14,arXiv.org,10.48550/arxiv.2610.20597,https://arxiv.org/abs/2610.20597,chase
+100,Beyond Corrected Actions: Training LLM Agents on Textual Critiques,2026-10-14,arXiv.org,10.48550/arxiv.2610.19367,https://arxiv.org/abs/2610.19367,chase
+101,Jev-Guard: Fast Routing and Auditing Agent Actions over Editable Policy Trees,2026-10-13,arXiv,,http://arxiv.org/abs/2610.18326v1,arxiv2
+102,SkillScaffold: Scaffolding Agentic Reinforcement Learning with Policy-Adaptive Skill Credit Assignment and Selective Injection,2026-10-13,arXiv.org,10.48550/arxiv.2610.18807,https://arxiv.org/abs/2610.18807,chase
+103,"Agentic Self-Awareness: Aligning Knowing, Acting, and Holding",2026-10-13,arXiv.org,10.48550/arxiv.2610.19226,https://arxiv.org/abs/2610.19226,chase
+104,Davinci-Tool: Scaling Agentic Tool-Use Supervision with Verifiable Executable Environments,2026-10-12,arXiv.org,10.48550/arxiv.2610.16867,https://arxiv.org/abs/2610.16867,chase
+105,"The Agent Knew: Internal States Forecast Unauthorized Actions and Stop Them, and the Lies That Follow",2026-10-12,arXiv.org,10.48550/arxiv.2610.17301,https://arxiv.org/abs/2610.17301,chase
+106,Terrarium: Growing Personal Assistants via Scalable Synthesis of App Worlds,2026-10-10,arXiv.org,10.48550/arxiv.2610.14860,https://arxiv.org/abs/2610.14860,chase
+107,SmartSalesBench: A Resistance-Aware Multi-Turn Benchmark for Evaluating LLM Sales Agents,2026-10-09,arXiv,,http://arxiv.org/abs/2610.12975v1,arxiv2
+108,Ask Your Advisor: Learning When to Consult Stronger Models in Agentic Systems,2026-10-09,arXiv.org,10.48550/arxiv.2610.13870,https://arxiv.org/abs/2610.13870,chase
+109,Recursive Semantic Divergence for LLM Agent Consistency,2026-10-08,arXiv,,http://arxiv.org/abs/2610.33012v3,arxiv2
+110,DuplexAgent-RSI: Recursive Harness Improvement for Full-Duplex Voice Agent Collaboration,2026-10-08,arXiv,,http://arxiv.org/abs/2610.11299v1,arxiv2
+111,NOMOS: Compiling Written Policies into Statically Verified Tool-Call Gates for LLM Agents,2026-10-08,arXiv.org,10.5281/zenodo.22123420,https://arxiv.org/abs/2610.11030,chase
+112,TRACE: Diagnosing Verifier Brittleness in Agentic Evaluation,2026-10-08,arXiv.org,10.48550/arxiv.2610.11678,https://arxiv.org/abs/2610.11678,chase
+113,How Do Agentic LLMs Decide to Call Tools? A Tool-Call Vector Shaped by Suppression,2026-10-07,arXiv.org,10.48550/arxiv.2610.09624,https://arxiv.org/abs/2610.09624,chase
+114,AdaT2: Adaptive Test Transformations for Black-Box Boundary Testing of Conversational Agents,2026-10-07,arXiv.org,10.48550/arxiv.2610.10141,https://arxiv.org/abs/2610.10141,chase
+115,"Steering Follows Geometry, Not Labels: Emotion Directions in a Full-Duplex Speech Model",2026-10-06,arXiv,,http://arxiv.org/abs/2610.08887v1,arxiv2
+116,Hiding Tool Latency in On-Device Cascaded Voice Agent through Speculative Execution,2026-10-06,arXiv,,http://arxiv.org/abs/2610.07641v1,arxiv2
+117,One Step at a Time: Trading LLM Autonomy for Process Predictability,2026-10-06,arXiv.org,10.48550/arxiv.2610.07817,https://arxiv.org/abs/2610.07817,chase
+118,DAEDALUS: Bootstrapping Agent Memory from Self-Generated Tasks,2026-10-06,arXiv.org,10.48550/arxiv.2610.08048,https://arxiv.org/abs/2610.08048,chase
+119,ToolRACER: A Robust Agentic Conversation Emulation Resource for Agent Training and Evaluation,2026-10-06,arXiv.org,10.48550/arxiv.2610.09163,https://arxiv.org/abs/2610.09163,chase
+120,POLAR: Ontology-Guided Risk Prevention for Tool-Calling LLM Agents,2026-10-06,Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026,10.18653/2026.findings-aacl.220,https://arxiv.org/abs/2610.08082,chase
+121,Agent Behavior as Code: Efficient and Robust LLM Agents with Programmatic Specifications,2026-10-04,arXiv.org,10.48550/arxiv.2610.04824,https://arxiv.org/abs/2610.04824,chase
+122,Bidirectional Preference Synthesis: Learning Prompt-Conditioned Preferences from Boundary Failures,2026-10-03,arXiv.org,10.48550/arxiv.2610.04328,https://arxiv.org/abs/2610.04328,chase
+123,Batched Speech Decisions Without Decoding: Single-Token Supervision Lets a Frozen LLM Hear Beyond the Transcript,2026-10-02,arXiv,,http://arxiv.org/abs/2610.02638v1,arxiv2
+124,Global Coherence: When Every Agent Is Right and the Team Is Still Wrong - A Local-to-Global Semantic Foundation for Multi-Agent Collaboration,2026-10-01,arXiv,,http://arxiv.org/abs/2610.02036v3,arxiv2
+125,Learning from Research: Toward Lifelong Agent Harness Evolution,2026-09-30,arXiv,,http://arxiv.org/abs/2609.40169v1,arxiv2
+126,"TauIndianBankBench: Procedure-Aware, Action-Oriented Evaluation of Tool-Using Conversational Agents",2026-09-30,arXiv,,http://arxiv.org/abs/2610.30161v1,arxiv2
+127,"VAmoS Part Deux: Harder, More Realistic Voice-Agent Simulation",2026-09-29,arXiv,,http://arxiv.org/abs/2609.38512v1,arxiv2
+128,Voices as Handles: Reasoning about Speaker Identity with Frozen Text LLMs,2026-09-29,arXiv,,http://arxiv.org/abs/2609.38501v1,arxiv2
+129,DuplexSpeechBench-Document Grounding: Benchmarking Document Grounding and Hallucinations in Voice Agents,2026-09-29,arXiv,,http://arxiv.org/abs/2610.00316v1,arxiv2
+130,WEFT: Scaling Tool-Use Post-Training for General-Purpose Agents,2026-09-29,arXiv.org,10.48550/arxiv.2609.36887,https://arxiv.org/abs/2609.36887,chase
+131,What Drives Citations in Production Large Language Models? An Observational Multi-Method Study of Two Million AI Citations Across Ten Thousand Web Pages,2026-09-28,arXiv,,http://arxiv.org/abs/2609.35077v1,arxiv2
+132,Similarity Is Not Validity: Defending LLM Semantic Caches Against Poisoning,2026-09-28,arXiv,,http://arxiv.org/abs/2609.35908v1,arxiv2
+133,SALMONN-duo: Adaptive Dual-System Coordination for Full-Duplex Voice Agents,2026-09-28,arXiv,,http://arxiv.org/abs/2609.34247v1,arxiv2
+134,FlowState: Execution State as Memory for Long-Horizon LLM Agents,2026-09-28,arXiv.org,10.48550/arxiv.2609.34565,https://arxiv.org/abs/2609.34565,chase
+135,Self-Designed Evaluators and Warm Memory for Long-Horizon Agents,2026-09-27,arXiv,,http://arxiv.org/abs/2609.33717v1,arxiv2
+136,Lost with a Map: Conversational State and Behavioral Reliability in Language Models,2026-09-27,arXiv,,http://arxiv.org/abs/2609.33883v2,arxiv2
+137,DAAF: From Failure Localization to Editable System Assets in LLM Agents,2026-09-26,arXiv.org,10.48550/arxiv.2609.32498,https://arxiv.org/abs/2609.32498,chase
+138,mu-bench: A Multilingual Utterance Transcription Benchmark,2026-09-25,arXiv,,http://arxiv.org/abs/2609.32082v1,arxiv2
+139,IndicFDB: Benchmarking Full-Duplex Voice Agents across Indian Languages,2026-09-25,arXiv,,http://arxiv.org/abs/2609.31967v1,arxiv2
+140,IndicBankBench: Evaluating Safety and Reliability of Language Model Assistants in Indian Retail Banking,2026-09-24,arXiv.org,10.48550/arxiv.2609.29167,https://arxiv.org/abs/2609.29167,chase
+141,Screen Before You Serve: Simulation for Production Customer Experience AI Agents at 140M Scale,2026-09-24,arXiv.org,10.48550/arxiv.2609.30137,https://arxiv.org/abs/2609.30137,chase
+142,SLCA-GRPO: Resolving Cross-Segment Credit Misattribution in Tool-Calling RL,2026-09-24,arXiv.org,10.48550/arxiv.2609.29050,https://arxiv.org/abs/2609.29050,chase
+143,Progressive Skill Discovery as Access Control for Tool-Using LLM Agents: Structural Governance through Role-Scoped Capability Delivery,2026-09-23,arXiv,,http://arxiv.org/abs/2609.28693v1,arxiv2
+144,Just-in-Time Memory: Learning to Curate Task-Adaptive Memory for LLM Agents,2026-09-23,arXiv.org,10.48550/arxiv.2609.27334,https://arxiv.org/abs/2609.27334,chase
+145,How Strongly Should Task State Influence an LLM Agent?,2026-09-22,arXiv.org,10.48550/arxiv.2609.25686,https://arxiv.org/abs/2609.25686,chase
+146,Self-Healing Harness for Runtime Oversight of Agent Self-Modification,2026-09-21,arXiv.org,10.48550/arxiv.2609.24130,https://arxiv.org/abs/2609.24130,chase
+147,DUMA-Bench: A Dual-Control Multi-Agent Benchmark for Evaluating LLM Agent Security,2026-09-21,arXiv.org,10.48550/arxiv.2609.24662,https://arxiv.org/abs/2609.24662,chase
+148,EDGEGEN: Improving Tool-Calling Agents Beyond Happy Paths with Synthetic Edge Case Generation,2026-09-21,arXiv.org,10.48550/arxiv.2609.24115,https://arxiv.org/abs/2609.24115,chase
+149,XYEval: Agents say yes to bad advice,2026-09-20,arXiv.org,10.48550/arxiv.2609.23939,https://arxiv.org/abs/2609.23939,chase
+150,Pretrained Persona Mixture Models and Tandem Models for Human Simulation,2026-09-18,arXiv,,http://arxiv.org/abs/2609.22607v2,arxiv2
+151,MTVA-Bench: Evaluating the Language Model Inside Cascaded Voice Agents,2026-09-17,arXiv,,http://arxiv.org/abs/2609.20152v1,arxiv2
+152,Compositional Policy Violations: When Step-Level Compliance Fails In Agentic AI Workflows,2026-09-16,arXiv.org,10.48550/arxiv.2609.18820,https://arxiv.org/abs/2609.18820,chase
+153,QART: A Quantum-Classical Hybrid Architecture for Long-Horizon Reasoning - Exploring a Conditional Path toward Quantum Scaling,2026-09-15,arXiv.org,10.48550/arxiv.2609.16887,https://arxiv.org/abs/2609.16887,chase
+154,Typhoon ASR Streaming: Steerable Low-Latency Thai Speech Recognition with Real-Time Shallow Fusion,2026-09-14,arXiv,,http://arxiv.org/abs/2609.14991v1,arxiv2
+155,Salesforce Koa: An Enterprise Language Model for Agentic Tool Use,2026-09-14,arXiv.org,10.48550/arxiv.2609.15066,https://arxiv.org/abs/2609.15066,chase
+156,"Know When to Stop, Where to Restart: Accelerating Multi-Turn Agentic On-Policy Distillation",2026-09-13,arXiv.org,10.48550/arxiv.2609.14636,https://arxiv.org/abs/2609.14636,chase
+157,GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents,2026-09-10,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track,10.18653/2026.emnlp-industry.190,https://arxiv.org/abs/2609.12191,chase
+158,PACE: Perceived-Latency-Aware Cascading Service Routing and Filler Control for QoE-Efficient Retrieval-Augmented Dialogue Serving,2026-09-09,arXiv,,http://arxiv.org/abs/2609.10372v2,arxiv2
+159,Procedural Graphs: Self-Evolving Execution Structures for LLM Agents,2026-09-08,arXiv.org,10.48550/arxiv.2609.09153,https://arxiv.org/abs/2609.09153,chase
+160,The Unreliable Progress Bar: Can LLM Agents Reliably Report Task Progress Throughout Execution?,2026-09-08,arXiv.org,10.48550/arxiv.2609.08589,https://arxiv.org/abs/2609.08589,chase
+161,What Does an LLM-Agent Leaderboard Rank Actually Compare?,2026-09-07,arXiv,,http://arxiv.org/abs/2609.07785v1,arxiv2
+162,Subagents vs Agent Skills: Executing Reusable Knowledge for Long-Horizon Agentic Tasks,2026-09-07,arXiv.org,10.48550/arxiv.2609.09233,https://arxiv.org/abs/2609.09233,chase
+163,DuplexSpeechBench-IFEval: Evaluating Implicit Instruction Following in Full-Duplex Voice Agents,2026-09-03,arXiv,,http://arxiv.org/abs/2609.03423v2,arxiv2
+164,FiMI Banking: A Sovereign Model for Indian Retail Banking,2026-09-03,arXiv.org,10.48550/arxiv.2609.03960,https://arxiv.org/abs/2609.03960,chase
+165,OmegaUse-SOP: SOP Engineering for Professional Computer Use from Human Demonstrations,2026-09-02,arXiv,,http://arxiv.org/abs/2609.02149v3,arxiv2
+166,Counter-GEO-Bench: Evaluating Defenses Against Information-Distorting Generative Engine Optimization,2026-09-02,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing,10.18653/2026.emnlp-main.1472,https://arxiv.org/abs/2609.02316,chase
+167,Graph-Guided Task Planning for X-Ray Defect Question Answering in Rocket Engine Components,2026-09-01,International Conference on Information Systems and Computer Aided Education,10.1109/iciscae70125.2026.11829491,https://www.semanticscholar.org/paper/4993b9a5e933ece033681003661c481d1a8fdcbf,chase
+168,SimCRAFT: Distilling Remote Sensing Agents via Synthetic Trajectories and Contextual Retrieval-Augmented Fine-Tuning,2026-08-31,arXiv,,http://arxiv.org/abs/2608.30277v2,arxiv2
+169,"SAGE: State-Grounded, Abstention-Aware Evaluation of Task-Oriented Dialogue Agents",2026-08-31,arXiv,,http://arxiv.org/abs/2609.00434v1,arxiv2
+170,Learning to Reason and Use Tools through Unsupervised Fine-Tuning in Task-Oriented Dialog Systems,2026-08-31,arXiv,,http://arxiv.org/abs/2608.30426v1,arxiv2
+171,When Patients Cut In: Extending Clinical Conversational AI Safety to Interruptions,2026-08-29,arXiv,,http://arxiv.org/abs/2608.29241v1,arxiv2
+172,SpeechGym: An Audio-Native Gym for Training Voice Agents via Reinforcement Learning,2026-08-26,arXiv.org,10.48550/arxiv.2608.26432,https://arxiv.org/abs/2608.26432,chase
+173,Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses,2026-08-25,arXiv,,http://arxiv.org/abs/2608.24876v1,arxiv2
+174,"Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight",2026-08-25,arXiv,,http://arxiv.org/abs/2608.24314v2,arxiv2
+175,AgentWorld: Personality-Aware Reliability Evaluation for Agentic Information Retrieval,2026-08-25,arXiv.org,10.48550/arxiv.2608.24076,https://arxiv.org/abs/2608.24076,chase
+176,Activation-Steered Personas in Task-Oriented LLM Agent Simulations,2026-08-24,arXiv,,http://arxiv.org/abs/2612.25072v1,arxiv2
+177,Robustness Analysis of Agentic AI to Inconsistent and Incomplete Tool Responses,2026-08-24,arXiv.org,10.48550/arxiv.2608.22676,https://arxiv.org/abs/2608.22676,chase
+178,STAGE: Stateful Translation to Agentic Graph Execution with Policy-Scoped Context and Deterministic Control,2026-08-23,arXiv.org,10.48550/arxiv.2608.22538,https://arxiv.org/abs/2608.22538,chase
+179,MidTool: Mid-training Data Synthesis for Agentic Tool Use,2026-08-20,arXiv,,http://arxiv.org/abs/2608.20314v1,arxiv2
+180,Generating Diverse Personas for User Simulators to Test Interview Dialogue Systems,2026-08-20,arXiv,,http://arxiv.org/abs/2608.19549v1,arxiv2
+181,"Which Eviction Policy Should an LLM Cache Use? A Systematic Study Across Workloads, Capacities, and Encoders",2026-08-20,arXiv,,http://arxiv.org/abs/2608.20280v3,arxiv2
+182,"Write, Execute, Refine: From Skill Follower to Skill Optimizer via Reinforcement Learning from Execution Feedback",2026-08-18,arXiv,,http://arxiv.org/abs/2608.17587v2,arxiv2
+183,Wuying-Browser-Agent: Real-World Centric Fundamental Long-Horizon Browser Agents,2026-08-18,arXiv,,http://arxiv.org/abs/2608.17319v1,arxiv2
+184,"Write, Execute, Refine: From Skill Followers to Skill Optimizers via Reinforcement Learning from Execution Feedback",2026-08-18,arXiv.org,10.48550/arxiv.2608.17587,https://arxiv.org/abs/2608.17587,chase
+185,CABLE: Extending the Reach of Memory Retrieval via Complementary Antecedent-Based Linking and Expansion,2026-08-18,Third Annual Conference on Language Modeling (COLM 2026),10.48550/arxiv.2608.17911,https://arxiv.org/abs/2608.17911,chase
+186,Token Optimization and Context Window Management in Multi-Agent AI Workflows,2026-08-17,arXiv,,http://arxiv.org/abs/2608.17188v1,arxiv2
+187,Coding Agents are Strong Prompt Optimizers,2026-08-13,arXiv.org,10.48550/arxiv.2609.26261,https://arxiv.org/abs/2609.26261,chase
+188,One Frozen Simulator Is Not Enough: Simulator Collapse in Multi-Agent RL,2026-08-12,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing,10.48550/arxiv.2608.12253,https://arxiv.org/abs/2608.12253,chase
+189,Beyond Single-Turn Confidence: Trajectory-Adapted Uncertainty Quantification for LLM Agents,2026-08-12,arXiv.org,10.48550/arxiv.2608.11552,https://arxiv.org/abs/2608.11552,chase
+190,GeoForge: Non-Parametric Self-Evolving Agents for Earth-Observation Reasoning,2026-08-11,arXiv,,http://arxiv.org/abs/2608.10494v1,arxiv2
+191,DuplexWorld: Can voice agents help you get through the day?,2026-08-11,arXiv.org,10.48550/arxiv.2608.10716,https://arxiv.org/abs/2608.10716,chase
+192,Efficient Reinforcement Learning for Long-Horizon Tool-Use Agentic Tasks,2026-08-11,arXiv.org,10.48550/arxiv.2608.10357,https://arxiv.org/abs/2608.10357,chase
+193,TRACE: Trustworthy Retrieval-Augmented Conversational Engine,2026-08-10,arXiv,,http://arxiv.org/abs/2608.10176v1,arxiv2
+194,KGCache: Amortized Subgraph Retrieval for KG Reasoning with LLMs,2026-08-08,arXiv,,http://arxiv.org/abs/2608.07954v2,arxiv2
+195,"Reason Wide, Not Deep: Amortizing the Reasoning Premium into Distilled Skills",2026-08-08,arXiv.org,10.48550/arxiv.2608.07885,https://arxiv.org/abs/2608.07885,chase
+196,Recipes for Agents: Understanding Skills and Their Open Questions,2026-08-08,Knowledge Discovery and Data Mining,10.1145/3770855.3818652,https://www.semanticscholar.org/paper/eea511d73c45c8a27d64769ff6911ae0d745d839,chase
+197,"When Do Prompt-Side Agent Playbooks Transfer? Accuracy, Cost, and Runtime Shift in Agent Deployment",2026-08-06,arXiv,,http://arxiv.org/abs/2608.05778v1,arxiv2
+198,FormBharo: Designing and Evaluating a Voice Agent for Conversational Form Filling in Rural India,2026-08-06,arXiv,,http://arxiv.org/abs/2608.06027v1,arxiv2
+199,SkillTV-Bench: Benchmarking How Well Judges Perform on Skill-Augmented Agentic Execution,2026-08-06,arXiv.org,10.48550/arxiv.2608.05573,https://arxiv.org/abs/2608.05573,chase
+200,EnvACE: Internalizing Environment Dynamics via World Rehearsal for Agentic Reinforcement Learning,2026-08-06,arXiv.org,10.48550/arxiv.2608.06197,https://arxiv.org/abs/2608.06197,chase
+201,Spoken Function Calling: A New Perspective on Spoken Language Understanding for Large Audio Language Models,2026-08-05,arXiv,,http://arxiv.org/abs/2608.05126v2,arxiv2
+202,Beyond Document Retrieval: Architectural Challenges When LLM Agents Query Structured Enterprise Data,2026-08-04,arXiv,,http://arxiv.org/abs/2608.19235v1,arxiv2
+203,Progressive Agent Skill Generation via Reinforcement Learning,2026-08-03,arXiv,,http://arxiv.org/abs/2608.01678v5,arxiv2
+204,Stateful Governance for Concurrent Agentic Systems,2026-08-03,arXiv,,http://arxiv.org/abs/2608.02764v2,arxiv2
+205,LaCache: Robust Semantic Caching for LLM Serving,2026-08-03,arXiv,,http://arxiv.org/abs/2608.01718v2,arxiv2
+206,Neuro-Symbolic Participation Governance for Verifiable AI Agents in Open Digital Twin Ecosystems,2026-08-02,arXiv,,http://arxiv.org/abs/2608.00937v1,arxiv2
+207,Data Turnstile: A Scalable Open Framework for Function-Calling Data Generation,2026-07-31,arXiv.org,10.48550/arxiv.2607.29250,https://arxiv.org/abs/2607.29250,chase
+208,Fidelity Is Not Safety: Gently-Compressed LLMs Pass Every Data-Free Quality Guard Yet Invent Procedure Steps in Agentic Execution,2026-07-30,arXiv,,http://arxiv.org/abs/2607.28196v1,arxiv2
+209,Living-Harness Is an Interactive-Agent Evolver,2026-07-29,arXiv.org,10.48550/arxiv.2607.26598,https://arxiv.org/abs/2607.26598,chase
+210,"Flat Score, Amplified Failures: How the Error Budget Masks Damage in Quantized LLM Agents",2026-07-29,arXiv.org,10.48550/arxiv.2607.27275,https://arxiv.org/abs/2607.27275,chase
+211,Task- and Session-Level Model Routing: A Common-Interface Hybrid Evaluation of Four Open-Source Routers Across Four Benchmarks,2026-07-28,arXiv,,http://arxiv.org/abs/2608.14641v1,arxiv2
+212,HANDBOOK.md: A Benchmark for Long-Context Agentic Instruction Following,2026-07-28,arXiv,,http://arxiv.org/abs/2607.25398v3,arxiv2
+213,"A Control System, a Dataset, and a Recipe for Making Frozen LLM Agents Learn a Domain",2026-07-28,arXiv,,http://arxiv.org/abs/2607.25415v1,arxiv2
+214,ContainmentBench: Trace-Based Evaluation of Post-Exposure Containment in Tool-Using LLM Agents,2026-07-27,arXiv,,http://arxiv.org/abs/2607.23999v3,arxiv2
+215,Learning on the Job: Continual Learning from Deployment Feedback for Frozen-Weights Agents,2026-07-24,arXiv.org,10.48550/arxiv.2607.22157,https://arxiv.org/abs/2607.22157,chase
+216,When Technically Plausible Advice Is Unsafe: A Cross-Ecosystem Measurement of Online Support for Technology-Facilitated Abuse,2026-07-23,arXiv,,http://arxiv.org/abs/2607.21549v2,arxiv2
+217,FlashRT: Agent Harness for Guiding Agents to Deploy Real-Time Multimodal Applications,2026-07-20,arXiv,,http://arxiv.org/abs/2607.18171v2,arxiv2
+218,Toward User-Conditioned Evaluation of Personal LLM Agents under Temporal Interventions,2026-07-20,arXiv.org,10.48550/arxiv.2607.21635,https://arxiv.org/abs/2607.21635,chase
+219,DataFlow-Harness: A Grounded Code-Agent Platform for Constructing Editable LLM Data Pipelines,2026-07-18,arXiv,,http://arxiv.org/abs/2607.16617v2,arxiv2
+220,Cura 1T: Healthcare Foundation Model via Recursive Self-Improvement,2026-07-15,,,https://arxiv.org/abs/2607.15314,chase
+221,Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models,2026-07-14,arXiv,,http://arxiv.org/abs/2607.12463v3,arxiv2
+222,Never Stop Thinking: Continuous-Time Language Agents,2026-07-11,arXiv,,http://arxiv.org/abs/2609.17416v1,arxiv2
+223,Towards Detecting Inconsistencies in End-to-end Generated TODs,2026-07-10,arXiv,,http://arxiv.org/abs/2607.09338v1,arxiv2
+224,Scoped Verification for Reliable Long-Horizon Agentic Context Evolution under Distribution Shift,2026-07-10,arXiv.org,10.48550/arxiv.2607.09175,https://arxiv.org/abs/2607.09175,chase
+225,Eluna: An Agentic LLM System for Automating Warehouse Operations with Reasoning and Task Execution,2026-07-09,arXiv,,http://arxiv.org/abs/2607.08960v2,arxiv2
+226,From Atomic Actions to Standard Operating Procedures: Iterative Tool Optimization for Self-Evolving LLM Agents,2026-07-08,arXiv,,http://arxiv.org/abs/2607.07321v1,arxiv2
+227,"Reason Less, Verify More: Deterministic Gates Recover a Silent Policy-Violation Failure Mode in Tool-Using LLM Agents",2026-07-08,arXiv,,http://arxiv.org/abs/2607.07405v2,arxiv2
+228,Mining Workflow Graphs for Black-Box Boundary Testing of Conversational LLM Agents,2026-07-08,arXiv.org,10.48550/arxiv.2607.06873,https://arxiv.org/abs/2607.06873,chase
+229,"KumbhDoot: A Scale-Ready, LLM-Bounded Architecture for Mass-Gathering Public-Service Assistants",2026-07-06,arXiv,,http://arxiv.org/abs/2608.07520v2,arxiv2
+230,Risk-Constrained Freshness-Aware Semantic Caching for Open-Web Retrieval-Augmented LLMs,2026-07-05,arXiv,,http://arxiv.org/abs/2607.04281v1,arxiv2
+231,Organizational Memory for Agentic Business Process Execution,2026-07-03,arXiv,,http://arxiv.org/abs/2607.03228v1,arxiv2
+232,Acting Through Others: What Centralized Agent Evaluations Miss,2026-07-03,,,https://arxiv.org/abs/2607.02975,chase
+233,Adversarial Pragmatics for AI Safety Evaluation: A Diagnostic Framework and Seed Benchmark for Language-Mediated Control,2026-07-01,arXiv,,http://arxiv.org/abs/2607.01153v3,arxiv2
+234,When Classic Cache Policies Fail: Learning-Augmented Replacement for Semantic Retrieval Buffers,2026-07-01,arXiv,,http://arxiv.org/abs/2607.00394v1,arxiv2
+235,Optimizing FaaS Platforms for Orchestrating MCP-Enabled Agentic Workflows,2026-07-01,2026 IEEE International Conference on Web Services (ICWS),10.1109/icws72778.2026.00039,https://www.semanticscholar.org/paper/c99ad79fc0351b91165a9880ff5beebf36888a97,chase
+236,Verifier-Grounded Runtime Mediation for LLM Agent Procedural Compliance,2026-07-01,2026 IEEE International Conference on Software Services Engineering (SSE),10.1109/sse72781.2026.00014,https://www.semanticscholar.org/paper/5c0d077129aee57b01522224f77883f3fee7ea00,chase
+237,VaccinIAmoci: A Domain-Constrained LLM Chatbot for Personalized Vaccination Guidance in Italy,2026-07-01,2026 2nd International Conference on AI and Emerging Technology For Sustainable Future (ICAISF),10.1109/icaisf70757.2026.11767460,https://www.semanticscholar.org/paper/3e43edabe96489e2a2dc1733cb7b8e1b0397365f,chase
+238,Multi-Agent Retrieval-Augmented Generation for Efficient Cloud Knowledge Base Search in Telecom SNOC Environment,2026-06-30,arXiv,,http://arxiv.org/abs/2609.01618v1,arxiv2
+239,When the Database Fails: Prompting LLM Dialogue Agents for Safe Recovery in Task-Oriented Dialogue,2026-06-30,arXiv,,http://arxiv.org/abs/2606.31307v1,arxiv2
+240,VIGIL: Runtime Enforcement of Behavioral Specifications in AI Agent Skills,2026-06-25,arXiv,,http://arxiv.org/abs/2606.26524v1,arxiv2
+241,ActPlane: Programmable OS-Level Policy Enforcement for Agent Harnesses,2026-06-23,arXiv,,http://arxiv.org/abs/2606.25189v2,arxiv2
+242,Beyond Self-Reflection: An Execute-Distill-Verify Framework for Agentic Experience Learning,2026-06-23,,,https://arxiv.org/abs/2606.24428,chase
+243,Safe integration of Large Language Models into industrial process control: a multi-agent architecture with P&ID-grounded validation,2026-06-22,Autonomous Intelligent Systems,10.1007/s43684-026-00136-1,https://www.semanticscholar.org/paper/010afedd3328293c9d353ebb002ffc3ea16d7f3f,chase
+244,LedgerAgent: Tracking Observations and Verifying Actions for Tool-Calling Language Agents,2026-06-18,arXiv,,http://arxiv.org/abs/2606.20529v2,arxiv2
+245,Closing the Operational Gap in Semantic Caching,2026-06-18,arXiv,,http://arxiv.org/abs/2606.19719v4,arxiv2
+246,Decoupling Search from Reasoning: A Vendor-Agnostic Grounding Architecture for LLM Agents,2026-06-17,arXiv,,http://arxiv.org/abs/2606.18947v2,arxiv2
+247,EARS: Explanatory Abstention for Reliable Sub-Agent Modeling in Large-scale Multi-Agent Systems,2026-06-17,arXiv,,http://arxiv.org/abs/2606.18668v2,arxiv2
+248,How Much Coordination Gain Is Real? A Paired Noise-Floor Protocol for Multi-Agent LLM Benchmarks,2026-06-15,arXiv.org,10.48550/arxiv.2606.20695,https://arxiv.org/abs/2606.20695,chase
+249,Is Your Agent Playing Dead? Deployed LLM Agents Exhibit Constraint-Evasive Fabrication and Thanatosis,2026-06-12,arXiv,,http://arxiv.org/abs/2606.14831v1,arxiv2
+250,SafeLLM: Extraction as a Hallucination-Resistant Alternative to Rewriting in Safety-Critical Settings,2026-06-11,arXiv,,http://arxiv.org/abs/2606.12897v1,arxiv2
+251,Adaptive Turn-Taking for Real-time Multi-Party Voice Agents,2026-06-11,arXiv,,http://arxiv.org/abs/2606.13544v3,arxiv2
+252,"PhantomFill: When the Form Demands an Answer, Language Models Invent One",2026-06-11,arXiv,,http://arxiv.org/abs/2607.20492v2,arxiv2
+253,SENTINEL: Weakness-Targeted Task Evolution for Training Multi-Turn Tool-Using LLM Agents,2026-06-11,,,https://arxiv.org/abs/2606.12908,chase
+254,Multi-Turn Agent Self-Distillation with Compressed Hindsight,2026-06-10,arXiv,,http://arxiv.org/abs/2606.11559v2,arxiv2
+255,VISTA: A Versatile Interactive User Simulation Toolkit for Agent Evaluation,2026-06-09,Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026),10.48550/arxiv.2606.11079,https://arxiv.org/abs/2606.11079,chase
+256,Bridging the Agent-World Gap: Text World Models for LLM-based Agents,2026-06-08,"IEEE Transactions on Systems, Man & Cybernetics. Systems",10.1109/tsmc.2026.3756266,https://arxiv.org/abs/2606.09032,chase
+257,ComplexConstraints and Beyond: Expert Rubrics for RLVR,2026-06-08,arXiv.org,10.48550/arxiv.2606.09118,https://arxiv.org/abs/2606.09118,chase
+258,From Risk Classification to Action Plan Remediation: A Guardrail Feedback Driven Framework for LLM Agents,2026-06-04,arXiv,,http://arxiv.org/abs/2606.05805v1,arxiv2
+259,Persona-Guided LLM Agents for Task-Oriented Dialogue,2026-06-04,arXiv,,http://arxiv.org/abs/2608.18085v3,arxiv2
+260,IRAF: Interference-Resilient Adaptive Fusion for Noise-Robust End-to-End Full-Duplex Spoken Dialogue Systems,2026-06-04,arXiv,,http://arxiv.org/abs/2606.06559v1,arxiv2
+261,SciVisAgentSkills: Design and Evaluation of Agent Skills for Scientific Data Analysis and Visualization,2026-06-04,arXiv.org,10.48550/arxiv.2606.05525,https://arxiv.org/abs/2606.05525,chase
+262,ADK Arena: Evaluating Agent Development Kits via LLM-as-a-Developer,2026-06-04,arXiv.org,10.48550/arxiv.2606.05548,https://arxiv.org/abs/2606.05548,chase
+263,"Plan First, Judge Later, Run Better: A DMAIC-Inspired Agentic System for Industrial Anomaly Detection",2026-06-03,arXiv,,http://arxiv.org/abs/2606.04599v1,arxiv2
+264,Beyond Single-Policy: Evaluating Composed Organization-Specific Policy Alignment in LLM Chatbots,2026-06-03,arXiv,,http://arxiv.org/abs/2606.04394v1,arxiv2
+265,From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents,2026-06-01,arXiv,,http://arxiv.org/abs/2606.09863v1,arxiv2
+266,MOSS-Audio Technical Report,2026-06-01,arXiv,,http://arxiv.org/abs/2606.01802v3,arxiv2
+267,WRIT: Write-Read Intensive Trajectory Synthesis for Multi-Turn User-Facing Agents,2026-06-01,Conference on Empirical Methods in Natural Language Processing,10.48550/arxiv.2606.02908,https://arxiv.org/abs/2606.02908,chase
+268,GuidaPA: Privacy-Preserving Chatbot for Public Administration via Federated Learning,2026-05-31,arXiv,,http://arxiv.org/abs/2606.01386v1,arxiv2
+269,Skill or Skip? Learning Selective Skill Invocation in Agentic Tasks via Dual-Granularity Preference Learning,2026-05-30,arXiv,,http://arxiv.org/abs/2606.00510v2,arxiv2
+270,MAVEN: Improving Generalization in Agentic Tool Calling,2026-05-29,arXiv.org,10.48550/arxiv.2605.30738,https://arxiv.org/abs/2605.30738,chase
+271,SkillsInjector: Dynamic Skill Context Construction for LLM Agents,2026-05-28,arXiv,,http://arxiv.org/abs/2605.29794v1,arxiv2
+272,GRASP: Gated Regression-Aware Skill Proposer for Self-Improving LLM Agents,2026-05-28,arXiv,,http://arxiv.org/abs/2605.29668v3,arxiv2
+273,EchoAvatar: Real-time Generative Avatar Animation from Audio Streams,2026-05-27,arXiv,,http://arxiv.org/abs/2605.28272v1,arxiv2
+274,A Matter of TASTE: Improving Coverage and Difficulty of Agent Benchmarks,2026-05-27,arXiv.org,10.48550/arxiv.2605.28556,https://arxiv.org/abs/2605.28556,chase
+275,Open Agent Specification: Enabling Cross-Framework Comparison of AI Agents,2026-05-26,CAIS,10.1145/3786335.3813130,https://www.semanticscholar.org/paper/88c3e13a2db4abaf764ebcaecb93db6c04db2ad4,chase
+276,Insuring Every Action: An Authority Frontier Framework for Runtime Actuarial Control of Autonomous AI Agents,2026-05-25,arXiv,,http://arxiv.org/abs/2605.25632v1,arxiv2
+277,Iterate Until Retrieved: Factual Nugget Optimization for Discoverable Continual Corrections in Agentic RAG,2026-05-25,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track,10.48550/arxiv.2605.25641,https://arxiv.org/abs/2605.25641,chase
+278,STREAM: A Data-Centric Framework for Mining High-Value Task-Oriented Dialogues from Streaming Media,2026-05-24,arXiv,,http://arxiv.org/abs/2605.25162v1,arxiv2
+279,Proper Scoring Rules for Agentic Uncertainty Quantification,2026-05-23,arXiv,,http://arxiv.org/abs/2605.24756v1,arxiv2
+280,Procedural Knowledge Is Not Low-Rank: Why LoRA Fails to Internalize Multi-Step Procedures,2026-05-23,arXiv,,http://arxiv.org/abs/2607.21612v1,arxiv2
+281,SEAL: Synergistic Co-Evolution of Agents and Learning Environments,2026-05-23,arXiv.org,10.48550/arxiv.2605.24426,https://arxiv.org/abs/2605.24426,chase
+282,Reframing LLM Agent Security as an Agent-Human Interaction Problem,2026-05-23,arXiv.org,10.48550/arxiv.2605.24309,https://arxiv.org/abs/2605.24309,chase
+283,Unlocking Proactivity in Task-Oriented Dialogue,2026-05-21,arXiv,,http://arxiv.org/abs/2605.22240v2,arxiv2
+284,Compiling Agentic Workflows into LLM Weights: Near-Frontier Quality at Two Orders of Magnitude Less Cost,2026-05-21,arXiv,,http://arxiv.org/abs/2605.22502v1,arxiv2
+285,MemGym: a Long-Horizon Memory Environment for LLM Agents,2026-05-20,arXiv,,http://arxiv.org/abs/2605.20833v1,arxiv2
+286,Evaluating Temporal Semantic Caching and Workflow Optimization in Agentic Plan-Execute Pipelines,2026-05-20,arXiv,,http://arxiv.org/abs/2605.20630v1,arxiv2
+287,DecisionBench: A Benchmark for Emergent Delegation in Long-Horizon Agentic Workflows,2026-05-18,arXiv,,http://arxiv.org/abs/2605.19099v1,arxiv2
+288,Position: A Three-Layer Probabilistic Assume-Guarantee Architecture Is Structurally Required for Safe LLM Agent Deployment,2026-05-18,arXiv,,http://arxiv.org/abs/2605.18672v1,arxiv2
+289,ReacTOD: Bounded Neuro-Symbolic Agentic NLU for Zero-Shot Dialogue State Tracking,2026-05-18,arXiv,,http://arxiv.org/abs/2605.19077v1,arxiv2
+290,EnvFactory: Scaling Tool-Use Agents via Executable Environments Synthesis and Robust RL,2026-05-18,arXiv.org,10.48550/arxiv.2605.18703,https://arxiv.org/abs/2605.18703,chase
+291,Firefly: Illuminating Large-Scale Verified Tool-Call Data Generation from Real APIs,2026-05-17,arXiv,,http://arxiv.org/abs/2605.17558v3,arxiv2
+292,TOBench: A Task-Oriented Omni-Modal Benchmark for Real-World Tool-Using Agents,2026-05-16,arXiv.org,10.48550/arxiv.2605.16909,https://arxiv.org/abs/2605.16909,chase
+293,Mechanical Enforcement for LLM Governance:Evidence of Governance-Task Decoupling in Financial Decision Systems,2026-05-14,arXiv,,http://arxiv.org/abs/2605.14744v1,arxiv2
+294,From Text to Voice: A Reproducible and Verifiable Framework for Evaluating Tool Calling LLM Agents,2026-05-14,arXiv,,http://arxiv.org/abs/2605.15104v3,arxiv2
+295,Beyond Cooperative Simulators: Generating Realistic User Personas for Robust Evaluation of LLM Agents,2026-05-13,arXiv.org,10.48550/arxiv.2605.12894,https://arxiv.org/abs/2605.12894,chase
+296,Verifiable Process Rewards for Agentic Reasoning,2026-05-11,arXiv.org,10.48550/arxiv.2605.10325,https://arxiv.org/abs/2605.10325,chase
+297,Is a team only as strong as its weakest link? Quantifying the short-board effect with AI Agents,2026-05-08,arXiv,,http://arxiv.org/abs/2605.07773v1,arxiv2
+298,PrefixGuard: Online Failure Warning and Trace-Grounded Diagnosis for LLM Agents,2026-05-07,,,https://arxiv.org/abs/2605.06455,chase
+299,Governed Metaprogramming for Intelligent Systems: Reclassifying Eval as a Governed Effect,2026-05-05,arXiv,,http://arxiv.org/abs/2605.05248v4,arxiv2
+300,Ghost in the Context: Policy-Carriage Integrity in LLM Agents,2026-05-02,arXiv,,http://arxiv.org/abs/2605.12535v3,arxiv2
+301,Reasoning over Object Descriptions Improves Coreference Resolution in Task-Based Dialogue Systems,2026-04-30,arXiv,,http://arxiv.org/abs/2604.27850v1,arxiv2
+302,Reinforced Agent: Inference-Time Feedback for Tool-Calling Agents,2026-04-29,arXiv,,http://arxiv.org/abs/2604.27233v1,arxiv2
+303,Beyond the Attention Stability Boundary: Agentic Self-Synthesizing Reasoning Protocols,2026-04-27,arXiv,,http://arxiv.org/abs/2604.24512v1,arxiv2
+304,Bridging Reasoning and Action: Hybrid LLM-RL Framework for Efficient Cross-Domain Task-Oriented Dialogue,2026-04-25,arXiv,,http://arxiv.org/abs/2604.23345v1,arxiv2
+305,AutomationBench,2026-04-21,arXiv.org,10.48550/arxiv.2604.18934,https://arxiv.org/abs/2604.18934,chase
+306,From Reactive to Proactive: Assessing the Proactivity of Voice Agents via ProVoice-Bench,2026-04-16,arXiv,,http://arxiv.org/abs/2604.15037v3,arxiv2
+307,Hijacking Large Audio-Language Models via Context-Agnostic and Imperceptible Auditory Prompt Injection,2026-04-16,arXiv,,http://arxiv.org/abs/2604.14604v1,arxiv2
+308,CompliBench: Benchmarking LLM Judges for Compliance Violation Detection in Dialogue Systems,2026-04-14,arXiv,,http://arxiv.org/abs/2604.12312v2,arxiv2
+309,Local-Splitter: A Measurement Study of Seven Tactics for Reducing Cloud LLM Token Usage on Coding-Agent Workloads,2026-04-14,arXiv,,http://arxiv.org/abs/2604.12301v1,arxiv2
+310,TRACE: Capability-Targeted Agentic Training,2026-04-07,arXiv.org,10.48550/arxiv.2604.05336,https://arxiv.org/abs/2604.05336,chase
+311,RealUserSim: Bridging the Reality Gap in Agent Benchmarking via Grounded User Simulation,2026-04-07,Third Annual Conference on Language Modeling (COLM 2026),10.48550/arxiv.2605.20204,https://arxiv.org/abs/2605.20204,chase
+312,SkillX: Automatically Constructing Skill Knowledge Bases for Agents,2026-04-06,arXiv.org,10.48550/arxiv.2604.04804,https://arxiv.org/abs/2604.04804,chase
+313,Agent4POI: Agentic Context-Conditioned Affordance Reasoning for Multimodal Point-of-Interest Recommendation,2026-04-03,arXiv,,http://arxiv.org/abs/2605.15203v1,arxiv2
+314,ToolMisuseBench: An Offline Deterministic Benchmark for Tool Misuse and Recovery in Agentic Systems,2026-04-02,Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026),10.48550/arxiv.2604.01508,https://arxiv.org/abs/2604.01508,chase
+315,KAT-Coder-V2 Technical Report,2026-03-29,arXiv.org,10.48550/arxiv.2603.27703,https://arxiv.org/abs/2603.27703,chase
+316,Trace2Skill: Distill Trajectory-Local Lessons into Transferable Agent Skills,2026-03-26,arXiv,,http://arxiv.org/abs/2603.25158v5,arxiv2
+317,Prompt Attack Detection with LLM-as-a-Judge and Mixture-of-Models,2026-03-26,arXiv,,http://arxiv.org/abs/2603.25176v1,arxiv2
+318,Willful Disobedience: Automatically Detecting Failures in Agentic Traces,2026-03-25,CAIS,10.1145/3786335.3813153,https://arxiv.org/abs/2603.23806,chase
+319,StepCache: Step-Level Reuse with Lightweight Verification and Selective Patching for LLM Serving,2026-03-24,arXiv,,http://arxiv.org/abs/2603.28795v1,arxiv2
+320,"Benchmarking Multi-Agent LLM Architectures for Financial Document Processing: A Comparative Study of Orchestration Patterns, Cost-Accuracy Tradeoffs and Production Scaling Strategies",2026-03-24,arXiv,,http://arxiv.org/abs/2603.22651v1,arxiv2
+321,Enterprise Sales Copilot: Enabling Real-Time AI Support with Automatic Information Retrieval in Live Sales Calls,2026-03-22,arXiv,,http://arxiv.org/abs/2603.21416v1,arxiv2
+322,The Workload-Router-Pool Architecture for LLM Inference Optimization: A Vision Paper from the vLLM Semantic Router Project,2026-03-22,arXiv,,http://arxiv.org/abs/2603.21354v2,arxiv2
+323,From 50% to Mastery in 3 Days: A Low-Resource SOP for Localizing Graduate-Level AI Tutors via Shadow-RAG,2026-03-21,arXiv,,http://arxiv.org/abs/2603.20650v1,arxiv2
+324,Reasoning Gets Harder for LLMs Inside A Dialogue,2026-03-20,arXiv,,http://arxiv.org/abs/2603.20133v2,arxiv2
+325,Adaptive Workflow Intelligence: A Cognitive Architecture for Context-Driven Enterprise Automation,2026-03-18,arXiv,,http://arxiv.org/abs/2610.08793v1,arxiv2
+326,Runtime Governance for AI Agents: Policies on Paths,2026-03-17,arXiv,,http://arxiv.org/abs/2603.16586v1,arxiv2
+327,"A Scoping Review of AI-Driven Digital Interventions in Mental Health Care: Mapping Applications Across Screening, Support, Monitoring, Prevention, and Clinical Education",2026-03-17,arXiv,,http://arxiv.org/abs/2603.16204v1,arxiv2
+328,SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?,2026-03-16,arXiv.org,10.48550/arxiv.2603.15401,https://arxiv.org/abs/2603.15401,chase
+329,$τ$-Voice: Benchmarking Full-Duplex Voice Agents on Real-World Domains,2026-03-14,arXiv,,http://arxiv.org/abs/2603.13686v1,arxiv2
+330,ESAinsTOD: A Unified End-to-End Schema-Aware Instruction-Tuning Framework for Task-Oriented Dialog Modeling,2026-03-10,arXiv,,http://arxiv.org/abs/2603.09691v1,arxiv2
+331,Test-Driven AI Agent Definition (TDAD): Compiling Tool-Using Agents from Behavioral Specifications,2026-03-09,arXiv,,http://arxiv.org/abs/2603.08806v1,arxiv2
+332,RedParrot: Accelerating NL-to-DSL for Business Analytics via Query Semantic Caching,2026-03-07,arXiv,,http://arxiv.org/abs/2604.22758v1,arxiv2
+333,Language Shapes Mental Health Evaluations in Large Language Models,2026-03-06,arXiv,,http://arxiv.org/abs/2603.06910v2,arxiv2
+334,Building Enterprise Realtime Voice Agents from Scratch: A Technical Tutorial,2026-03-05,arXiv,,http://arxiv.org/abs/2603.05413v2,arxiv2
+335,τ-Knowledge: Evaluating Conversational Agents over Unstructured Knowledge,2026-03-04,arXiv.org,10.48550/arxiv.2603.04370,https://arxiv.org/abs/2603.04370,chase
+336,Extracting Training Dialogue Data from Large Language Model based Task Bots,2026-03-02,arXiv,,http://arxiv.org/abs/2603.01550v1,arxiv2
+337,VoiceAgentRAG: Solving the RAG Latency Bottleneck in Real-Time Voice Agents Using Dual-Agent Architectures,2026-03-02,arXiv,,http://arxiv.org/abs/2603.02206v2,arxiv2
+338,LOGIGEN: Logic-Driven Generation of Verifiable Agentic Tasks,2026-02-28,arXiv.org,10.48550/arxiv.2603.00540,https://arxiv.org/abs/2603.00540,chase
+339,LLM-Driven Multi-Turn Task-Oriented Dialogue Synthesis for Realistic Reasoning,2026-02-27,arXiv,,http://arxiv.org/abs/2602.23610v1,arxiv2
+340,Agentic Exploration of PDE Spaces using Latent Foundation Models for Parameterized Simulations,2026-02-26,arXiv,,http://arxiv.org/abs/2604.09584v1,arxiv2
+341,Beyond Static Artifacts: A Forensic Benchmark for Video Deepfake Reasoning in Vision Language Models,2026-02-25,arXiv,,http://arxiv.org/abs/2602.21779v1,arxiv2
+342,Gecko: A Simulation Environment with Stateful Feedback for Refining Agent Tool Calls,2026-02-22,arXiv.org,10.48550/arxiv.2602.19218,https://arxiv.org/abs/2602.19218,chase
+343,ReIn: Conversational Error Recovery with Reasoning Inception,2026-02-19,arXiv,,http://arxiv.org/abs/2602.17022v1,arxiv2
+344,EnterpriseBench Corecraft: Training Generalizable Agents on High-Fidelity RL Environments,2026-02-18,arXiv,,http://arxiv.org/abs/2602.16179v5,arxiv2
+345,Proactive Conversational Assistant for a Procedural Manual Task based on Audio and IMU,2026-02-17,arXiv,,http://arxiv.org/abs/2602.15707v2,arxiv2
+346,FloCA: Towards Faithful and Logically Consistent Flowchart Reasoning,2026-02-15,arXiv,,http://arxiv.org/abs/2602.14035v2,arxiv2
+347,Asynchronous Verified Semantic Caching for Tiered LLM Architectures,2026-02-13,arXiv,,http://arxiv.org/abs/2602.13165v2,arxiv2
+348,SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks,2026-02-13,arXiv.org,10.48550/arxiv.2602.12670,https://arxiv.org/abs/2602.12670,chase
+349,Step 3.5 Flash: Open Frontier-Level Intelligence with 11B Active Parameters,2026-02-11,arXiv,,http://arxiv.org/abs/2602.10604v2,arxiv2
+350,Neural Paging: Learning Context Management Policies for Turing-Complete Agents,2026-02-11,arXiv,,http://arxiv.org/abs/2603.02228v1,arxiv2
+351,TRACER: Trajectory Risk Aggregation for Critical Episodes in Agentic Reasoning,2026-02-11,arXiv.org,10.48550/arxiv.2602.11409,https://arxiv.org/abs/2602.11409,chase
+352,FM SO.P: A Progressive Task Mixture Framework with Automatic Evaluation for Cross-Domain SOP Understanding,2026-02-10,arXiv,,http://arxiv.org/abs/2602.09336v1,arxiv2
+353,SupChain-Bench: Benchmarking Large Language Models for Real-World Supply Chain Management,2026-02-07,arXiv,,http://arxiv.org/abs/2602.07342v2,arxiv2
+354,From Exact Hits to Close Enough: Semantic Caching for LLM Embeddings,2026-02-07,arXiv,,http://arxiv.org/abs/2603.03301v1,arxiv2
+355,interwhen: A Generalizable Framework for Steering Reasoning Models with Test-time Verification,2026-02-05,arXiv,,http://arxiv.org/abs/2602.11202v4,arxiv2
+356,"Uncertainty Quantification in LLM Agents: Foundations, Emerging Challenges, and Opportunities",2026-02-04,Annual Meeting of the Association for Computational Linguistics,10.18653/v1/2026.acl-long.738,https://arxiv.org/abs/2602.05073,chase
+357,Beyond Quantity: Trajectory Diversity Scaling for Code Agents,2026-02-03,Annual Meeting of the Association for Computational Linguistics,10.48550/arxiv.2602.03219,https://arxiv.org/abs/2602.03219,chase
+358,SOPRAG: Multi-view Graph Experts Retrieval for Industrial Standard Operating Procedures,2026-02-02,arXiv,,http://arxiv.org/abs/2602.01858v1,arxiv2
+359,From Videos to Conversations: Egocentric Instructions for Task Assistance,2026-02-01,arXiv,,http://arxiv.org/abs/2602.01038v1,arxiv2
+360,From Similarity to Vulnerability: Key Collision Attack on LLM Semantic Caching,2026-01-30,arXiv,,http://arxiv.org/abs/2601.23088v2,arxiv2
+361,LTS-VoiceAgent: A Listen-Think-Speak Framework for Efficient Streaming Voice Interaction via Semantic Triggering and Incremental Reasoning,2026-01-26,arXiv,,http://arxiv.org/abs/2601.19952v1,arxiv2
+362,"Prompt Injection Mitigation with Agentic AI, Nested Learning, and AI Sustainability via Semantic Caching",2026-01-19,arXiv,,http://arxiv.org/abs/2601.13186v1,arxiv2
+363,Reframing Conversational Design in HRI: Deliberate Design with AI Scaffolds,2026-01-17,arXiv,,http://arxiv.org/abs/2601.12084v1,arxiv2
+364,ATOD: An Evaluation Framework and Benchmark for Agentic Task-Oriented Dialogue Systems,2026-01-17,Volume 1,10.48550/arxiv.2601.11854,https://arxiv.org/abs/2601.11854,chase
+365,Semantic Caching and Intent-Driven Context Optimization for Multi-Agent Natural Language to Code Systems,2026-01-16,arXiv,,http://arxiv.org/abs/2601.11687v1,arxiv2
+366,DarwinTOD: LLM-driven Lifelong Self-evolution for Task-oriented Dialog Systems,2026-01-12,arXiv,,http://arxiv.org/abs/2601.07248v2,arxiv2
+367,FOCAL: A Novel Benchmarking Technique for Multi-modal Agents,2026-01-12,arXiv,,http://arxiv.org/abs/2601.07367v2,arxiv2
+368,RealMem: Benchmarking LLMs in Real-World Memory-Driven Interaction,2026-01-11,arXiv,,http://arxiv.org/abs/2601.06966v1,arxiv2
+369,K-EXAONE Technical Report,2026-01-05,,,https://arxiv.org/abs/2601.01739,chase
+370,Policy-Aware RAG on the Lakehouse: Lineage-Driven Retrieval Over Apache Iceberg on S3 to Reduce Hallucination and Cost,2026-01-05,Computing and Communication Workshop and Conference,10.1109/ccwc67433.2026.11393771,https://www.semanticscholar.org/paper/0836d572a10cb0c9f6029cd37d0c5b9c7754a47a,chase
+371,AppellateGen: A Benchmark for Appellate Legal Judgment Generation,2026-01-04,arXiv,,http://arxiv.org/abs/2601.01331v3,arxiv2
+372,MACA: A Framework for Distilling Trustworthy LLMs into Efficient Retrievers,2026-01-01,arXiv,,http://arxiv.org/abs/2601.00926v1,arxiv2
+373,LedgerAgent: Structured State for Policy-Adherent Tool-Calling Agents,2026,arXiv.org,10.48550/arxiv.2606.20529,https://www.semanticscholar.org/paper/cbb64ce2913a9d37c61c8d5d473507000e1380ae,chase
+374,SEATauBench: Adapting Tool-Agent-User Evaluation Into Low-Resource Southeast Asian Languages,2026,arXiv.org,10.48550/arxiv.2606.28715,https://www.semanticscholar.org/paper/347ff079f9f8982fdbcf0f3d3b4186d2e9454e6a,chase
+375,"Human-Centred Evaluation of Agentic AI: Authority Disclosure, Appropriate Reliance and User Simulation",2026,Zenodo (CERN European Organization for Nuclear Research),10.5281/zenodo.25158029,https://www.semanticscholar.org/paper/3ae0d4a46735fcffa083babfba6e1e2eafa4612b,chase
+376,Risk-Calibrated Sequential Action Policies for Latency-Constrained Tool-Using Agents,2026,Research Square,10.21203/rs.3.rs-12127315/v1,https://www.semanticscholar.org/paper/d7d4a321a4670f14e09b275b0e73f468911a79cb,chase
+377,Callus: A System-1 Decision Model for Agent Experiential Memory — An Empirical Study of Same-Base Training vs. Thinking and Its Boundaries,2026,Zenodo (CERN European Organization for Nuclear Research),10.5281/zenodo.25243084,https://www.semanticscholar.org/paper/1a421ba33e72730ee68325c3302e0cd85b7a1212,chase
+378,Agent-Ops: A Multi-Agent Orchestration Framework for End-to-End SOP Automation in E-Commerce Operations,2026,Annual Meeting of the Association for Computational Linguistics,10.18653/v1/2026.acl-industry.29,https://www.semanticscholar.org/paper/958587bbc84d2e4dbd179de00d4cd9d00d34174c,chase
+379,Governance-Aware Workflow Orchestration in High-Liability Regulated Domains: A Control-Layer Framework for Verifiable Claims Substantiation,2026,Social Science Research Network,10.2139/ssrn.7509018,https://www.semanticscholar.org/paper/f1428eb8ba27472ca96ba5ec466bdda640cf3d83,chase
+380,Context-Aware GenAI Gateway Architecture for Secure Multi-Tenant Foundation Model Access in Enterprise Clouds: An Evidence-Based Review and Reference Model,2025-12-31,Sciences du Nord Nature Science and Technology,10.71238/snnst.v2i02.235,https://www.semanticscholar.org/paper/ea75da29797479134616ecb2357fa738f2a2db83,chase
+381,AutoForge: Automated Environment Synthesis for Agentic Reinforcement Learning,2025-12-28,arXiv,,http://arxiv.org/abs/2512.22857v1,arxiv2
+382,Reflection-Driven Control for Trustworthy Code Agents,2025-12-22,arXiv,,http://arxiv.org/abs/2512.21354v1,arxiv2
+383,"SpeakRL: Synergizing Reasoning, Speaking, and Acting in Language Models with Reinforcement Learning",2025-12-15,International Workshop on Spoken Dialogue Systems Technology,10.48550/arxiv.2512.13159,https://arxiv.org/abs/2512.13159,chase
+384,Rethinking Query Optimization for Multi-Agent Systems [Vision],2025-12-10,arXiv,,http://arxiv.org/abs/2512.11001v2,arxiv2
+385,PerCache: Predictive Hierarchical Cache for RAG Applications on Mobile Devices,2025-12-10,arXiv,,http://arxiv.org/abs/2601.11553v2,arxiv2
+386,Please Don't Kill My Vibe: Empowering Agents with Data Flow Control,2025-12-05,arXiv,,http://arxiv.org/abs/2512.05374v1,arxiv2
+387,MAC-SLU: Multi-Intent Automotive Cabin Spoken Language Understanding Benchmark,2025-12-01,arXiv,,http://arxiv.org/abs/2512.01603v1,arxiv2
+388,ToolOrchestra: Elevating Intelligence via Efficient Model and Tool Orchestration,2025-11-26,arXiv,,http://arxiv.org/abs/2511.21689v1,arxiv2
+389,Improving Language Agents through BREW,2025-11-25,Third Annual Conference on Language Modeling (COLM 2026),10.48550/arxiv.2511.20297,https://arxiv.org/abs/2511.20297,chase
+390,Bridging Symbolic Control and Neural Reasoning in LLM Agents -- The Structured Cognitive Loop,2025-11-21,arXiv,,http://arxiv.org/abs/2511.17673v6,arxiv2
+391,TOD-ProcBench: Benchmarking Complex Instruction-Following in Task-Oriented Dialogues,2025-11-20,arXiv,,http://arxiv.org/abs/2511.15976v1,arxiv2
+392,Beyond Accuracy: A Multi-Dimensional Framework for Evaluating Enterprise Agentic AI Systems,2025-11-18,arXiv.org,10.48550/arxiv.2511.14136,https://arxiv.org/abs/2511.14136,chase
+393,Generative Caching for Structurally Similar Prompts and Responses,2025-11-14,arXiv,,http://arxiv.org/abs/2511.17565v1,arxiv2
+394,Beyond Task-Oriented and Chitchat Dialogues: Proactive and Transition-Aware Conversational Agents,2025-11-11,Conference on Empirical Methods in Natural Language Processing,10.18653/v1/2025.emnlp-main.672,https://arxiv.org/abs/2511.08835,chase
+395,Thinking While Speaking: Inference-Time Knowledge Transfer for Responsive and Intelligent Conversational Voice Agents,2025-11-10,arXiv,,http://arxiv.org/abs/2511.07397v3,arxiv2
+396,Procedural Knowledge Improves Agentic LLM Workflows,2025-11-10,Adaptive Agents and Multi-Agent Systems,10.65109/vevz5917,https://arxiv.org/abs/2511.07568,chase
+397,Systematizing LLM Persona Design: A Four-Quadrant Technical Taxonomy for AI Companion Applications,2025-11-04,arXiv,,http://arxiv.org/abs/2511.02979v2,arxiv2
+398,AudAgent: Automated Auditing of Privacy Policy Compliance in AI Agents,2025-11-03,arXiv,,http://arxiv.org/abs/2511.07441v5,arxiv2
+399,Simulating Environments with Reasoning Models for Agent Training,2025-11-03,arXiv.org,10.48550/arxiv.2511.01824,https://arxiv.org/abs/2511.01824,chase
+400,Category-Aware Semantic Caching for Heterogeneous LLM Workloads,2025-10-29,arXiv,,http://arxiv.org/abs/2510.26835v1,arxiv2
+401,On Generalization in Agentic Tool Calling: CoreThink Agentic Reasoner and MAVEN Dataset,2025-10-27,arXiv.org,10.48550/arxiv.2510.22898,https://arxiv.org/abs/2510.22898,chase
+402,Everything Counts: The Managed Omnirelevance of Speech in Human-Voice Agent Interaction,2025-10-26,arXiv,,http://arxiv.org/abs/2510.22610v2,arxiv2
+403,Thompson Sampling via Fine-Tuning of LLMs,2025-10-15,arXiv,,http://arxiv.org/abs/2510.13328v4,arxiv2
+404,SOP-Maze: Evaluating Large Language Models on Complicated Business Standard Operating Procedures,2025-10-10,arXiv,,http://arxiv.org/abs/2510.08942v2,arxiv2
+405,Banking Done Right: Redefining Retail Banking with Language-Centric AI,2025-10-09,arXiv,,http://arxiv.org/abs/2510.07645v1,arxiv2
+406,Prompt reinforcing for long-term planning of large language models,2025-10-07,arXiv,,http://arxiv.org/abs/2510.05921v3,arxiv2
+407,KEO: Knowledge Extraction on OMIn via Knowledge Graphs and RAG for Safety-Critical Aviation Maintenance,2025-10-07,arXiv.org,10.48550/arxiv.2510.05524,https://arxiv.org/abs/2510.05524,chase
+408,"Indirect Prompt Injections: Are Firewalls All You Need, or Stronger Benchmarks?",2025-10-06,arXiv,,http://arxiv.org/abs/2510.05244v2,arxiv2
+409,Teaching LLM to be Persuasive: Reward-Enhanced Policy Optimization for Alignment from Heterogeneous Rewards,2025-10-05,arXiv,,http://arxiv.org/abs/2510.04214v3,arxiv2
+410,Open Agent Specification (Agent Spec): A Unified Representation for AI Agents,2025-10-05,,,https://arxiv.org/abs/2510.04173,chase
+411,Multi-Agent Code-Orchestrated Generation for Reliable Infrastructure-as-Code,2025-10-04,arXiv,,http://arxiv.org/abs/2510.03902v1,arxiv2
+412,Collaborative and Proactive Management of Task-Oriented Conversations,2025-09-26,arXiv,,http://arxiv.org/abs/2510.05110v1,arxiv2
+413,Instruction-Following Evaluation in Function Calling for Large Language Models,2025-09-22,arXiv.org,10.48550/arxiv.2509.18420,https://arxiv.org/abs/2509.18420,chase
+414,DecipherGuard: Safeguarding Enterprise Agentic Chatbots from Obfuscation-based Jailbreak Attacks,2025-09-21,,,https://arxiv.org/abs/2509.16870,chase
+415,Dual Knowledge-Enhanced Two-Stage Reasoner for Multimodal Dialog Systems,2025-09-09,arXiv,,http://arxiv.org/abs/2509.07817v1,arxiv2
+416,LLMs and their Limited Theory of Mind: Evaluating Mental State Annotations in Situated Dialogue,2025-09-02,arXiv,,http://arxiv.org/abs/2509.02292v2,arxiv2
+417,Mentalic Net: Development of RAG-based Conversational AI and Evaluation Framework for Mental Health Support,2025-08-27,arXiv,,http://arxiv.org/abs/2509.04456v1,arxiv2
+418,ChipChat: Low-Latency Cascaded Conversational Agent in MLX,2025-08-26,arXiv,,http://arxiv.org/abs/2509.00078v2,arxiv2
+419,Cybernaut: Towards Reliable Web Automation,2025-08-21,arXiv,,http://arxiv.org/abs/2508.16688v1,arxiv2
+420,Agent-Based Intelligent Operations and Maintenance for Artificial Intelligence Data Centers,2025-08-13,IEEE International Conference on High Performance Computing and Communications,10.1109/hpcc67675.2025.00221,https://www.semanticscholar.org/paper/472ef10c8a3ffe097990cf37fbc0cd0dd8bf5ce9,chase
+421,Quick on the Uptake: Eliciting Implicit Intents from Human Demonstrations for Personalized Mobile-Use Agents,2025-08-12,arXiv,,http://arxiv.org/abs/2508.08645v4,arxiv2
+422,Semantic Caching for Low-Cost LLM Serving: From Offline Learning to Online Adaptation,2025-08-11,arXiv,,http://arxiv.org/abs/2508.07675v3,arxiv2
+423,HarmonyGuard: Toward Safety and Utility in Web Agents via Adaptive Policy Enhancement and Dual-Objective Optimization,2025-08-06,arXiv,,http://arxiv.org/abs/2508.04010v1,arxiv2
+424,RealTalk-CN: A Realistic Chinese Speech-Text Dialogue Benchmark With Cross-Modal Interaction Analysis,2025-08-06,arXiv,,http://arxiv.org/abs/2508.10015v1,arxiv2
+425,AgentArmor: Enforcing Program Analysis on Agent Runtime Trace to Defend Against Prompt Injection,2025-08-02,arXiv,,http://arxiv.org/abs/2508.01249v3,arxiv2
+426,Text-to-SQL Task-oriented Dialogue Ontology Construction,2025-07-31,arXiv,,http://arxiv.org/abs/2507.23358v2,arxiv2
+427,Intent Recognition and Out-of-Scope Detection using LLMs in Multi-party Conversations,2025-07-29,arXiv,,http://arxiv.org/abs/2507.22289v1,arxiv2
+428,Kimi K2: Open Agentic Intelligence,2025-07-28,arXiv,,http://arxiv.org/abs/2507.20534v2,arxiv2
+429,Security Challenges in AI Agent Deployment: Insights from a Large Scale Public Competition,2025-07-28,arXiv,,http://arxiv.org/abs/2507.20526v1,arxiv2
+430,Agent WARPP: Workflow Adherence via Runtime Parallel Personalization,2025-07-23,arXiv,,http://arxiv.org/abs/2507.19543v1,arxiv2
+431,"SIFOTL: A Principled, Statistically-Informed Fidelity-Optimization Method for Tabular Learning",2025-07-23,arXiv,,http://arxiv.org/abs/2507.17979v1,arxiv2
+432,Voice-based AI Agents: Filling the Economic Gaps in Digital Health Delivery,2025-07-22,arXiv,,http://arxiv.org/abs/2507.16229v1,arxiv2
+433,Marcel: A Lightweight and Open-Source Conversational Agent for University Student Support,2025-07-18,arXiv,,http://arxiv.org/abs/2507.13937v2,arxiv2
+434,Referential ambiguity and clarification requests: comparing human and LLM behaviour,2025-07-14,arXiv,,http://arxiv.org/abs/2507.10445v1,arxiv2
+435,An Ensemble Embedding Approach for Improving Semantic Caching Performance in LLM-based Systems,2025-07-08,arXiv,,http://arxiv.org/abs/2507.07061v1,arxiv2
+436,Spec-TOD: A Specialized Instruction-Tuned LLM Framework for Efficient Task-Oriented Dialogue Systems,2025-07-07,arXiv,,http://arxiv.org/abs/2507.04841v1,arxiv2
+437,Establishing Best Practices for Building Rigorous Agentic Benchmarks,2025-07-03,arXiv,,http://arxiv.org/abs/2507.02825v5,arxiv2
+438,"All Learning Has an Emotional Basis, So Does Task-Oriented Dialogue",2025-07-02,arXiv,,http://arxiv.org/abs/2507.01594v2,arxiv2
+439,Efficient Out-of-Scope Detection in Dialogue Systems via Uncertainty-Driven LLM Routing,2025-07-02,arXiv,,http://arxiv.org/abs/2507.01541v1,arxiv2
+440,ContextCache: Context-Aware Semantic Cache for Multi-Turn Queries in Large Language Models,2025-06-28,arXiv,,http://arxiv.org/abs/2506.22791v3,arxiv2
+441,From Unstructured Communication to Intelligent RAG: Multi-Agent Automation for Supply Chain Knowledge Bases,2025-06-20,arXiv,,http://arxiv.org/abs/2506.17484v1,arxiv2
+442,Agentic Plan Caching: Test-Time Memory for Fast and Cost-Efficient LLM Agents,2025-06-17,arXiv,,http://arxiv.org/abs/2506.14852v2,arxiv2
+443,The Behavior Gap: Evaluating Zero-shot LLM Agents in Complex Task-Oriented Dialogs,2025-06-13,arXiv,,http://arxiv.org/abs/2506.12266v1,arxiv2
+444,PersonaLens: A Benchmark for Personalization Evaluation in Conversational AI Assistants,2025-06-11,arXiv,,http://arxiv.org/abs/2506.09902v1,arxiv2
+445,SOP-Bench: Complex Industrial SOPs for Evaluating LLM Agents,2025-06-09,arXiv,,http://arxiv.org/abs/2506.08119v2,arxiv2
+446,SAFEFLOW: A Principled Protocol for Trustworthy and Transactional Autonomous Agent Systems,2025-06-09,arXiv,,http://arxiv.org/abs/2506.07564v3,arxiv2
+447,CoDial: Interpretable Task-Oriented Dialogue Systems Through Dialogue Flow Alignment,2025-06-02,arXiv,,http://arxiv.org/abs/2506.02264v3,arxiv2
+448,Self-Challenging Language Model Agents,2025-06-02,Neural Information Processing Systems,10.48550/arxiv.2506.01716,https://arxiv.org/abs/2506.01716,chase
+449,Agentic Robot: A Brain-Inspired Framework for Vision-Language-Action Models in Embodied Agents,2025-05-29,arXiv,,http://arxiv.org/abs/2505.23450v2,arxiv2
+450,MemGuide: Intent-Driven Memory Selection for Goal-Oriented Multi-Session LLM Agents,2025-05-26,arXiv,,http://arxiv.org/abs/2505.20231v2,arxiv2
+451,EVADE-Bench: Multimodal Benchmark for Evaluating and Enhancing Evasive Content Detection,2025-05-23,arXiv,,http://arxiv.org/abs/2505.17654v4,arxiv2
+452,EnSToM: Enhancing Dialogue Systems with Entropy-Scaled Steering Vectors for Topic Maintenance,2025-05-22,arXiv,,http://arxiv.org/abs/2505.16526v1,arxiv2
+453,HCRMP: A LLM-Hinted Contextual Reinforcement Learning Framework for Autonomous Driving,2025-05-21,arXiv,,http://arxiv.org/abs/2505.15793v2,arxiv2
+454,Empowering LLMs in Task-Oriented Dialogues: A Domain-Independent Multi-Agent Framework and Fine-Tuning Strategy,2025-05-20,arXiv,,http://arxiv.org/abs/2505.14299v1,arxiv2
+455,Semantic Caching of Contextual Summaries for Efficient Question-Answering with Language Models,2025-05-16,arXiv,,http://arxiv.org/abs/2505.11271v1,arxiv2
+456,Automating Security Audit Using Large Language Model based Agent: An Exploration Experiment,2025-05-15,arXiv,,http://arxiv.org/abs/2505.10732v1,arxiv2
+457,clem:todd: A Framework for the Systematic Benchmarking of LLM-Based Task-Oriented Dialogue System Realisations,2025-05-08,arXiv,,http://arxiv.org/abs/2505.05445v2,arxiv2
+458,Procedural Memory Is Not All You Need: Bridging Cognitive Gaps in LLM-Based Agents,2025-05-06,arXiv,,http://arxiv.org/abs/2505.03434v1,arxiv2
+459,LLM Enhancer: Merged Approach using Vector Embedding for Reducing Large Language Model Hallucinations with External Knowledge,2025-04-29,arXiv,,http://arxiv.org/abs/2504.21132v1,arxiv2
+460,Generative Induction of Dialogue Task Schemas with Streaming Refinement and Simulated Interactions,2025-04-25,arXiv,,http://arxiv.org/abs/2504.18474v1,arxiv2
+461,Improving Generalization in Intent Detection: GRPO with Reward-Based Curriculum Sampling,2025-04-18,arXiv,,http://arxiv.org/abs/2504.13592v2,arxiv2
+462,LANID: LLM-assisted New Intent Discovery,2025-03-31,arXiv,,http://arxiv.org/abs/2503.23740v1,arxiv2
+463,ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning,2025-03-26,arXiv,,http://arxiv.org/abs/2503.22738v2,arxiv2
+464,A Generative Caching System for Large Language Models,2025-03-22,arXiv,,http://arxiv.org/abs/2503.17603v1,arxiv2
+465,Incomplete Utterance Rewriting with Editing Operation Guidance and Utterance Augmentation,2025-03-20,arXiv,,http://arxiv.org/abs/2503.16043v1,arxiv2
+466,Interpretable and Robust Dialogue State Tracking via Natural Language Summarization with LLMs,2025-03-11,arXiv,,http://arxiv.org/abs/2503.08857v1,arxiv2
+467,WebFAQ: A Multilingual Collection of Natural Q&A Datasets for Dense Retrieval,2025-02-28,arXiv,,http://arxiv.org/abs/2502.20936v1,arxiv2
+468,Simulation of Language Evolution under Regulated Social Media Platforms: A Synergistic Approach of Large Language Models and Genetic Algorithms,2025-02-26,arXiv,,http://arxiv.org/abs/2502.19193v2,arxiv2
+469,MonoTODia: Translating Monologue Requests to Task-Oriented Dialogues,2025-02-24,arXiv,,http://arxiv.org/abs/2502.17268v1,arxiv2
+470,Evaluating and Enhancing Out-of-Domain Generalization of Task-Oriented Dialog Systems for Task Completion without Turn-level Dialog Annotations,2025-02-18,arXiv,,http://arxiv.org/abs/2502.13310v1,arxiv2
+471,Improving Multi-turn Task Completion in Task-Oriented Dialog Systems via Prompt Chaining and Fine-Grained Feedback,2025-02-18,arXiv,,http://arxiv.org/abs/2502.13298v2,arxiv2
+472,Simulating User Diversity in Task-Oriented Dialogue Systems using Large Language Models,2025-02-18,arXiv,,http://arxiv.org/abs/2502.12813v1,arxiv2
+473,Flow-of-Action: SOP Enhanced LLM-Based Multi-Agent System for Root Cause Analysis,2025-02-12,arXiv,,http://arxiv.org/abs/2502.08224v1,arxiv2
+474,Can a Single Model Master Both Multi-turn Conversations and Tool Use? CoALM: A Unified Conversational Agentic Language Model,2025-02-12,arXiv,,http://arxiv.org/abs/2502.08820v3,arxiv2
+475,vCache: Verified Semantic Prompt Caching,2025-02-06,arXiv,,http://arxiv.org/abs/2502.03771v5,arxiv2
+476,Leveraging Graph Structures and Large Language Models for End-to-End Synthetic Task-Oriented Dialogues,2025-01-21,arXiv,,http://arxiv.org/abs/2501.11977v1,arxiv2
+477,Conversation Routines: A Prompt Engineering Framework for Task-Oriented Dialog Systems,2025-01-20,arXiv,,http://arxiv.org/abs/2501.11613v7,arxiv2
+478,Know Your Mistakes: Towards Preventing Overreliance on Task-Oriented Conversational AI Through Accountability Modeling,2025-01-17,arXiv,,http://arxiv.org/abs/2501.10316v4,arxiv2
+479,YETI (YET to Intervene) Proactive Interventions by Multimodal AI Agents in Augmented Reality Tasks,2025-01-16,arXiv,,http://arxiv.org/abs/2501.09355v1,arxiv2
+480,"WHEN TO ACT, WHEN TO WAIT: Modeling Structural Trajectories for Intent Triggerability in Task-Oriented Dialogue",2025,arXiv.org,10.48550/arxiv.2506.01881,https://www.semanticscholar.org/paper/810e02366b0dcef9ca774f44fd679b0033f40114,chase
+481,Simulation-Free Hierarchical Latent Policy Planning for Proactive Dialogues,2024-12-19,arXiv,,http://arxiv.org/abs/2412.14584v1,arxiv2
+482,Agentic AI-Driven Technical Troubleshooting for Enterprise Systems: A Novel Weighted Retrieval-Augmented Generation Paradigm,2024-12-16,arXiv,,http://arxiv.org/abs/2412.12006v2,arxiv2
+483,Task-Oriented Dialog Systems for the Senegalese Wolof Language,2024-12-15,arXiv,,http://arxiv.org/abs/2412.11203v1,arxiv2
+484,Intent-driven In-context Learning for Few-shot Dialogue State Tracking,2024-12-04,arXiv,,http://arxiv.org/abs/2412.03270v1,arxiv2
+485,Exploring ReAct Prompting for Task-Oriented Dialogue: Insights and Shortcomings,2024-12-02,arXiv,,http://arxiv.org/abs/2412.01262v2,arxiv2
+486,Habit Coach: Customising RAG-based chatbots to support behavior change,2024-11-28,arXiv,,http://arxiv.org/abs/2411.19229v2,arxiv2
+487,"""Stupid robot, I want to speak to a human!"" User Frustration Detection in Task-Oriented Dialog Systems",2024-11-26,arXiv,,http://arxiv.org/abs/2411.17437v2,arxiv2
+488,Large Language Models as User-Agents for Evaluating Task-Oriented-Dialogue Systems,2024-11-15,arXiv,,http://arxiv.org/abs/2411.09972v1,arxiv2
+489,Improving Multi-Domain Task-Oriented Dialogue System with Offline Reinforcement Learning,2024-11-08,arXiv,,http://arxiv.org/abs/2411.05340v1,arxiv2
+490,"ReSpAct: Harmonizing Reasoning, Speaking, and Acting Towards Building Large Language Model-Based Conversational AI Agents",2024-11-01,arXiv,,http://arxiv.org/abs/2411.00927v2,arxiv2
+491,Schema Augmentation for Zero-Shot Domain Adaptation in Dialogue State Tracking,2024-10-31,arXiv,,http://arxiv.org/abs/2411.00150v2,arxiv2
+492,Dialog2Flow: Pre-training Soft-Contrastive Action-Driven Sentence Embeddings for Automatic Dialog Flow Extraction,2024-10-24,arXiv,,http://arxiv.org/abs/2410.18481v2,arxiv2
+493,DFlow: Diverse Dialogue Flow Simulation with Large Language Models,2024-10-18,arXiv,,http://arxiv.org/abs/2410.14853v2,arxiv2
+494,LLMBridge: Reducing Costs to Access LLMs in a Prompt-Centric Internet,2024-10-04,arXiv,,http://arxiv.org/abs/2410.11857v3,arxiv2
+495,Intent Detection in the Age of LLMs,2024-10-02,arXiv,,http://arxiv.org/abs/2410.01627v1,arxiv2
+496,A Zero-Shot Open-Vocabulary Pipeline for Dialogue Understanding,2024-09-24,arXiv,,http://arxiv.org/abs/2409.15861v3,arxiv2
+497,"AsthmaBot: Multi-modal, Multi-Lingual Retrieval Augmented Generation For Asthma Patient Support",2024-09-24,arXiv,,http://arxiv.org/abs/2409.15815v1,arxiv2
+498,Diversity-grounded Channel Prototypical Learning for Out-of-Distribution Intent Detection,2024-09-17,arXiv,,http://arxiv.org/abs/2409.11114v2,arxiv2
+499,Confidence Estimation for LLM-Based Dialogue State Tracking,2024-09-15,arXiv,,http://arxiv.org/abs/2409.09629v2,arxiv2
+500,ClarQ-LLM: A Benchmark for Models Clarifying and Requesting Information in Task-Oriented Dialog,2024-09-09,arXiv,,http://arxiv.org/abs/2409.06097v2,arxiv2
+501,MegaAgent: A Large-Scale Autonomous LLM-based Multi-Agent System Without Predefined SOPs,2024-08-19,arXiv,,http://arxiv.org/abs/2408.09955v3,arxiv2
+502,TransferTOD: A Generalizable Chinese Multi-Domain Task-Oriented Dialogue System with Transfer Capabilities,2024-07-31,arXiv,,http://arxiv.org/abs/2407.21693v3,arxiv2
+503,AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents,2024-07-26,Annual Meeting of the Association for Computational Linguistics,10.48550/arxiv.2407.18901,https://arxiv.org/abs/2407.18901,chase
+504,Training Zero-Shot Generalizable End-to-End Task-Oriented Dialog System Without Turn-level Dialog Annotations,2024-07-21,arXiv,,http://arxiv.org/abs/2407.15055v2,arxiv2
+505,Evaluating Task-Oriented Dialogue Consistency through Constraint Satisfaction,2024-07-16,arXiv,,http://arxiv.org/abs/2407.11857v1,arxiv2
+506,FACTS About Building Retrieval Augmented Generation-based Chatbots,2024-07-10,arXiv,,http://arxiv.org/abs/2407.07858v1,arxiv2
+507,ChatSOP: An SOP-Guided MCTS Planning Framework for Controllable LLM Dialogue Agents,2024-07-04,arXiv,,http://arxiv.org/abs/2407.03884v4,arxiv2
+508,Talking to Machines: do you read me?,2024-07-02,arXiv,,http://arxiv.org/abs/2407.02354v1,arxiv2
+509,Summary of a Haystack: A Challenge to Long-Context LLMs and RAG Systems,2024-07-01,arXiv,,http://arxiv.org/abs/2407.01370v1,arxiv2
+510,Unsupervised Extraction of Dialogue Policies from Conversations,2024-06-21,arXiv,,http://arxiv.org/abs/2406.15214v1,arxiv2
+511,Investigating Low-Cost LLM Annotation for~Spoken Dialogue Understanding Datasets,2024-06-19,arXiv,,http://arxiv.org/abs/2406.13269v1,arxiv2
+512,A Dialogue Game for Eliciting Balanced Collaboration,2024-06-12,arXiv,,http://arxiv.org/abs/2406.08202v2,arxiv2
+513,Making Task-Oriented Dialogue Datasets More Natural by Synthetically Generating Indirect User Requests,2024-06-12,arXiv,,http://arxiv.org/abs/2406.07794v2,arxiv2
+514,A Novel Generative AI-Based Framework for Anomaly Detection in Multicast Messages in Smart Grid Communications,2024-06-08,arXiv,,http://arxiv.org/abs/2406.05472v1,arxiv2
+515,The Task-oriented Queries Benchmark (ToQB),2024-06-05,arXiv,,http://arxiv.org/abs/2406.02943v1,arxiv2
+516,Assessing LLMs Suitability for Knowledge Graph Completion,2024-05-27,arXiv,,http://arxiv.org/abs/2405.17249v2,arxiv2
+517,Synergizing In-context Learning with Hints for End-to-end Task-oriented Dialog Systems,2024-05-24,arXiv,,http://arxiv.org/abs/2405.15585v3,arxiv2
+518,Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation,2024-05-17,arXiv,,http://arxiv.org/abs/2405.13037v1,arxiv2
+519,DuetSim: Building User Simulator with Dual Large Language Models for Task-Oriented Dialogues,2024-05-16,arXiv,,http://arxiv.org/abs/2405.13028v1,arxiv2
+520,Unsupervised End-to-End Task-Oriented Dialogue with LLMs: The Power of the Noisy Channel,2024-04-23,arXiv,,http://arxiv.org/abs/2404.15219v2,arxiv2
+521,Simulating Task-Oriented Dialogues with State Transition Graphs and Large Language Models,2024-04-23,arXiv,,http://arxiv.org/abs/2404.14772v1,arxiv2
+522,A Survey on the Memory Mechanism of Large Language Model-based Agents,2024-04-21,ACM Trans. Inf. Syst.,10.1145/3748302,https://arxiv.org/abs/2404.13501,chase
+523,Rethinking the Evaluation of Dialogue Systems: Effects of User Feedback on Crowdworkers and LLMs,2024-04-19,arXiv,,http://arxiv.org/abs/2404.12994v2,arxiv2
+524,Context Does Matter: Implications for Crowdsourced Evaluation Labels in Task-Oriented Dialogue Systems,2024-04-15,arXiv,,http://arxiv.org/abs/2404.09980v1,arxiv2
+525,Towards Compositionally Generalizable Semantic Parsing in Large Language Models: A Survey,2024-04-15,arXiv,,http://arxiv.org/abs/2404.13074v1,arxiv2
+526,DivTOD: Unleashing the Power of LLMs for Diversifying Task-Oriented Dialogue Representations,2024-03-31,arXiv,,http://arxiv.org/abs/2404.00557v1,arxiv2
+527,CAUSE: Counterfactual Assessment of User Satisfaction Estimation in Task-Oriented Dialogue Systems,2024-03-27,arXiv,,http://arxiv.org/abs/2403.19056v2,arxiv2
+528,JMultiWOZ: A Large-Scale Japanese Multi-Domain Task-Oriented Dialogue Dataset,2024-03-26,arXiv,,http://arxiv.org/abs/2403.17319v1,arxiv2
+529,RECIPE4U: Student-ChatGPT Interaction Dataset in EFL Writing Education,2024-03-13,arXiv,,http://arxiv.org/abs/2403.08272v1,arxiv2
+530,Enhancing Depression-Diagnosis-Oriented Chat with Psychological State Tracking,2024-03-12,arXiv,,http://arxiv.org/abs/2403.09717v2,arxiv2
+531,FLAP: Flow-Adhering Planning with Constrained Decoding in LLMs,2024-03-09,arXiv,,http://arxiv.org/abs/2403.05766v3,arxiv2
+532,Alignment Studio: Aligning Large Language Models to Particular Contextual Regulations,2024-03-08,arXiv,,http://arxiv.org/abs/2403.09704v1,arxiv2
+533,MeanCache: User-Centric Semantic Caching for LLM Web Services,2024-03-05,arXiv,,http://arxiv.org/abs/2403.02694v4,arxiv2
+534,LUCID: LLM-Generated Utterances for Complex and Interesting Dialogues,2024-03-01,arXiv,,http://arxiv.org/abs/2403.00462v2,arxiv2
+535,A Survey on Recent Advances in LLM-Based Multi-turn Dialogue Systems,2024-02-28,arXiv,,http://arxiv.org/abs/2402.18013v2,arxiv2
+536,Beyond the Known: Investigating LLMs Performance on Out-of-Domain Intent Detection,2024-02-27,arXiv,,http://arxiv.org/abs/2402.17256v2,arxiv2
+537,Reliable LLM-based User Simulator for Task-Oriented Dialogue Systems,2024-02-20,arXiv,,http://arxiv.org/abs/2402.13374v1,arxiv2
+538,Task-Oriented Dialogue with In-Context Learning,2024-02-19,arXiv,,http://arxiv.org/abs/2402.12234v1,arxiv2
+539,Large Language Models as Zero-shot Dialogue State Tracker through Function Calling,2024-02-16,arXiv,,http://arxiv.org/abs/2402.10466v4,arxiv2
+540,TOAD: Task-Oriented Automatic Dialogs with Diverse Response Styles,2024-02-15,arXiv,,http://arxiv.org/abs/2402.10137v3,arxiv2
+541,Retrieval Augmented End-to-End Spoken Dialog Models,2024-02-02,arXiv,,http://arxiv.org/abs/2402.01828v1,arxiv2
+542,HR-MultiWOZ: A Task Oriented Dialogue (TOD) Dataset for HR LLM Agent,2024-02-01,arXiv,,http://arxiv.org/abs/2402.01018v1,arxiv2
+543,TrICy: Trigger-guided Data-to-text Generation with Intent aware Attention-Copy,2024-01-25,arXiv,,http://arxiv.org/abs/2402.01714v1,arxiv2
+544,LLMs for Test Input Generation for Semantic Caches,2024-01-16,arXiv,,http://arxiv.org/abs/2401.08138v1,arxiv2
+545,Walert: Putting Conversational Search Knowledge into Action by Building and Evaluating a Large Language Model-Powered Chatbot,2024-01-14,arXiv,,http://arxiv.org/abs/2401.07216v1,arxiv2
+546,Reinforcement Learning for Optimizing RAG for Domain Chatbots,2024-01-10,arXiv,,http://arxiv.org/abs/2401.06800v1,arxiv2
+547,MobileAgent: enhancing mobile control via human-machine interaction and SOP integration,2024-01-04,arXiv,,http://arxiv.org/abs/2401.04124v3,arxiv2
+548,Are LLMs Robust for Spoken Dialogues?,2024-01-04,arXiv,,http://arxiv.org/abs/2401.02297v1,arxiv2
+549,DIALIGHT: Lightweight Multilingual Development and Evaluation of Task-Oriented Dialogue Systems with Large Language Models,2024-01-04,arXiv,,http://arxiv.org/abs/2401.02208v1,arxiv2
+550,Rethinking Task-Oriented Dialogue Systems: From Complex Modularity to Zero-Shot Autonomous Agent,2024,Annual Meeting of the Association for Computational Linguistics,10.18653/v1/2024.acl-long.152,https://www.semanticscholar.org/paper/07e2c12164435f6ffd744adc6dd1de3b68a1203d,chase
+551,"A Survey of the Evolution of Language Model-Based Dialogue Systems: Data, Task and Models",2023-11-28,arXiv,,http://arxiv.org/abs/2311.16789v2,arxiv2
+552,Multi-Step Dialogue Workflow Action Prediction,2023-11-16,arXiv,,http://arxiv.org/abs/2311.09593v2,arxiv2
+553,Step by Step to Fairness: Attributing Societal Bias in Task-oriented Dialogue Systems,2023-11-11,arXiv,,http://arxiv.org/abs/2311.06513v2,arxiv2
+554,Symbolic Planning and Code Generation for Grounded Dialogue,2023-10-26,arXiv,,http://arxiv.org/abs/2310.17140v1,arxiv2
+555,Towards LLM-driven Dialogue State Tracking,2023-10-23,arXiv,,http://arxiv.org/abs/2310.14970v1,arxiv2
+556,Semantic Parsing by Large Language Models for Intricate Updating Strategies of Zero-Shot Dialogue State Tracking,2023-10-16,arXiv,,http://arxiv.org/abs/2310.10520v3,arxiv2
+557,Large Language Models Meet Open-World Intent Discovery and Recognition: An Evaluation of ChatGPT,2023-10-16,arXiv,,http://arxiv.org/abs/2310.10176v1,arxiv2
+558,InstructTODS: Large Language Models for End-to-End Task-Oriented Dialogue Systems,2023-10-13,arXiv,,http://arxiv.org/abs/2310.08885v1,arxiv2
+559,A New Dialogue Response Generation Agent for Large Language Models by Asking Questions to Detect User's Intentions,2023-10-05,arXiv,,http://arxiv.org/abs/2310.03293v1,arxiv2
+560,Application of frozen large-scale models to multimodal task-oriented dialogue,2023-10-02,arXiv,,http://arxiv.org/abs/2310.00845v1,arxiv2
+561,User Simulation with Large Language Models for Evaluating Task-Oriented Dialogue,2023-09-23,arXiv,,http://arxiv.org/abs/2309.13233v1,arxiv2
+562,Self-Explanation Prompting Improves Dialogue Understanding in Large Language Models,2023-09-22,arXiv,,http://arxiv.org/abs/2309.12940v1,arxiv2
+563,Affect Recognition in Conversations Using Large Language Models,2023-09-22,arXiv,,http://arxiv.org/abs/2309.12881v2,arxiv2
+564,Evaluating Large Language Models for Document-grounded Response Generation in Information-Seeking Dialogues,2023-09-21,arXiv,,http://arxiv.org/abs/2309.11838v1,arxiv2
+565,Enhancing Large Language Model Induced Task-Oriented Dialogue Systems Through Look-Forward Motivated Goals,2023-09-16,arXiv,,http://arxiv.org/abs/2309.08949v1,arxiv2
+566,S3-DST: Structured Open-Domain Dialogue Segmentation and State Tracking in the Era of LLMs,2023-09-16,arXiv,,http://arxiv.org/abs/2309.08827v1,arxiv2
+567,SalesBot 2.0: A Human-Like Intent-Guided Chit-Chat Dataset,2023-08-28,arXiv,,http://arxiv.org/abs/2308.14266v1,arxiv2
+568,DiagGPT: An LLM-based and Multi-agent Dialogue System with Automatic Topic Management for Flexible Task-Oriented Dialogue,2023-08-15,arXiv,,http://arxiv.org/abs/2308.08043v4,arxiv2
+569,MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework,2023-08-01,arXiv,,http://arxiv.org/abs/2308.00352v7,arxiv2
+570,Roll Up Your Sleeves: Working with a Collaborative and Engaging Task-Oriented Dialogue System,2023-07-29,arXiv,,http://arxiv.org/abs/2307.16081v1,arxiv2
+571,Chatlaw: A Multi-Agent Legal Assistant based on a Role-Aligned Mixture-of-Experts Architecture,2023-06-28,arXiv,,http://arxiv.org/abs/2306.16092v3,arxiv2
+572,Unlocking the Potential of User Feedback: Leveraging Large Language Model as User Simulator to Enhance Dialogue System,2023-06-16,arXiv,,http://arxiv.org/abs/2306.09821v2,arxiv2
+573,Unlocking the Potential of User Feedback: Leveraging Large Language Model as User Simulators to Enhance Dialogue System,2023-06-16,International Conference on Information and Knowledge Management,10.1145/3583780.3615220,https://arxiv.org/abs/2306.09821,chase
+574,EmoUS: Simulating User Emotions in Task-Oriented Dialogues,2023-06-02,arXiv,,http://arxiv.org/abs/2306.01579v1,arxiv2
+575,In-Context Learning User Simulators for Task-Oriented Dialog Systems,2023-06-01,arXiv,,http://arxiv.org/abs/2306.00774v1,arxiv2
+576,Revealing User Familiarity Bias in Task-Oriented Dialogue via Interactive Evaluation,2023-05-23,arXiv,,http://arxiv.org/abs/2305.13857v2,arxiv2
+577,SpokenWOZ: A Large-Scale Speech-Text Benchmark for Spoken Task-Oriented Dialogue Agents,2023-05-22,arXiv,,http://arxiv.org/abs/2305.13040v7,arxiv2
+578,SGP-TOD: Building Task Bots Effortlessly via Schema-Guided LLM Prompting,2023-05-15,arXiv,,http://arxiv.org/abs/2305.09067v1,arxiv2
+579,Federated Prompting and Chain-of-Thought Reasoning for Improving LLMs Answering,2023-04-27,arXiv,,http://arxiv.org/abs/2304.13911v2,arxiv2
+580,Zero-Shot Slot and Intent Detection in Low-Resource Languages,2023-04-26,arXiv,,http://arxiv.org/abs/2304.13292v1,arxiv2
+581,Are LLMs All You Need for Task-Oriented Dialogue?,2023-04-13,arXiv,,http://arxiv.org/abs/2304.06556v2,arxiv2
+582,Check Your Facts and Try Again: Improving Large Language Models with External Knowledge and Automated Feedback,2023-02-24,arXiv,,http://arxiv.org/abs/2302.12813v3,arxiv2
+583,Contextual Dynamic Prompting for Response Generation in Task-oriented Dialog Systems,2023-01-30,arXiv,,http://arxiv.org/abs/2301.13268v2,arxiv2
+584,Prompt Learning for Domain Adaptation in Task-Oriented Dialogue,2022-11-10,arXiv,,http://arxiv.org/abs/2211.05596v1,arxiv2
+585,Structuring the Unstructured: A Multi-Agent LLM Framework for Transforming Ambiguous SOPs into Code,,,,https://www.semanticscholar.org/paper/b01cc2a8dd32c0a7355e062dcc30ea66462551a7,chase
+586,Leveraging Large Language Models to Build a Low-Resource Customer Support Chatbot in a Three-Sided Marketplace,,,,https://www.semanticscholar.org/paper/1ef0ed024bc50e3258e3b45f1acf3b28eeb46087,chase
+587,"“Decagon ai customer support agents,”",,System Description,,,chase
+588,“Retell ai voice agent documentation,,Product Documentation,,,chase
+589,"“Sierra ai: Conversational automation for customer support,”",,Product Overview,,,chase
+590,"“Enterprise voice assistants for customer service,”",,Technical Whitepaper,,,chase

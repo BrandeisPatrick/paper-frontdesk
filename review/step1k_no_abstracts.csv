@@ -1,0 +1,133 @@
+id,title,date,venue,doi,url,db
+2402.12234,Task-Oriented Dialogue with In-Context Learning,2024-02-19,arXiv,,https://arxiv.org/abs/2402.12234,reading
+2403.12678,Empowering Air Travelers: A Chatbot for Canadian Air Passenger Rights,2024-03-19,arXiv,,https://arxiv.org/abs/2403.12678,reading
+2411.05276,GPT Semantic Cache: Reducing LLM Costs and Latency via Semantic Embedding Caching,2024-11-08,arXiv,,https://arxiv.org/abs/2411.05276,reading
+2405.15765,Scaling Laws for Discriminative Classification in Large Language Models,2024-05-24,arXiv,,https://arxiv.org/abs/2405.15765,reading
+2411.00427,DARD: A Multi-Agent Approach for Task-Oriented Dialog Systems,2024-11-01,arXiv,,https://arxiv.org/abs/2411.00427,reading
+2410.04925,Intent Classification for Bank Chatbots through LLM Fine-Tuning,2024-10-07,arXiv,,https://arxiv.org/abs/2410.04925,reading
+2503.15520,Agent-S: LLM Agentic workflow to automate Standard Operating Procedures,2025-02-03,arXiv,,https://arxiv.org/abs/2503.15520,reading
+2503.03669,Attentive Reasoning Queries: A Systematic Method for Optimizing Instruction-Following in Large Language Models,2025-03-05,arXiv,,https://arxiv.org/abs/2503.03669,reading
+2501.09316,SOP-Agent: Empower General Purpose AI Agent with Domain-Specific SOPs,2025-01-16,arXiv,,https://arxiv.org/abs/2501.09316,reading
+2506.02097,Hybrid AI for Responsive Multi-Turn Online Conversations with Novel Dynamic Routing and Feedback Adaptation,2025-06-02,arXiv,,https://arxiv.org/abs/2506.02097,reading
+2410.21784,MARCO: Multi-Agent Real-time Chat Orchestration,2024-10-29,arXiv,,https://arxiv.org/abs/2410.21784,reading
+2412.05449,Towards Effective GenAI Multi-Agent Collaboration: Design and Evaluation for Enterprise Applications,2024-12-06,arXiv,,https://arxiv.org/abs/2412.05449,reading
+2412.15605,Don't Do RAG: When Cache-Augmented Generation is All You Need for Knowledge Tasks,2024-12-20,arXiv,,https://arxiv.org/abs/2412.15605,reading
+2503.13657,Why Do Multi-Agent LLM Systems Fail?,2025-03-17,arXiv,,https://arxiv.org/abs/2503.13657,reading
+2502.19545,Winning Big with Small Models: Knowledge Distillation vs. Self-Training for Reducing Hallucination in Product QA Agents,2025-02-26,arXiv,,https://arxiv.org/abs/2502.19545,reading
+2407.15441,"Developing a Reliable, Fast, General-Purpose Hallucination Detection and Mitigation Service",2024-07-22,arXiv,,https://arxiv.org/abs/2407.15441,reading
+2508.20931,How Can Input Reformulation Improve Tool Usage Accuracy in a Complex Dynamic Environment? A Study on $τ$-bench,2025-08-28,arXiv,,https://arxiv.org/abs/2508.20931,reading
+2507.16459,Towards Enforcing Company Policy Adherence in Agentic Workflows,2025-07-22,arXiv,,https://arxiv.org/abs/2507.16459,reading
+2506.19385,CID-GraphRAG: Enhancing Multi-Turn Dialogue Systems through Dual-Pathway Retrieval of Conversation Flow and Context Semantics,2025-06-24,arXiv,,https://arxiv.org/abs/2506.19385,reading
+2310.10501,NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails,2023-10-16,arXiv,,https://arxiv.org/abs/2310.10501,reading
+2404.17723,Retrieval-Augmented Generation with Knowledge Graphs for Customer Service Question Answering,2024-04-26,arXiv,,https://arxiv.org/abs/2404.17723,reading
+2406.14884,FlowBench: Revisiting and Benchmarking Workflow-Guided Planning for LLM-based Agents,2024-06-21,arXiv,,https://arxiv.org/abs/2406.14884,reading
+2403.11322,StateFlow: Enhancing LLM Task-Solving through State-Driven Workflows,2024-03-17,arXiv,,https://arxiv.org/abs/2403.11322,reading
+2409.03708,RAG based Question-Answering for Contextual Response Prediction System,2024-09-05,arXiv,,https://arxiv.org/abs/2409.03708,reading
+2510.07645,Banking Done Right: Redefining Retail Banking with Language-Centric AI,2025-10-09,arXiv,,https://arxiv.org/abs/2510.07645,reading
+2509.02563,DynaGuard: A Dynamic Guardian Model With User-Defined Policies,2025-09-02,arXiv,,https://arxiv.org/abs/2509.02563,reading
+2503.04830,Cite Before You Speak: Enhancing Context-Response Grounding in E-commerce Conversational LLM-Agents,2025-03-05,arXiv,,https://arxiv.org/abs/2503.04830,reading
+2503.08669,SOPBench: Evaluating Language Agents at Following Standard Operating Procedures and Constraints,2025-03-11,arXiv,,https://arxiv.org/abs/2503.08669,reading
+2507.05330,MindFlow: Revolutionizing E-commerce Customer Support with Multimodal LLM Agents,2025-07-07,arXiv,,https://arxiv.org/abs/2507.05330,reading
+2410.05821,"Towards Zero-Shot, Controllable Dialog Planning with LLMs",2024-10-08,arXiv,,https://arxiv.org/abs/2410.05821,reading
+2510.08942,SOP-Maze: Evaluating Large Language Models on Complicated Business Standard Operating Procedures,2025-10-10,arXiv,,https://arxiv.org/abs/2510.08942,reading
+2505.23006,A Practical Approach for Building Production-Grade Conversational Agents with Workflow Graphs,2025-05-29,arXiv,,https://arxiv.org/abs/2505.23006,reading
+2502.03771,vCache: Verified Semantic Prompt Caching,2025-02-06,arXiv,,https://arxiv.org/abs/2502.03771,reading
+2410.10136,Beyond-RAG: Question Identification and Answer Generation in Real-Time Conversations,2024-10-14,arXiv,,https://arxiv.org/abs/2410.10136,reading
+2005.02233,A Survey on Dialog Management: Recent Advances and Challenges,2020-05-05,arXiv,,https://arxiv.org/abs/2005.02233,reading
+2507.13937,Marcel: A Lightweight and Open-Source Conversational Agent for University Student Support,2025-07-18,arXiv,,https://arxiv.org/abs/2507.13937,reading
+2501.11613,Conversation Routines: A Prompt Engineering Framework for Task-Oriented Dialog Systems,2025-01-20,arXiv,,https://arxiv.org/abs/2501.11613,reading
+2502.14345,FlowAgent: Achieving Compliance and Flexibility for Workflow Agents,2025-02-20,arXiv,,https://arxiv.org/abs/2502.14345,reading
+2502.17125,LettuceDetect: A Hallucination Detection Framework for RAG Applications,2025-02-24,arXiv,,https://arxiv.org/abs/2502.17125,reading
+2405.20362,Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools,2024-05-30,arXiv,,https://arxiv.org/abs/2405.20362,reading
+2604.15579,Don't Make Models Guess Security and Safety: Symbolic Guardrails for Domain-Specific AI Agents,2026-04-16,arXiv,,https://arxiv.org/abs/2604.15579,reading
+2605.12240,No Action Without a NOD: A Heterogeneous Multi-Agent Architecture for Reliable Service Agents,2026-05-12,arXiv,,https://arxiv.org/abs/2605.12240,reading
+2604.23855,Learning Selective LLM Autonomy from Copilot Feedback in Enterprise Customer Support Workflows,2026-04-26,arXiv,,https://arxiv.org/abs/2604.23855,reading
+2604.08588,Act or Escalate? Evaluating Escalation Behavior in Automation with Language Models,2026-03-31,arXiv,,https://arxiv.org/abs/2604.08588,reading
+2512.08296,Towards a Science of Scaling Agent Systems,2025-12-09,arXiv,,https://arxiv.org/abs/2512.08296,reading
+2510.13750,Confidence-Based Response Abstinence: Improving LLM Trustworthiness via Activation-Based Uncertainty Estimation,2025-10-15,arXiv,,https://arxiv.org/abs/2510.13750,reading
+2605.14830,Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations,2026-05-14,arXiv,,https://arxiv.org/abs/2605.14830,reading
+2603.21172,Entropy Alone is Insufficient for Safe Selective Prediction in LLMs,2026-03-22,arXiv,,https://arxiv.org/abs/2603.21172,reading
+2512.12858,Information-Consistent Language Model Recommendations through Group Relative Policy Optimization,2025-12-14,arXiv,,https://arxiv.org/abs/2512.12858,reading
+2603.27253,Mitigating Hallucination on Hallucination in RAG via Ensemble Voting,2026-03-28,arXiv,,https://arxiv.org/abs/2603.27253,reading
+2602.15859,"From Transcripts to AI Agents: Knowledge Extraction, RAG Integration, and Robust Evaluation of Conversational AI Assistants",2026-01-26,arXiv,,https://arxiv.org/abs/2602.15859,reading
+2605.08761,Beyond the All-in-One Agent: Benchmarking Role-Specialized Multi-Agent Collaboration in Enterprise Workflows,2026-05-09,arXiv,,https://arxiv.org/abs/2605.08761,reading
+2605.05482,FinRAG-12B: A Production-Validated Recipe for Grounded Question Answering in Banking,2026-05-06,arXiv,,https://arxiv.org/abs/2605.05482,reading
+2605.05538,AgenticRAG: Agentic Retrieval for Enterprise Knowledge Bases,2026-05-07,arXiv,,https://arxiv.org/abs/2605.05538,reading
+2606.20529,LedgerAgent: Tracking Observations and Verifying Actions for Tool-Calling Language Agents,2026-06-18,arXiv,,https://arxiv.org/abs/2606.20529,reading
+2603.20449,Solver-Aided Verification of Policy Compliance in Tool-Augmented LLM Agents,2026-03-20,arXiv,,https://arxiv.org/abs/2603.20449,reading
+2606.17519,"Scaling Enterprise Agent Routing: Degradation, Diagnosis, and Recovery",2026-06-16,arXiv,,https://arxiv.org/abs/2606.17519,reading
+2603.29665,Near-Miss: Latent Policy Failure Detection in Agentic Workflows,2026-03-31,arXiv,,https://arxiv.org/abs/2603.29665,reading
+2604.11141,Reducing Hallucination in Enterprise AI Workflows via Hybrid Utility Minimum Bayes Risk (HUMBR),2026-04-13,arXiv,,https://arxiv.org/abs/2604.11141,reading
+2604.09285,SAGE: A Service Agent Graph-guided Evaluation Benchmark,2026-04-10,arXiv,,https://arxiv.org/abs/2604.09285,reading
+2602.14643,Arbor: A Framework for Reliable Navigation of Critical Conversation Flows,2026-02-16,arXiv,,https://arxiv.org/abs/2602.14643,reading
+2603.14602,PA3: Policy-Aware Agent Alignment through Chain-of-Thought,2026-03-15,arXiv,,https://arxiv.org/abs/2603.14602,reading
+2602.13213,Agentic AI for Commercial Insurance Underwriting with Adversarial Self-Critique,2026-01-21,arXiv,,https://arxiv.org/abs/2602.13213,reading
+2603.19328,The Verifier Tax: Horizon Dependent Safety Success Tradeoffs in Tool Using LLM Agents,2026-03-18,arXiv,,https://arxiv.org/abs/2603.19328,reading
+2601.00596,Beyond IVR: Benchmarking Customer Support LLM Agents for Business-Adherence,2026-01-02,arXiv,,https://arxiv.org/abs/2601.00596,reading
+2606.08867,Building Customer Support AI Agents at 100M-User Scale: An Evaluation-Driven Framework,2026-06-07,arXiv,,https://arxiv.org/abs/2606.08867,reading
+2606.13438,CQC-RAG: Robust Retrieval-Augmented Generation via Cross-Query Consistency,2026-06-11,arXiv,,https://arxiv.org/abs/2606.13438,reading
+2606.05670,Do More Agents Help? Evaluating Accuracy and Cost in LLM Multi-Agent Workflows,2026-06-04,arXiv,,https://arxiv.org/abs/2606.05670,reading
+2602.16708,Formal Policy Enforcement for Agentic Systems,2026-02-18,arXiv,,https://arxiv.org/abs/2602.16708,reading
+2601.18267,Orchestrating Specialized Agents for Trustworthy Enterprise RAG,2026-01-26,arXiv,,https://arxiv.org/abs/2601.18267,reading
+2606.29225,PolicyGuard: A Dialogue-Grounded Sub-Agent Verifier for Policy Adherence in LLM Agents,2026-06-28,arXiv,,https://arxiv.org/abs/2606.29225,reading
+2512.07850,"SABER: Small Actions, Big Errors -- Safeguarding Mutating Steps in LLM Agents",2025-11-26,arXiv,,https://arxiv.org/abs/2512.07850,reading
+2601.00926,MACA: A Framework for Distilling Trustworthy LLMs into Efficient Retrievers,2026-01-01,arXiv,,https://arxiv.org/abs/2601.00926,reading
+2511.09008,A Neurosymbolic Approach to Natural Language Formalization and Verification,2025-11-12,arXiv,,https://arxiv.org/abs/2511.09008,reading
+2606.31156,One Retrieval to Cover Them All: Co-occurrence-Aware Knowledge Base Reorganization for Session-Level RAG,2026-06-30,arXiv,,https://arxiv.org/abs/2606.31156,reading
+2601.07711,Is Agentic RAG worth it? An experimental comparison of RAG approaches,2026-01-12,arXiv,,https://arxiv.org/abs/2601.07711,reading
+2605.21102,ACL-Verbatim: hallucination-free question answering for research,2026-05-20,arXiv,,https://arxiv.org/abs/2605.21102,reading
+2604.27891,In-Context Prompting Obsoletes Agent Orchestration for Procedural Tasks,2026-04-30,arXiv,,https://arxiv.org/abs/2604.27891,reading
+2606.19719,Closing the Operational Gap in Semantic Caching,2026-06-18,arXiv,,https://arxiv.org/abs/2606.19719,reading
+2604.14572,Corpus2Skill: Distilling Enterprise Knowledge into Navigable Agent Skills for QA and RAG,2026-04-16,arXiv,,https://arxiv.org/abs/2604.14572,reading
+2609.00844,Staged Linguistic Seeding: Grounded Query Expansion for Verified-Unit QA in AI Contact Centers,2026-09-01,arXiv,,https://arxiv.org/abs/2609.00844,reading
+2608.29028,Facts Without Rules: Boundary Metadata Collapse in Multi-Agent LLM Handoffs,2026-08-29,arXiv,,https://arxiv.org/abs/2608.29028,reading
+2607.07405,"Reason Less, Verify More: Deterministic Gates Recover a Silent Policy-Violation Failure Mode in Tool-Using LLM Agents",2026-07-08,arXiv,,https://arxiv.org/abs/2607.07405,reading
+2607.18039,Evidence-in-the-Loop: Trace-Driven Optimization for Customer-Service LLM Agents,2026-07-20,arXiv,,https://arxiv.org/abs/2607.18039,reading
+2607.17883,"Zero Hallucination, by Construction: Hallucination-Aware Layered Oversight for Trustworthy Enterprise AI",2026-07-20,arXiv,,https://arxiv.org/abs/2607.17883,reading
+2610.25954,CXBench: A Benchmark for Process-Compliant LLM Agents in Regulated Customer-Experience Workflows,2026-10-19,arXiv,,https://arxiv.org/abs/2610.25954,reading
+2610.36561,"Governed Sovereign RAG for Public Administration: Tripartite Epistemic Routing, Facet-Guided Clarification, and Deterministic Numeric Verification in Citizen Services",2026-10-27,arXiv,,https://arxiv.org/abs/2610.36561,reading
+2611.10418,Beyond Query Similarity: Safety-Conditioned Cache Routing for LLM Response Reuse,2026-11-07,arXiv,,https://arxiv.org/abs/2611.10418,reading
+2611.02498,Semantic Caches for LLM Web Services Leave Their Error Budget Unspent,2026-11-02,arXiv,,https://arxiv.org/abs/2611.02498,reading
+2611.12953,Agent Architecture Cost-Success Trade-offs: A Controlled Evaluation across Enterprise-Style SOPs,2026-11-07,arXiv,,https://arxiv.org/abs/2611.12953,reading
+2608.29055,Why Organizational Rules Fail AI: O-I-B-A-R and the Externalization of Decision Boundaries,2026-08-29,arXiv,,https://arxiv.org/abs/2608.29055,reading
+2611.07534,Route Before Response: Fail-Closed Routing for LLM-Enabled Customer-Service Software,2026-11-05,arXiv,,https://arxiv.org/abs/2611.07534,reading
+2608.22538,STAGE: Stateful Translation to Agentic Graph Execution with Policy-Scoped Context and Deterministic Control,2026-08-23,arXiv,,https://arxiv.org/abs/2608.22538,reading
+2609.13856,ShopEase: A Generative AI-Based Multi-Agent Framework for Intelligent Enterprise Customer Support Using Hybrid Retrieval-Augmented Generation,2026-09-12,arXiv,,https://arxiv.org/abs/2609.13856,reading
+2609.07075,A Hierarchical Consistency Framework for Auditing Retrieval-Augmented Generation Systems,2026-09-07,arXiv,,https://arxiv.org/abs/2609.07075,reading
+2610.11030,NOMOS: Compiling Written Policies into Statically Verified Tool-Call Gates for LLM Agents,2026-10-08,arXiv,,https://arxiv.org/abs/2610.11030,reading
+2610.28340,DeclineCraft: A RAG Abstention Benchmark for Jointly Measuring Combined Retrieval and Parametric Knowledge,2026-10-20,arXiv,,https://arxiv.org/abs/2610.28340,reading
+2607.08065,"When LLMs Agree, Are They Right? Auditing Self-Consistency and Cross-Model Agreement as Confidence Signals",2026-07-09,arXiv,,https://arxiv.org/abs/2607.08065,reading
+2608.10176,TRACE: Trustworthy Retrieval-Augmented Conversational Engine,2026-08-10,arXiv,,https://arxiv.org/abs/2608.10176,reading
+2610.29326,Signals and Queries: Token-Efficient Agentic Context Discovery,2026-10-21,arXiv,,https://arxiv.org/abs/2610.29326,reading
+2607.24792,AI-Assisted Knowledge Access for Legacy Enterprise Asset Management in Energy Operations: A Practical Retrieval System,2026-06-28,arXiv,,https://arxiv.org/abs/2607.24792,reading
+2607.25400,COVENANT: Natural-Language Workflow Compilation for Aligned Agent Execution,2026-07-28,arXiv,,https://arxiv.org/abs/2607.25400,reading
+2610.14428,Frustratingly Easy Agentic RAG via Portable Skills: A Case Study in Customer Support,2026-10-10,arXiv,,https://arxiv.org/abs/2610.14428,reading
+2610.31657,Cost-Aware Abstention for LLM-Based IT Ticket Classification,2026-10-22,arXiv,,https://arxiv.org/abs/2610.31657,reading
+2609.01846,Cite or Decline: A Strict Course-Grounded Chatbot for STEM Lecture Videos,2026-09-01,arXiv,,https://arxiv.org/abs/2609.01846,reading
+2608.19861,PolicyGuide: From Guarding One Action to Guiding the Whole Workflow for Policy-Compliant LLM Agents,2026-08-20,arXiv,,https://arxiv.org/abs/2608.19861,reading
+2611.02332,LEANGUARD: Lean-Verified Guardrails for Tool-Using Agents,2026-11-02,arXiv,,https://arxiv.org/abs/2611.02332,reading
+2611.31266,Agentic Systems Need Multi-Run Evaluation: A Study of Retrieval and Response Variability in a Deployed Enterprise RAG System,2026-10-21,arXiv,,https://arxiv.org/abs/2611.31266,reading
+2607.11346,"Compile, Then Page: Executable SOP Programs and a Capability-Gated Runtime for Procedural LLM Agents",2026-07-13,arXiv,,https://arxiv.org/abs/2607.11346,reading
+2607.12085,"Operationalising Multi-Dimensional Evaluation for Conversational Agents: A Scalable, Governed Pipeline with Selective Re-evaluation and Model Benchmarking",2026-07-13,arXiv,,https://arxiv.org/abs/2607.12085,reading
+2607.10626,Eval-Pair Matrix: Answer-Paired Meta-Evaluation of LLM Judges for Grounded RAG,2026-07-12,arXiv,,https://arxiv.org/abs/2607.10626,reading
+2607.25765,WorkSurface-Bench: Benchmarking Enterprise Agents on Multi-Surface Knowledge Routing,2026-07-28,arXiv,,https://arxiv.org/abs/2607.25765,reading
+2609.04611,"$τ^τ$-Bench: An Environment for End-To-End, Realistic Agent Construction",2026-09-04,arXiv,,https://arxiv.org/abs/2609.04611,reading
+2611.34341,Learning from Unreliable Operator References: Claim-Level Rewards for Customer Support Agents,2026-11-25,arXiv,,https://arxiv.org/abs/2611.34341,reading
+2608.10224,Self-evolving Agentic Customer Support System at LinkedIn,2026-08-10,arXiv,,https://arxiv.org/abs/2608.10224,reading
+2609.25991,Knowledge-as-Skill: A Structural Design for Autonomous Knowledge-Base Use by LLM Agents,2026-09-22,arXiv,,https://arxiv.org/abs/2609.25991,reading
+2610.27655,Does Multi-Agent Collaboration Pay When Agents Serve Users? Testing Agent Scaling in Dual-Control Settings,2026-10-20,arXiv,,https://arxiv.org/abs/2610.27655,reading
+2610.31703,Before the Ticket: Grounding HPC User Support in Documentation and Resolved Tickets with an Agentic LLM Assistant,2026-10-21,arXiv,,https://arxiv.org/abs/2610.31703,reading
+2608.01718,LaCache: Robust Semantic Caching for LLM Serving,2026-08-03,arXiv,,https://arxiv.org/abs/2608.01718,reading
+2610.07570,Unanimously Wrong: Certified Abstention from How Medical LLM Consensus Forms,2026-10-06,arXiv,,https://arxiv.org/abs/2610.07570,reading
+2612.04274,What Survives Preregistered Testing in Multi-Agent Handoffs?,2026-12-02,arXiv,,https://arxiv.org/abs/2612.04274,reading
+2612.08227,Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale,2026-12-04,arXiv,,https://arxiv.org/abs/2612.08227,reading
+2612.30830,Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation,2026-12-18,arXiv,,https://arxiv.org/abs/2612.30830,reading
+2612.40121,GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine,2026-12-24,arXiv,,https://arxiv.org/abs/2612.40121,reading
+2612.32664,CharterQA: Answering Everyday Citizen Questions from Source-Linked Government Service Records,2026-12-19,arXiv,,https://arxiv.org/abs/2612.32664,reading
+2612.39241,"Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",2026-12-23,arXiv,,https://arxiv.org/abs/2612.39241,reading
+2611.40555,Context2Agent Bench: Can an AI Agent Learn and Adapt to Changing Business Context?,2026-11-30,arXiv,,https://arxiv.org/abs/2611.40555,reading
+2611.40702,Synchronous Verified Semantic Caching: An Empirical Study,2026-11-30,arXiv,,https://arxiv.org/abs/2611.40702,reading
+2612.33781,"One Audit, Many Service Targets: Preventing Unsupported Commitments in LLM Routing",2026-12-21,arXiv,,https://arxiv.org/abs/2612.33781,reading
+2612.37492,HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering,2026-12-22,arXiv,,https://arxiv.org/abs/2612.37492,reading
+2612.04538,BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents,2026-12-02,arXiv,,https://arxiv.org/abs/2612.04538,reading
+2612.12067,DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs,2026-12-07,arXiv,,https://arxiv.org/abs/2612.12067,reading

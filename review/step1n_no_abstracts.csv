@@ -1,0 +1,992 @@
+id,title,date,venue,doi,url,db
+4_5804,Design of a Multi-agent Decision Support System for Handling Patient Complaints,2027-02-02,Lecture Notes in Networks and Systems,10.1007/978-3-032-31995-1_68,https://openalex.org/W7225857445,openalex4
+4_5823,SEVAG: A Speech-Driven Knowledge Graph–Based Virtual Assistant for Tamil E-Governance Services,2026-12-14,Communications in Computer and Information Science,10.1007/978-3-032-47180-2_44,https://openalex.org/W7252192933,openalex4
+4_5845,Adaptive Multi-hop Retrieval with Weak Supervision for Knowledge Graph-Based E-Commerce Product Question Answering,2026-11-20,Communications in Computer and Information Science,10.1007/978-981-92-8107-7_26,https://openalex.org/W7236712484,openalex4
+4_5846,From principles to systems: reframing AI ethics as a dynamic governance architecture,2026-11-20,AI and Ethics,10.1007/s43681-026-01509-1,https://openalex.org/W7237271028,openalex4
+4_5896,LibraAI: a lightweight conversational AI system for book consultation in e-commerce,2026-10-08,Electronic Commerce Research,10.1007/s10660-026-10203-7,https://openalex.org/W7221047326,openalex4
+4_5899,The Impact of AI-Generated Chatbots (ChatGPT) on Customer Purchasing Intent,2026-10-06,"Studies in Systems, Decision and Control",10.1007/978-3-032-27683-4_10,https://openalex.org/W7218992954,openalex4
+4_5913,"Corpus Over Cleverness: A De-Leaked, Component-Wise Study of Retrieval-Augmented Generation for 3GPP/Telecom Question Answering",2026-10-01,International Conference on Information and Communication Technology Convergence (ICTC),10.1109/ictc71249.2026.11796656,https://openalex.org/W7242006915,openalex4
+4_5929,Examining the scientific developments in artificial intelligence and branding: a scientometric analysis,2026-09-16,Human-Intelligent Systems Integration,10.1007/s42454-026-00114-1,https://openalex.org/W7213274707,openalex4
+4_5940,PRADA-QA: Product QA with Multi-Agent Planning and Dynamic Knowledge Retrieval,2026-09-02,Communications in Computer and Information Science,10.1007/978-981-92-2590-3_24,https://openalex.org/W7172225108,openalex4
+4_5944,Layered Hybrid Architecture for Uncertainty Mitigation in Virtual Assistants,2026-09-02,Studies in Computational Intelligence,10.1007/978-3-032-29288-9_6,https://openalex.org/W7221587302,openalex4
+4_5945,An Integrated Approach to Conversational Avatars/Models,2026-09-02,Lecture Notes in Networks and Systems,10.1007/978-3-032-29322-0_14,https://openalex.org/W7223699459,openalex4
+4_5951,Analysis and Implications of Alignment Between LLM-as-a-Judge and Human Evaluators in a Generative AI Chatbot: A Real-World Study,2026-08-31,Lecture Notes in Computer Science,10.1007/978-3-032-37249-9_46,https://openalex.org/W7204704647,openalex4
+4_5966,"Generative AI, Augmenting Remote Contact",2026-08-10,Springer eBooks,10.1007/978-3-032-27796-1_10,https://openalex.org/W7202051480,openalex4
+4_5977,Veena: A Voice-to-Voice AI Assistant with Reasoning and Domain-Specific Knowledge Integration,2026-08-02,Lecture Notes in Networks and Systems,10.1007/978-3-032-28304-7_35,https://openalex.org/W7172332890,openalex4
+4_5978,AI and Trust,2026-08-02,Synthesis Lectures on Computer Science,10.1007/978-3-032-21039-5_1,https://openalex.org/W7201882471,openalex4
+4_6016,"FairBot-Live: Exploring Bias, Personalization, and Toxicity in LLM-Powered Chatbots",2026-07-02,Lecture Notes in Computer Science,10.1007/978-3-032-26717-7_9,https://openalex.org/W7201971333,openalex4
+4_6018,"Interpreting AI Shopping Assistants: Trust, Usefulness, and Limited Anthropomorphism in LLM-Based Chatbot Interactions",2026-07-02,UEF eRepo (University of Eastern Finland),,https://openalex.org/W7215519463,openalex4
+4_6019,DIHA: Sentiment Analysis for Online Reputation Management in Retail Companies,2026-07-02,Lecture Notes in Civil Engineering,10.1007/978-3-032-28524-9_18,https://openalex.org/W7248825615,openalex4
+4_6052,Generating and evalutation chatbot dialogues with knowledge base and LLM judge: Automated multi-turn testing for LLM-based customer chatbots: Summary of Bachelor Thesis,2026-06-08,Zenodo (CERN European Organization for Nuclear Research),10.5281/zenodo.23397037,https://openalex.org/W7221978558,openalex4
+4_6057,Application of Artificial Intelligence in Urban Rail Transit Operation and Maintenance,2026-06-02,Lecture Notes in Electrical Engineering,10.1007/978-981-95-9346-0_32,https://openalex.org/W7164358579,openalex4
+4_6073,Scrum-guided development of an intelligent payroll management system with rule-based automation and RAG chatbot support,2026-05-22,Knowledge-Based Systems,10.1016/j.knosys.2026.116301,https://openalex.org/W7162113306,openalex4
+4_6125,Generative AI and customer engagement with the retailer: Does product type matter?,2026-04-15,Journal of Business Research,10.1016/j.jbusres.2026.116182,https://openalex.org/W7154514946,openalex4
+4_6132,"Privacy calculus and disclosure in LLMs: The role of privacy controls, nudges, and perceived anthropomorphism",2026-04-10,International Journal of Information Management,10.1016/j.ijinfomgt.2026.103071,https://openalex.org/W7153087600,openalex4
+4_6143,"Consumer-Centric Machine Learning in Life Insurance: Applications, Challenges, and Future Trends",2026-04-01,"Smart Innovation, Systems and Technologies",10.1007/978-3-032-16284-7_25,https://openalex.org/W7160230653,openalex4
+4_6157,"History of chatbots and their emerging applications in textiles, polymers, and sustainability",2026-03-20,Sustainable materials and technologies,10.1016/j.susmat.2026.e01967,https://openalex.org/W7139946357,openalex4
+4_6158,"Digital competence of AI chatbot users: scale development and its relationships with smart customer experience, trust, and reuse intention",2026-03-18,Telematics and Informatics,10.1016/j.tele.2026.102392,https://openalex.org/W7138924477,openalex4
+4_6159,"The relational power of friendly AI shopping assistants: A serial mediation model of sense of care, reliance, and stickiness intention",2026-03-09,Journal of Retailing and Consumer Services,10.1016/j.jretconser.2026.104795,https://openalex.org/W7134812701,openalex4
+4_6163,Evolution im Dialog: Vom Chatbot zur Conversational AI,2026-03-04,Springer eBooks,10.1007/978-3-658-49614-2_75,https://openalex.org/W7133347791,openalex4
+4_6175,Would you forgive anthropomorphic conversational AI agents for service failures? Exploring the impact of anthropomorphism on customer forgiveness,2026-02-24,Electronic Markets,10.1007/s12525-026-00884-1,https://openalex.org/W7131305276,openalex4
+4_6188,GENI: A Multi-module AI Assistant,2026-01-31,Cognitive Science and Technology,10.1007/978-981-95-0144-1_43,https://openalex.org/W7126249268,openalex4
+4_6198,ROQuA: A RAG-based opinion question-answering framework for e-commerce reviews,2026-01-19,Electronic Commerce Research and Applications,10.1016/j.elerap.2026.101576,https://openalex.org/W7124830610,openalex4
+4_6205,Efficient Voice-Based Product Ordering via Lightweight Language Models with Low-Rank Adaptation,2026-01-06,Lecture Notes in Computer Science,10.1007/978-3-032-15621-1_25,https://openalex.org/W7118183626,openalex4
+4_6208,Assessing the Impact of ChatGPT on Customer Experience in Digital Marketing: A Study of Influencing Factors in the Somali Context,2026-01-02,"Studies in Systems, Decision and Control",10.1007/978-3-031-85398-2_19,https://openalex.org/W7117989777,openalex4
+4_6213,The Recognition-Behaviour Gap: Understanding User Compliance with Psychological Manipulation in LLM-Based Conversational Systems,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6361106,https://openalex.org/W7134202247,openalex4
+4_6214,Design and Implementation of Scalable AI-Driven Conversational Systems for Enterprise-Level Feedback Intelligence and Decision Support,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6263818,https://openalex.org/W7134231619,openalex4
+4_6226,SnapShop AI: An Intelligent Shopping Companion Leveraging Multimodal Generative AI for Enhanced E-Commerce Experience,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6626034,https://openalex.org/W7155159644,openalex4
+4_6227,Uncovering Customer Behavior in Mobile Banking Through Competitive Learning and Retrieval-Augmented Generative AI,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6644175,https://openalex.org/W7155558008,openalex4
+4_6229,Incorporating a chatbot in a virtual rehabilitation system: methodology and preliminary evaluation,2026-01-01,Elsevier eBooks,10.1016/b978-0-44-333496-2.00013-7,https://openalex.org/W7160066108,openalex4
+4_6230,Artificial Intelligence applications in supply chain,2026-01-01,Elsevier eBooks,10.1016/b978-0-443-33995-0.00002-6,https://openalex.org/W7160161475,openalex4
+4_6232,"Operationalizing Ethical and Secure AI Maturity for Scalable Product Platforms, Enterprise Automation, and Healthcare Systems",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6764518,https://openalex.org/W7161841430,openalex4
+4_6235,"From Chat Interface to Communication Service System: Consumers, Media Users and Design Boundaries in Hong Kong-Macao AI/HMI-HCI Research",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6821119,https://openalex.org/W7163639813,openalex4
+4_6240,SymptoGuide: Revolutionizing digital health through retrieval augmented generation and large language models,2026-01-01,Elsevier eBooks,10.1016/b978-0-443-44344-2.00020-0,https://openalex.org/W7166105899,openalex4
+4_6247,The Formalization Threshold and Selection Effect: A Complexity Grading Criterion and Human–LLM Framework from Eight Industrial Cases,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7182339,https://openalex.org/W7171022122,openalex4
+4_6248,An Agentic RAG and OCR-Driven Pipeline for Automated Legal Triage and Procedural Mapping,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6493419,https://openalex.org/W7171670615,openalex4
+4_6251,Democratizing Legal Knowledge in India Using Retrieval-Augmented Generation: A Scalable Large-Corpus Framework for Legal Question Answering,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7153718,https://openalex.org/W7172388691,openalex4
+4_6257,Investigating the Capability of Large Language Models for Automated Marketing Research: A Conversational AI Approach with Real-Time Web Retrieval,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7382231,https://openalex.org/W7204850829,openalex4
+4_6258,Artificial Intelligence in the Service of Self-represented Litigants Accessing the Law with the Aid of Large-Language-Models,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7378398,https://openalex.org/W7205000494,openalex4
+4_6259,Reinforcement Learning for Optimal AI Style Policy Using Synthetic Customer Agents,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7410078,https://openalex.org/W7212252802,openalex4
+4_6262,DORIAN: Deterministic Orchestration of AI-Centric Applications over Distributed Edge–Cloud Networks,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7549395,https://openalex.org/W7215131172,openalex4
+4_6263,From Chatbots to Checkouts: Modeling the Path from Consumer LLM Adoption to E-Commerce Utilization,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7554898,https://openalex.org/W7220408451,openalex4
+4_6275,People Ask AI: Intent Commerce and How Conversational AI Turns Questions into Purchases,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7828782,https://openalex.org/W7252444930,openalex4
+4_6277,Generative AI for Deeper Tourism Journey Engagement,2025-12-27,Springer eBooks,10.1007/978-3-031-75316-9_61-1,https://openalex.org/W7117299954,openalex4
+4_6290,Dataset Continuance Intention of Generative AI Chatbot on Success Rate of resolving user issue in Indonesia E-commerce: Expectation Confirmation Model,2025-12-11,Zenodo (CERN European Organization for Nuclear Research),10.5281/zenodo.17895447,https://openalex.org/W7114908403,openalex4
+4_6316,A Small Language Model and Domain-Specific Resources for Vietnamese Public Services,2025-11-27,Lecture Notes in Computer Science,10.1007/978-981-95-4960-3_2,https://openalex.org/W4416676404,openalex4
+4_6324,Benchmarking Large Language Models: A Comprehensive Comparison of Architectures and Their Implications,2025-11-18,"Smart Innovation, Systems and Technologies",10.1007/978-981-96-6250-0_42,https://openalex.org/W4416279171,openalex4
+4_6334,Recursive-match prompting to enhance LLM-powered conversational AI capabilities in the judicial system,2025-11-09,Knowledge-Based Systems,10.1016/j.knosys.2025.114856,https://openalex.org/W4416051830,openalex4
+4_6340,Enhancing Healthcare Chatbots with Large Language Models: A LangChain Integration Approach,2025-10-28,Lecture Notes in Networks and Systems,10.1007/978-981-96-9196-8_26,https://openalex.org/W4415581161,openalex4
+4_6363,Enhancing Health Information Access via ChatGPT and the E-Citizens Portal,2025-09-06,Lecture Notes in Computer Science,10.1007/978-3-032-01429-0_51,https://openalex.org/W4414012327,openalex4
+4_6369,MedMate: A Contextual Approach for Disease Diagnosis Using Retrieval-Augmented Generation,2025-08-31,Lecture Notes in Networks and Systems,10.1007/978-981-96-5822-0_34,https://openalex.org/W4413850353,openalex4
+4_6374,Immigrants’ Perceptions Towards Using Generative AI Conversational Agents to Bridge Administrative Literacy,2025-08-20,Lecture Notes in Computer Science,10.1007/978-3-032-01589-1_9,https://openalex.org/W4413327928,openalex4
+4_6375,"Integrating Knowledge Graphs, Large Language Models and Explainable AI Techniques to Improve Public Health Question Answering",2025-08-20,Lecture Notes in Computer Science,10.1007/978-3-032-01589-1_23,https://openalex.org/W4413328254,openalex4
+4_6376,Integrating ChatGPT and Geospatial Resources: A Virtual Assistant for Enhanced Decision-Making in Disaster Response,2025-08-17,Lecture Notes in Computer Science,10.1007/978-3-032-01723-9_4,https://openalex.org/W4413442474,openalex4
+4_6379,TruDevOps: Towards Pairing Agile Software Development Curriculum with AI-Agile DevOps,2025-08-10,Communications in Computer and Information Science,10.1007/978-3-031-95127-5_17,https://openalex.org/W4413240295,openalex4
+4_6381,Feedback-Driven Continuous Learning in Retrieval-Augmented Generation Systems,2025-08-07,Lecture Notes in Networks and Systems,10.1007/978-3-031-95017-9_50,https://openalex.org/W4413012643,openalex4
+4_6382,Samadhan AI: An LLM-Driven Chatbot for Grievance Lodging,2025-08-07,Lecture Notes in Networks and Systems,10.1007/978-3-031-95017-9_9,https://openalex.org/W4413012664,openalex4
+4_6396,From Statement of Facts to Statutory Provisions - Efficient Retrieval of Relevant Legislation,2025-07-05,Lecture Notes in Computer Science,10.1007/978-3-031-97570-7_20,https://openalex.org/W4412041623,openalex4
+4_6400,Toward Safer and Trustworthy Chatbots in E-Commerce: An LLM-as-a-Judge Approach for Ethical Evaluation,2025-06-24,IFIP Advances in Information and Communication Technology,10.1007/978-3-031-96235-6_30,https://openalex.org/W4411531907,openalex4
+4_6401,A large language model-enhanced argument extraction and clustering model for urban hotspot event detection using crowdsourced data,2025-06-24,Expert Systems with Applications,10.1016/j.eswa.2025.128760,https://openalex.org/W4411593473,openalex4
+4_6402,Developing a Knowledge-Driven Adaptive Generative AI Chatbot for the Telecom Industry,2025-06-23,IFIP Advances in Information and Communication Technology,10.1007/978-3-031-97317-8_11,https://openalex.org/W4411654949,openalex4
+4_6403,A Norm-Chatbot: Local LLM Vision with Vision-Based RAG for Complex Production Documents and Task-Specific Responses,2025-06-22,Communications in Computer and Information Science,10.1007/978-3-031-96199-1_2,https://openalex.org/W4411509508,openalex4
+4_6416,Towards a Design Taxonomy of AI Products and Services,2025-05-30,Communications in Computer and Information Science,10.1007/978-3-031-94171-9_37,https://openalex.org/W4411148164,openalex4
+4_6419,Advanced Generative AI: A Multi-modal Approach Through Conversational Chatbot and Intelligent Question Answering for Enhanced Customer Experience and Assistance in Air Travel Domain,2025-05-24,Communications in Computer and Information Science,10.1007/978-981-96-6400-9_26,https://openalex.org/W4410641278,openalex4
+4_6444,LadderChat An LLM-Based Conversational Agent for Laddering Interviews,2025-04-04,Lecture Notes in Computer Science,10.1007/978-3-031-88045-2_4,https://openalex.org/W4409185093,openalex4
+4_6453,SGPT: An Improved Sentiment Classifier Using Generative Pretrained Transformer,2025-02-28,Lecture Notes in Networks and Systems,10.1007/978-981-97-5703-9_48,https://openalex.org/W4408043641,openalex4
+4_6455,The Application of Generative Artificial Intelligence Technology in Conversational Robots,2025-02-25,Lecture Notes in Electrical Engineering,10.1007/978-981-96-2395-2_44,https://openalex.org/W4407876153,openalex4
+4_6462,Consumers' questions as nudges: Comparing the effect of linguistic cues on LLM chatbot and human responses,2025-02-03,Journal of Retailing and Consumer Services,10.1016/j.jretconser.2025.104250,https://openalex.org/W4407094584,openalex4
+4_6466,ChatGPT and Conversational AI in Customer Satisfaction: A Preliminary Literature Review,2025-01-30,Springer eBooks,10.1007/978-3-031-64431-3_24,https://openalex.org/W4406945986,openalex4
+4_6479,Human-Machine Dialogue: Chabots Revolutionizing Maintenance in Industry 5.0,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5127620,https://openalex.org/W4407206340,openalex4
+4_6480,Towards Intelligent Shopping Assistant: Can LLM Chatbot Empower Consumer Decision Making?,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5088975,https://openalex.org/W4407239188,openalex4
+4_6481,Large Language Models for Legal Interpretation? Don't Take Their Word for It,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5123124,https://openalex.org/W4409107787,openalex4
+4_6486,"Agentic Artificial Intelligence in Public Administration: Foundations, Applications, and Governance",2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5249100,https://openalex.org/W4410294045,openalex4
+4_6487,"Decoding the Digital Mind: A Review on Artificial Intelligence in Personalized Advertising and Consumer Engagement on Social Media (Shanahan, T., Tran, T. P., & Taylor, E. C. (2019))",2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5261430,https://openalex.org/W4410522592,openalex4
+4_6490,Conversational Ai for Digital Accessibility: An Experimental Study Involving Blind and Visually Impaired Users,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5266872,https://openalex.org/W4410795116,openalex4
+4_6493,Chatbots Evolve: Exploring Functional and Social Drivers of Llm-Chatbots Acceptance in E-Commerce,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5383582,https://openalex.org/W4413259705,openalex4
+4_6496,JurisMap: A Visual Analytics and Generative AI Approach to Automating Administrative Legal Defense Production,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.7177328,https://openalex.org/W4415486516,openalex4
+4_6505,The Timeless Art of Questioning: When Socratic Inquiry Meets Generative AI to Foster Students’ Creative Thinking,2025-01-01,Cognition and Exploratory Learning in the Digital Age,10.1007/978-3-032-05817-1_1,https://openalex.org/W7117996431,openalex4
+4_6525,"Applications of AI Chatbots Based on Generative AI, Large Language Models and Large Multimodal Models",2024-12-20,Lecture Notes in Networks and Systems,10.1007/978-3-031-74443-3_39,https://openalex.org/W4405597853,openalex4
+4_6537,Emotion Detection in Hindi Language Using GPT and BERT,2024-11-29,Lecture Notes in Computer Science,10.1007/978-3-031-77918-3_8,https://openalex.org/W4404824435,openalex4
+4_6538,Increasing the Accuracy of LLM Question-Answering Systems with Ontologies,2024-11-27,Lecture Notes in Computer Science,10.1007/978-3-031-77847-6_18,https://openalex.org/W4404725189,openalex4
+4_6552,What drives AI-based risk information-seeking intent? Insufficiency of risk information versus (Un)certainty of AI chatbots,2024-10-01,Computers in Human Behavior,10.1016/j.chb.2024.108460,https://openalex.org/W4403006887,openalex4
+4_6559,Towards the Integration of Conversational Agents Through a Social Media Platform to Enhance the Agility of BPM,2024-09-12,IFIP Advances in Information and Communication Technology,10.1007/978-3-031-71739-0_3,https://openalex.org/W4402454715,openalex4
+4_6562,Enhancing Web Browser Security with LLM Chatbot Assistant: Case of Firefox Extension with ChatGPT,2024-09-01,Information Systems Engineering and Management,10.1007/978-3-031-66850-0_23,https://openalex.org/W4402081368,openalex4
+4_6563,Optimizing the Accuracy of Chatbot Applications Based on the GPT-3.5 Turbo Platform of OpenAI to Provide Service Prices to Customers,2024-09-01,Lecture Notes in Networks and Systems,10.1007/978-981-97-5504-2_76,https://openalex.org/W4402090266,openalex4
+4_6567,BABot: A Framework for the LLM-Based Chatbot Supporting Business Analytics in e-Commerce,2024-08-28,Lecture Notes in Computer Science,10.1007/978-3-031-70816-9_15,https://openalex.org/W4402269634,openalex4
+4_6575,Digital Transformation in Healthcare: Optimizing Operations for Sustainable Growth,2024-08-01,Journal of the National Medical Association,10.1016/j.jnma.2024.07.063,https://openalex.org/W4401898756,openalex4
+4_6587,"Towards Semantically Conscious, Conversation-Based Chatbot Services for Migrants",2024-06-22,IFIP Advances in Information and Communication Technology,10.1007/978-3-031-63219-8_11,https://openalex.org/W4399891957,openalex4
+4_6591,Multifaceted Chatbot: A Retrieval Augmented Generation Approach for Intelligent Website Query Handling,2024-06-08,Information Systems Engineering and Management,10.1007/978-3-031-61475-0_15,https://openalex.org/W4399435505,openalex4
+4_6593,Chatbots and Generative Artificial Intelligence,2024-06-02,Springer eBooks,10.1007/978-3-031-53622-9_8,https://openalex.org/W4399257873,openalex4
+4_6595,Exporing the Relevance of UX in a Machine-Dominated Iot Landscape: Is It Becoming Obsolete?,2024-06-01,Communications in Computer and Information Science,10.1007/978-3-031-62110-9_30,https://openalex.org/W4399266640,openalex4
+4_6597,Designing a Large Language Model Based Open Data Assistant for Effective Use,2024-05-27,Lecture Notes in Computer Science,10.1007/978-3-031-61175-9_27,https://openalex.org/W4399031216,openalex4
+4_6603,Artificial Intelligence in E-Commerce,2024-04-26,Springer eBooks,10.1007/978-3-031-55225-0_7,https://openalex.org/W4395471217,openalex4
+4_6627,Challenges of Generative AI Chatbots in Public Services -An Integrative Review,2024-01-01,SSRN Electronic Journal,10.2139/ssrn.4850714,https://openalex.org/W4399337881,openalex4
+4_6631,Address Human Cognitive Biases by Generative Ai Chatbots Explore,2024-01-01,SSRN Electronic Journal,10.2139/ssrn.4959799,https://openalex.org/W4402606956,openalex4
+4_6633,Information Extraction using Retrieval Augmented Generation,2024-01-01,SSRN Electronic Journal,10.2139/ssrn.5001606,https://openalex.org/W4404093371,openalex4
+4_6662,Accelerating the Support of Conversational Interfaces for RPAs Through APIs,2023-09-04,Lecture Notes in Business Information Processing,10.1007/978-3-031-43433-4_11,https://openalex.org/W4386431501,openalex4
+4_6675,Explainable Integration of Knowledge Graphs Using Large Language Models,2023-06-14,Lecture Notes in Computer Science,10.1007/978-3-031-35320-8_9,https://openalex.org/W4380569700,openalex4
+4_6678,Online tools help large language models to solve problems through reasoning,2023-05-01,Nature,10.1038/d41586-023-01411-4,https://openalex.org/W4367603836,openalex4
+4_6682,"ChatGPT, a friend or a foe? Integration of artificial intelligence-enabled chatbots in academic research",2023-04-25,MRS Bulletin,10.1557/s43577-023-00520-9,https://openalex.org/W4366983019,openalex4
+4_6683,Ethics of using generative pretrained transformer and artificial intelligence systems for patient prior authorizations,2023-04-23,Journal of the American Academy of Dermatology,10.1016/j.jaad.2023.04.030,https://openalex.org/W4366751266,openalex4
+4_6688,The Usefulness and Challenges of Chatbots for Accounting Professionals: Application On ChatGPT,2023-01-01,SSRN Electronic Journal,10.2139/ssrn.4345921,https://openalex.org/W4319989636,openalex4
+4_6694,"Towards Autonomous Decision-Making in Agentic AI: A Survey on Capabilities, Architectures, and Trustworthiness",2027-02-12,Communications in Computer and Information Science,10.1007/978-981-92-7043-9_33,https://openalex.org/W7242564656,openalex4
+4_6695,A Comparative Analysis of Agentic AI Frameworks for Developing Personalized Academic Advisors,2027-02-02,Lecture Notes in Computer Science,10.1007/978-3-032-31657-8_3,https://openalex.org/W7225890646,openalex4
+4_6696,Research on Knowledge Graph Construction and Q&A Methods for Emergency Plans of Coal-Power Integrated Enterprises Based on LLMs,2027-02-02,Lecture Notes in Networks and Systems,10.1007/978-3-032-31995-1_30,https://openalex.org/W7225892656,openalex4
+4_6759,Evaluating Agentic RAG and Parameter-Efficient Fine-Tuning for Cybersecurity Question Answering with Small Language Models,2026-12-16,Communications in Computer and Information Science,10.1007/978-3-032-44652-7_41,https://openalex.org/W7252392062,openalex4
+4_6760,SplitRAG: step-level evidence isolation for resource-constrained knowledge graph question answering,2026-12-16,Journal of Intelligent Information Systems,10.1007/s10844-026-01096-x,https://openalex.org/W7252536119,openalex4
+4_6790,Echokammer oder Selbstreflexion? Wenn Klient:innen mit KI-Vorarbeit in Coaching und Supervision kommen,2026-12-10,"Organisationsberatung, Supervision, Coaching",10.1007/s11613-026-01042-4,https://openalex.org/W7250205915,openalex4
+4_6818,Navigating the generative AI adoption dilemma: A data ecosystem perspective,2026-12-04,Electronic Markets,10.1007/s12525-026-00956-2,https://openalex.org/W7242598569,openalex4
+4_6821,SinoArchRAG: A GraphRAG-Enhanced Question-Answering System for Chinese Ancient Architecture,2026-12-03,Lecture Notes in Computer Science,10.1007/978-981-92-8487-0_47,https://openalex.org/W7242246254,openalex4
+4_6831,Governance-by-Design for LLM-Based Multi-agent Systems: A Framework for Integration with Enterprise ERP Systems,2026-12-02,Lecture Notes in Computer Science,10.1007/978-3-032-45766-0_13,https://openalex.org/W7242021875,openalex4
+4_6832,HKIPP-Agent: An LLM-based multi-agent framework via heterogeneous knowledge decoupling for adaptive machining process planning,2026-12-02,Robotics and Computer-Integrated Manufacturing,10.1016/j.rcim.2026.103461,https://openalex.org/W7242228198,openalex4
+4_6841,LLM-based multi-agent workflow execution for deterministic multi-room temperature regulation in centralized heating systems,2026-12-01,Energy and Buildings,10.1016/j.enbuild.2026.118731,https://openalex.org/W7252906482,openalex4
+4_6842,GranulAragent: A granular-computing architecture for efficient large language model agent inference,2026-12-01,Knowledge-Based Systems,10.1016/j.knosys.2026.117513,https://openalex.org/W7254267171,openalex4
+4_6858,From Change Requests to Backlog Items: LLM-Supported Requirements Transformation in Agile Software Development,2026-11-27,Lecture Notes in Business Information Processing,10.1007/978-3-032-45753-0_2,https://openalex.org/W7240099717,openalex4
+4_6870,BridgeRAG: A retrieval-augmented framework for multi-hop reasoning over partitioned knowledge graphs,2026-11-25,Journal of Intelligent Information Systems,10.1007/s10844-026-01094-z,https://openalex.org/W7239761682,openalex4
+4_6871,Enhancing the transparency and reliability of corporate ESG disclosure: A knowledge-graph-augmented language model approach,2026-11-25,Journal of Cleaner Production,10.1016/j.jclepro.2026.150038,https://openalex.org/W7239762268,openalex4
+4_6884,Improving KV-Cache Reuse Through Prompt Composition in Multi-agent LLM Workflows,2026-11-20,Communications in Computer and Information Science,10.1007/978-981-92-8107-7_2,https://openalex.org/W7236714168,openalex4
+4_6925,A Multimodal Multi-agent Method for Financial Reimbursement Verification and Risk Identification,2026-11-13,Communications in Computer and Information Science,10.1007/978-981-92-7922-7_16,https://openalex.org/W7225869935,openalex4
+4_6926,Effects of an artificial intelligence-supported family communication system on burnout and quality of life among long-term care nurses: A quasi-experimental study,2026-11-13,International Journal of Nursing Studies,10.1016/j.ijnurstu.2026.105752,https://openalex.org/W7226014755,openalex4
+4_7039,MACRA: a training-free multi-agent framework for reliable and cost-aware clinical summarization,2026-10-22,The Journal of Supercomputing,10.1007/s11227-026-08944-1,https://openalex.org/W7223186658,openalex4
+4_7040,CRMA: A complexity-aware recursive multi-agent framework with learned capability boundary awareness for task planning,2026-10-22,Robotics and Autonomous Systems,10.1016/j.robot.2026.105815,https://openalex.org/W7223198299,openalex4
+4_7053,Sex Education in the Age of Artificial Intelligence: A Qualitative Analysis of ChatGPT-3.5 Responses to Adolescents’ Questions on Romantic Relationships and Sexuality,2026-10-20,Archives of Sexual Behavior,10.1007/s10508-026-03575-2,https://openalex.org/W7163833494,openalex4
+4_7088,Design and empirical evaluation of a RAG-enabled chatbot for maritime competency assessment: a study in maritime safety training,2026-10-15,WMU Journal of Maritime Affairs,10.1007/s13437-026-00440-w,https://openalex.org/W7222224101,openalex4
+4_7107,A Hybrid RAG Architecture Based on Multi-Agent State-Graphs,2026-10-10,IFIP Advances in Information and Communication Technology,10.1007/978-3-032-41234-8_8,https://openalex.org/W7221078626,openalex4
+4_7118,From Human-AI Task Allocation to Accountable Process Design: Modelling Concerns for Responsible Hybrid Intelligence,2026-10-08,Lecture Notes in Business Information Processing,10.1007/978-3-032-38498-0_1,https://openalex.org/W7220848670,openalex4
+4_7128,Contrastive hallucination impact mitigation and evaluation for zero-shot dense retrieval systems,2026-10-06,Knowledge and Information Systems,10.1007/s10115-026-02892-1,https://openalex.org/W7220715012,openalex4
+4_7131,SupplyChainAgent: LLM-Driven Multi-agent Simulation of Complex Supply Chains,2026-10-06,Lecture Notes in Computer Science,10.1007/978-981-92-1766-3_8,https://openalex.org/W7242622702,openalex4
+4_7136,Party Values at the Expense of Truth: Measuring English Everyday Orientation in China-Origin Open-Weight Models,2026-10-05,SSRN Electronic Journal,10.2139/ssrn.7566139,https://openalex.org/W7220653484,openalex4
+4_7207,Epistemic Calibration and Latency Advantages of System One Probabilistic Agents in Limit Order Book Microstructure: An Empirical and Multi-Agent Evaluation,2026-09-29,SSRN Electronic Journal,10.2139/ssrn.7545279,https://openalex.org/W7214748612,openalex4
+4_7238,MEC: Medical Evidence Capsules for Retrieval-Augmented Generation in Medical Multimodal Question Answering,2026-09-22,Lecture Notes in Computer Science,10.1007/978-3-032-38059-3_29,https://openalex.org/W7213865607,openalex4
+4_7245,News-Driven Sustainability Insight Extraction of Vietnamese Banking Using Knowledge Graph-RAG and LLM-Based Question-Answering System,2026-09-21,Lecture Notes in Computer Science,10.1007/978-981-92-5644-0_30,https://openalex.org/W7213754410,openalex4
+4_7272,Trust-Calibrated Multi-agent Collaboration in Enterprise AI Systems: Resilient Orchestration and the Trust-Vulnerability Paradox,2026-09-13,Communications in Computer and Information Science,10.1007/978-3-032-37441-7_32,https://openalex.org/W7212363696,openalex4
+4_7275,Token-Aware Agentic AI Systems: A Framework for Evaluating Token Usage Across Orchestration Approaches,2026-09-12,Communications in Computer and Information Science,10.1007/978-3-032-37438-7_13,https://openalex.org/W7212831556,openalex4
+4_7290,Qatch-Studio: A Testbench for Text2SQL and Table Question Answering on Proprietary Data,2026-09-08,Lecture Notes in Computer Science,10.1007/978-3-032-37685-5_30,https://openalex.org/W7211913442,openalex4
+4_7311,A Coordinated Multi-agent Architecture for Automated Data Governance Using Large Language Models,2026-09-02,Advances in Intelligent Systems and Computing,10.1007/978-3-032-27214-0_28,https://openalex.org/W7213967044,openalex4
+4_7313,Computational Intelligence and Generative Artificial Intelligence for Legal Claims Management Under Uncertainty,2026-09-02,Studies in Computational Intelligence,10.1007/978-3-032-29288-9_12,https://openalex.org/W7221722246,openalex4
+4_7314,Artificial Intelligence in the Work of IT Industry Leaders: Team Stress Management,2026-09-02,Lecture Notes in Networks and Systems,10.1007/978-3-032-36036-6_35,https://openalex.org/W7222940794,openalex4
+4_7316,Exploring the Potential of Chatbot-Assisted Software Testing: Towards Intelligent and Automated Testing,2026-09-02,Studies in Computational Intelligence,10.1007/978-3-032-24013-2_7,https://openalex.org/W7225184322,openalex4
+4_7319,AI-Facilitated Evaluation of Test Plan for Software Quality Management Automation,2026-09-01,Communications in Computer and Information Science,10.1007/978-3-032-36813-3_2,https://openalex.org/W7204761037,openalex4
+4_7320,RGDLAN and HMARN: A dual-path graph neural approach with multi-agent systems for listed enterprise violation prediction,2026-09-01,Information Sciences,10.1016/j.ins.2026.124072,https://openalex.org/W7204861567,openalex4
+4_7321,Large language model responses to questions about brain death/death by neurologic criteria: ChatGPT 4o-mini and Gemini 3 Flash (Fast),2026-09-01,Journal of the Neurological Sciences,10.1016/j.jns.2026.126156,https://openalex.org/W7204889128,openalex4
+4_7374,Criticality-Aware Evaluation of Table Understanding Systems on Synthetic ESG Documents,2026-08-28,Lecture Notes in Computer Science,10.1007/978-3-032-36207-0_4,https://openalex.org/W7204461272,openalex4
+4_7390,"Artificial intelligence utilization, perceptions, and readiness within the infection prevention workforce: Findings from the 2025 APIC MegaSurvey",2026-08-24,American Journal of Infection Control,10.1016/j.ajic.2026.08.012,https://openalex.org/W7204113381,openalex4
+4_7401,Auditable by Construction: An Ontology-Driven Framework for Trustworthy LLM Analytics in Enterprise Finance,2026-08-21,SSRN Electronic Journal,10.2139/ssrn.7352499,https://openalex.org/W7204070888,openalex4
+4_7415,"A lifecycle-oriented survey of LLM-based agents: Workflow, graph augmentation, and future directions",2026-08-17,Neurocomputing,10.1016/j.neucom.2026.134838,https://openalex.org/W7203634035,openalex4
+4_7418,"The Crisis of Entity Resolution in Heterogeneous AI Environments: Data, Financial, and Semantic Dimensions",2026-08-17,SSRN Electronic Journal,10.2139/ssrn.7396398,https://openalex.org/W7223745200,openalex4
+4_7419,GALENA: A Governance-Aware LLM Enterprise Navigation Architecture for Autonomous Multi-Agent Workflow Automation with Compliance Enforcement,2026-08-16,,10.64971/j.cph.eijtem.v13.i3.12.2026,https://openalex.org/W7203582003,openalex4
+4_7420,Enhancing RAFT with Knowledge Graphs for Question Answering on Vietnamese Legal Texts,2026-08-15,Communications in Computer and Information Science,10.1007/978-981-92-2597-2_33,https://openalex.org/W7203450619,openalex4
+4_7421,Governance Lens: An Integrated Solution for Data and AI Governance for Business,2026-08-15,Springer eBooks,10.1007/978-3-032-12201-8_37,https://openalex.org/W7203486790,openalex4
+4_7423,Systematization of Knowledge: Security and Safety in the Model Context Protocol Ecosystem,2026-08-14,Lecture Notes in Networks and Systems,10.1007/978-3-032-32726-0_29,https://openalex.org/W7114797566,openalex4
+4_7437,Generative AI affordances and employee innovation performance: A mixed-methods configurational approach,2026-08-11,International Journal of Information Management,10.1016/j.ijinfomgt.2026.103111,https://openalex.org/W7202188274,openalex4
+4_7445,"Cognitive FinOps (AIFinOps): Algorithmic Cost Amortization, Token-to-Value Attribution, and Margin Governance for Enterprise AI Programs",2026-08-08,SSRN Electronic Journal,10.2139/ssrn.7124358,https://openalex.org/W7171935110,openalex4
+4_7454,Multi-agent Capability Assessment Based on Agent Cards and Dynamic Interaction Profiles,2026-08-04,Communications in Computer and Information Science,10.1007/978-3-032-34189-1_14,https://openalex.org/W7172330130,openalex4
+4_7459,Integration of Multi-agent Reinforcement Learning (MARL) and Large Language Models (LLMs) in Agentic AI Systems: A Narrative Review,2026-08-04,SN Computer Science,10.1007/s42979-026-05256-2,https://openalex.org/W7172409413,openalex4
+4_7466,SMARAG: a trustworthy AI system for carbon reporting using self-decisive multi-agentic retrieval-augmented generation,2026-08-02,Expert Systems with Applications,10.1016/j.eswa.2026.133833,https://openalex.org/W7172209614,openalex4
+4_7467,Design and Implementation of a Modular AI Agent for Library Information Systems,2026-08-02,Lecture Notes in Networks and Systems,10.1007/978-3-032-25652-2_17,https://openalex.org/W7204439481,openalex4
+4_7468,Empowering Inclusive Digital Transformation in Industry 4.0: A Multimodal RAG-Based Chatbot System for Hybrid Workforce Integration,2026-08-02,Lecture Notes in Networks and Systems,10.1007/978-3-032-29677-1_3,https://openalex.org/W7214792940,openalex4
+4_7469,Algorithmic Accountability as a Governance Mechanism: AI-Driven Greenwashing Detection and the “Unmasking” Effect in Supply Chain Ecosystems,2026-08-02,Lecture Notes in Business Information Processing,10.1007/978-3-032-29196-7_43,https://openalex.org/W7225862664,openalex4
+4_7542,Designing Multi-Agent Systems for Collaborative Learning from the Perspective of Socially Shared Regulation of Learning,2026-07-21,Lecture Notes in Computer Science,10.1007/978-981-92-3761-6_5,https://openalex.org/W7169759322,openalex4
+4_7543,Information Flow Control for Retrieval-Augmented LLM Chatbots,2026-07-21,Lecture Notes in Computer Science,10.1007/978-3-032-33260-8_17,https://openalex.org/W7169803104,openalex4
+4_7558,MatGraphRAG: Orchestrating Structured Retrieval and Multi-agent Planning for Constraint-Aware Material Formulation Design,2026-07-19,Lecture Notes in Computer Science,10.1007/978-981-92-3403-5_3,https://openalex.org/W7169669257,openalex4
+4_7578,Agentic-SQL Taxonomy: The Research of Autonomous and Interactive Text-to-SQL with LLMs,2026-07-14,Lecture Notes in Computer Science,10.1007/978-981-92-3438-7_27,https://openalex.org/W7168183441,openalex4
+4_7599,From Black Box to Glass Box: Designing Transparent Multi-agent Systems for Enterprise Users,2026-07-07,Lecture Notes in Computer Science,10.1007/978-3-032-29586-6_24,https://openalex.org/W7167594317,openalex4
+4_7602,A Human-Centered Interaction Framework for Multi-agent AI Reasoning in Enterprise Decision-Making,2026-07-07,Lecture Notes in Computer Science,10.1007/978-3-032-29586-6_28,https://openalex.org/W7167637882,openalex4
+4_7605,Domain-Specific Multimodal Fine-Tuning for Enterprise Applications,2026-07-07,Communications in Computer and Information Science,10.1007/978-3-032-31144-3_3,https://openalex.org/W7168080310,openalex4
+4_7619,Learning Analytics by Design: Safeguarding Metadata for AI Services Augmenting Open-Source Middleware with LRS Functionality,2026-07-02,Lecture Notes in Computer Science,10.1007/978-981-92-0042-9_17,https://openalex.org/W7163013364,openalex4
+4_7621,Integrating domain-specific knowledge graph with large language model for question-answering of construction laws and regulations: The case of China,2026-07-02,Engineering Applications of Artificial Intelligence,10.1016/j.engappai.2026.115514,https://openalex.org/W7166865782,openalex4
+4_7626,ALBA: A Multi-agent System Based on Large Language Models for Business Process Automation,2026-07-02,Lecture Notes in Networks and Systems,10.1007/978-3-032-20897-2_40,https://openalex.org/W7167811453,openalex4
+4_7627,CyberGuardSME: A Generative AI Chatbot Bridging Thai SMEs with EU Cybersecurity Practice,2026-07-02,Lecture Notes in Networks and Systems,10.1007/978-3-032-20897-2_63,https://openalex.org/W7167824305,openalex4
+4_7628,Retrieval-Augmented Generation (RAG) for Customized Question-Answering (QA),2026-07-02,Lecture Notes in Networks and Systems,10.1007/978-3-032-28594-2_29,https://openalex.org/W7172266015,openalex4
+4_7629,"Fine-Tuning LLMs from Textual Documents: Performance, Cost, and Integration Analysis",2026-07-02,Communications in Computer and Information Science,10.1007/978-3-032-24513-7_15,https://openalex.org/W7172509746,openalex4
+4_7630,"Agentic AI and Cybersecurity: Threats, Defenses, and Open Problems",2026-07-02,Studies in Computational Intelligence,10.1007/978-3-032-18585-3_6,https://openalex.org/W7204459839,openalex4
+4_7631,Building a Legal Awareness LLM Chatbot for Employee Guidance Using a Novel-in-House Developed Dataset,2026-07-02,Lecture Notes in Networks and Systems,10.1007/978-3-032-10178-5_6,https://openalex.org/W7237798984,openalex4
+4_7635,ESGRep: Learning Domain-Specific Embeddings for ESG Retrieval-Augmented Question Answering,2026-07-01,Lecture Notes in Computer Science,10.1007/978-3-032-30488-9_26,https://openalex.org/W7166677581,openalex4
+4_7636,Implementation of an Orchestrated Multi-agent System for PPCP in Textile MSMEs: A Prompt Engineering Approach,2026-07-01,Lecture Notes in Computer Science,10.1007/978-3-032-30488-9_10,https://openalex.org/W7166712952,openalex4
+4_7691,BIANCA (Business Intelligence and ANalytics Through Cognitive Assessment): A Multi-agent and LLM-Powered Framework for Collaborative Incident Investigation in ITSM,2026-06-26,Lecture Notes in Computer Science,10.1007/978-3-032-30044-7_10,https://openalex.org/W7165897503,openalex4
+4_7712,When Helpfulness Overrides Causal Caution: Context-Dependent Suppression and Recovery in LLMs,2026-06-23,SSRN Electronic Journal,10.2139/ssrn.6965680,https://openalex.org/W7165784170,openalex4
+4_7721,"Toward Trustworthy, Teacher-Aligned Adaptive Learning on the Web",2026-06-20,Lecture Notes in Computer Science,10.1007/978-3-032-29372-5_20,https://openalex.org/W7165174201,openalex4
+4_7727,Multi-dimensional Summarization Agents with Context-Aware Reasoning over Enterprise Tables,2026-06-19,Communications in Computer and Information Science,10.1007/978-3-032-22196-4_21,https://openalex.org/W4416241508,openalex4
+4_7729,Hospital architectural spatial knowledge graph: Incremental development and scenario-based applications enabled by generative AI and building information modeling,2026-06-19,Engineering Applications of Artificial Intelligence,10.1016/j.engappai.2026.115476,https://openalex.org/W7165117421,openalex4
+4_7734,The Automation Efficiency Paradox: Why Generative AI Increases the Need for Human Expertise,2026-06-18,SSRN Electronic Journal,10.2139/ssrn.6961260,https://openalex.org/W7165127070,openalex4
+4_7761,Compliance-First RAG with Inference Isolation: Embedding Choice and Prompt-Injection Robustness in a Polish Enterprise Corpus,2026-06-12,Lecture Notes in Networks and Systems,10.1007/978-3-032-27927-9_23,https://openalex.org/W7164373252,openalex4
+4_7763,"Human Reinforcement Learning from AI Feedback: Feedback Mechanisms, Meta-Collaborative Monitoring, and Identity Positioning in Long-Term Human-AI Collaboration",2026-06-12,SSRN Electronic Journal,10.2139/ssrn.6928698,https://openalex.org/W7164502531,openalex4
+4_7776,PMAx: An Agentic Framework for AI-Driven Process Mining,2026-06-09,Lecture Notes in Business Information Processing,10.1007/978-3-032-28274-3_26,https://openalex.org/W7163812696,openalex4
+4_7781,How Poor Data Quality Weakens the Performance of Question—Answering Systems,2026-06-08,Lecture Notes in Computer Science,10.1007/978-3-032-28110-4_13,https://openalex.org/W7163824707,openalex4
+4_7802,Design and Development of a General-Purpose Conversational System for Multi-source Heterogeneous Data Analysis Powered by LLMs,2026-06-03,Communications in Computer and Information Science,10.1007/978-981-95-7254-0_17,https://openalex.org/W7160517373,openalex4
+4_7821,Evidence-Based Design of a Knowledge Chatbot: From Interaction Mechanisms to Design Principles,2026-06-01,Lecture Notes in Computer Science,10.1007/978-3-032-28316-0_4,https://openalex.org/W7163079109,openalex4
+4_7854,Generative AI in Knowledge Management: Designing a GenAI Chatbot for Tacit Knowledge Externalization,2026-05-31,Lecture Notes in Computer Science,10.1007/978-3-032-28313-9_9,https://openalex.org/W7162866909,openalex4
+4_7866,ESG insight: a structured data extraction and evaluation framework via LLM,2026-05-28,International Journal of Machine Learning and Cybernetics,10.1007/s13042-026-03146-w,https://openalex.org/W7162655007,openalex4
+4_7875,Enhancing global value chain transparency: A multi-agent AI framework for detecting ESG greenwashing with open-source innovations,2026-05-27,Journal of Business Research,10.1016/j.jbusres.2026.116242,https://openalex.org/W7162526960,openalex4
+4_7887,Comprehending LLM-Generated BPMN 2.0 Process Models: Novice vs. Expert Perspectives,2026-05-23,Lecture Notes in Business Information Processing,10.1007/978-3-032-26836-5_7,https://openalex.org/W7162123254,openalex4
+4_7890,Agentic AI Supporting the Source-to-Contract Phase in Procurement,2026-05-22,Springer eBooks,10.1007/978-3-032-23024-9_6,https://openalex.org/W7161990501,openalex4
+4_7900,Foundations of LLMs in Healthcare,2026-05-20,Springer eBooks,10.1007/978-3-032-15088-2_1,https://openalex.org/W7161641392,openalex4
+4_7937,Study on the application of knowledge graph and large language model in question answering on water conservancy knowledge field,2026-05-11,Earth Science Informatics,10.1007/s12145-026-02140-8,https://openalex.org/W7160878854,openalex4
+4_7968,The role of DEI-conscious PR in the AI-mediated communication era: Impact of employees’ diversity beliefs and inclusive climate on DEI-conscious AI usage intention,2026-05-04,Public Relations Review,10.1016/j.pubrev.2026.102703,https://openalex.org/W7160182182,openalex4
+4_7981,Al-Generated Expert Data Assisted Reinforcement Learning for Multi-agent Cooperative Tasks,2026-05-01,Lecture Notes in Electrical Engineering,10.1007/978-981-95-8329-4_22,https://openalex.org/W7160766418,openalex4
+4_7983,"Agentic Organizations as Networked Systems: Rewiring Work Through Distributed Intelligence, Autonomous Agents, and Human-AI Collaboration",2026-05-01,Lecture Notes on Data Engineering and Communications Technologies,10.1007/978-3-032-23335-6_31,https://openalex.org/W7161809247,openalex4
+4_8009,The Next Stage of Evolutionary Computation in the Era of Agentic Generative AI,2026-04-29,Lecture Notes in Computer Science,10.1007/978-3-032-23607-4_19,https://openalex.org/W7156902913,openalex4
+4_8029,Designing educational chatbots in resource-constrained environments: A design science approach,2026-04-22,Technovation,10.1016/j.technovation.2026.103567,https://openalex.org/W7155192570,openalex4
+4_8033,A few-shot learning approach with similarity-based prompt engineering for fine-tuning LLMs in closed-domain conversational AI,2026-04-21,Knowledge and Information Systems,10.1007/s10115-026-02743-z,https://openalex.org/W7155084144,openalex4
+4_8035,Comparing Enterprise Data Analytics Capabilities of Databricks Genie versus Microsoft Copilot Agent: A Comprehensive Literature Review,2026-04-21,SSRN Electronic Journal,10.2139/ssrn.7142878,https://openalex.org/W7155180848,openalex4
+4_8080,Novel methods of personality assessment in organizational psychology: From Innovative psychological tests to AI-based approaches,2026-04-08,Elsevier eBooks,10.1016/b978-0-443-26629-4.00289-6,https://openalex.org/W7151919335,openalex4
+4_8081,Evaluation of the applicability of AI chatbots in addressing health management issues for living kidney donors,2026-04-07,International Urology and Nephrology,10.1007/s11255-026-05129-w,https://openalex.org/W7151552963,openalex4
+4_8084,The Proactive Paradigm: Leveraging Multi-Agent AI Systems for Autonomous Network Operations,2026-04-07,Computer Fraud & Security,10.52710/cfs.1014,https://openalex.org/W7151623076,openalex4
+4_8094,Enabling Intelligent Support for SunDB via Knowledge Graphs and LLMs,2026-04-01,Lecture Notes in Computer Science,10.1007/978-981-95-6426-2_53,https://openalex.org/W7134122863,openalex4
+4_8095,TCRMQ: Question Answering by Multi-hop SPARQL Queries over Event-Based Knowledge Graphs,2026-04-01,Lecture Notes in Computer Science,10.1007/978-981-95-5009-8_34,https://openalex.org/W7135010100,openalex4
+4_8101,Are We Ready for Multi-agent Systems to Deliver Structured Mental Health Support? Lessons from Adapting Self-Help+ Intervention,2026-04-01,Communications in Computer and Information Science,10.1007/978-3-032-16708-8_38,https://openalex.org/W7155176036,openalex4
+4_8102,Benchmarking Considerations for Agentic AI Systems,2026-04-01,Lecture Notes in Computer Science,10.1007/978-3-032-18070-4_6,https://openalex.org/W7160176626,openalex4
+4_8141,Generative Question-Answering System for Identifying Experts in Academia,2026-03-24,Lecture Notes in Computer Science,10.1007/978-3-032-21324-2_48,https://openalex.org/W7140081754,openalex4
+4_8142,Integrating AI and IR Paradigms for Sustainable and Trustworthy Accurate Access to Large Scale Biomedical Information,2026-03-24,Lecture Notes in Computer Science,10.1007/978-3-032-21324-2_31,https://openalex.org/W7140135121,openalex4
+4_8201,Intelligent decision support for tunnel fire incidents: integrating dynamic knowledge graph with large language models,2026-03-03,Tunnelling and Underground Space Technology,10.1016/j.tust.2026.107569,https://openalex.org/W7133312528,openalex4
+4_8218,A Comprehensive Study on Automated Extraction from Financial Reports Using NLP Approaches,2026-02-28,Arabian Journal for Science and Engineering,10.1007/s13369-026-11157-6,https://openalex.org/W7132816202,openalex4
+4_8250,Multimodality Usage of Generative AI (GenAI) Chatbots: An Exploratory Study of User Characteristics,2026-02-19,TechTrends,10.1007/s11528-026-01169-2,https://openalex.org/W7130536800,openalex4
+4_8283,Exploring service innovation archetypes of generative artificial intelligence in tourism: Integrating the views of tourists and tourism technology entrepreneurs,2026-02-05,Tourism Management,10.1016/j.tourman.2026.105413,https://openalex.org/W7127927733,openalex4
+4_8306,Protocol-Driven Agentic Integration of LLMs: A Multi-tool Use Case,2026-01-28,Communications in Computer and Information Science,10.1007/978-3-032-15632-7_8,https://openalex.org/W7125781531,openalex4
+4_8307,NoRMA: A Multi-agent Communication-Centric Dataset for Enhanced Customs Nomenclature Classification,2026-01-28,Communications in Computer and Information Science,10.1007/978-3-032-15632-7_18,https://openalex.org/W7125800405,openalex4
+4_8308,A Study on Multi-agent Collaboration for Business Process Automation in Enterprise Resource Planning Systems,2026-01-28,Communications in Computer and Information Science,10.1007/978-3-032-15632-7_7,https://openalex.org/W7125866004,openalex4
+4_8318,Multi-agent role-playing by LLMs and LMMs: An explainable open-world multi-modal crisis tweet classification method,2026-01-24,Expert Systems with Applications,10.1016/j.eswa.2026.131325,https://openalex.org/W7125596857,openalex4
+4_8328,Retrieval-Augmented Generation Chatbot: An Application to Support Candidates in the Recruitment,2026-01-20,Lecture Notes in Networks and Systems,10.1007/978-3-032-13806-4_21,https://openalex.org/W7124829859,openalex4
+4_8335,Believing the Less Known: Nexus of Artificial Intelligence in Entrepreneurship,2026-01-13,Palgrave Studies of Entrepreneurship and Social Challenges in Developing Economies,10.1007/978-3-031-98513-3_11,https://openalex.org/W7122617309,openalex4
+4_8345,Building Legal Intelligence: Designing and Developing a Chatbot with LLM,2026-01-08,Lecture Notes in Networks and Systems,10.1007/978-3-032-08240-4_1,https://openalex.org/W7118767170,openalex4
+4_8351,Large language models in 6G from standard to on-device networks,2026-01-06,Nature Reviews Electrical Engineering,10.1038/s44287-025-00239-6,https://openalex.org/W7119064941,openalex4
+4_8363,MOMCare with AI: A Dual Embedding-Based RAG-LLM Chatbot for Postpartum Depression,2026-01-02,"Smart Innovation, Systems and Technologies",10.1007/978-981-95-1361-1_37,https://openalex.org/W7118019870,openalex4
+4_8370,The Organizational Intelligence Loop: A Socio-Technical Framework for Adaptive Enterprise AI Adoption,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6096787,https://openalex.org/W7119148306,openalex4
+4_8373,From Directional Stimuli to Prompt Architectures: Documenting the Practice of Meta-Prompting,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6135731,https://openalex.org/W7125680909,openalex4
+4_8374,"A Comprehensive Survey on Model Context Protocol: Architecture, Tool Integration, and the Future of AI Interoperability",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.5957238,https://openalex.org/W7125694529,openalex4
+4_8376,A Human-AI Collaborative Framework for Cognitively Augmented Product Design Leveraging Large Language Model and Knowledge Graph,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6088537,https://openalex.org/W7125714890,openalex4
+4_8377,Toward Personalized and Intersectional Communication Tailoring Reimagining Public Segmentation Theory and Methods in the Age of GenAI,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6140253,https://openalex.org/W7125828904,openalex4
+4_8380,ELSA: An Efficient LLM-based Method for Natural Language to SQL Conversion,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6172127,https://openalex.org/W7127324682,openalex4
+4_8385,Critical thinking in human-AI collaborations,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6304755,https://openalex.org/W7131404421,openalex4
+4_8386,Adversarial Auditing: Multi-Agent Detection of AI-Generated Corporate Greenwashing,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6162666,https://openalex.org/W7134063704,openalex4
+4_8387,The Negativity Magnet: How Affective Disruption Restructures Discursive Power in AI Collectives,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6226560,https://openalex.org/W7134113115,openalex4
+4_8388,Architectures for Persistent Reasoning with Explicit World-State Representations in LLM-Based Systems,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6137731,https://openalex.org/W7134915154,openalex4
+4_8389,SIM: Stateless Intelligence Memory — The Context Continuity Problem in AI Agent Architectures,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6323560,https://openalex.org/W7134940407,openalex4
+4_8390,Ambient Structure Discovery via Stigmergic Mesh: A Self-Organizing Architecture for Surfacing Second-Order Organizational Ignorance,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6205898,https://openalex.org/W7134965509,openalex4
+4_8391,Multi-agent LLMs for Intelligent Retrieval and Summarization in Enterprise Data Leaks,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6379203,https://openalex.org/W7135213066,openalex4
+4_8395,Dynamics Blindness: When AI Is Locally Correct and Globally Non-Compliant,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6230758,https://openalex.org/W7137857621,openalex4
+4_8406,Generative artificial intelligence in medicine,2026-01-01,Elsevier eBooks,10.1016/b978-0-443-45252-9.00007-4,https://openalex.org/W7141237730,openalex4
+4_8407,Navigating the utility of generative artificial intelligence in healthcare delivery,2026-01-01,Elsevier eBooks,10.1016/b978-0-443-45252-9.00015-3,https://openalex.org/W7141520891,openalex4
+4_8408,Curriculum-Guided Continued Pretraining for Enhancing Many-Shot In-Context Learning in Large Language Models,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6229298,https://openalex.org/W7150762704,openalex4
+4_8409,Detecting Compositional Attacks in Multi-Agent LLM Systems via Graph-Topological Feature Analysis,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6530594,https://openalex.org/W7151017143,openalex4
+4_8410,Role Differentiation and Domain Knowledge Allocation in LLM-Based Agent Systems: Evidence from Drug Discovery,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6499821,https://openalex.org/W7151056748,openalex4
+4_8411,"Beyond Static MCDM: Mitigating ""Incentive Blindness"" in Automated Software Vendor Selection via a Dual-Agent Supervision Architecture (DASA)",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6243418,https://openalex.org/W7151080432,openalex4
+4_8412,"Identity-aware Governance for Autonomous AI Agents: A Framework for Enterprise Authorization, Delegation, and Audit",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6439998,https://openalex.org/W7152053309,openalex4
+4_8415,"Architectural Hallucination Mitigation in Multi-Agent Document Intelligence: Domain-Isolated RAG, Dual-Channel Verification, and Schema-Free Extraction",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6555841,https://openalex.org/W7154263374,openalex4
+4_8421,COA-MAS Cognitive Organizational Architecture for Multi-Agent Systems,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6380223,https://openalex.org/W7154967238,openalex4
+4_8425,"Civil Rights Pathways for AI-Induced Psychosis: Section 504, Title III, and the Disability Discrimination Framework for Platform Harms",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6609518,https://openalex.org/W7155518283,openalex4
+4_8426,Code-First vs LLM-First Architectures: A Hybrid Approach for Scalable and Reliable AI Systems,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6648978,https://openalex.org/W7155631626,openalex4
+4_8428,Unified Prompt Intelligence Framework (UPIF) A Foundational Protocol for Generative AI Governance,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6567858,https://openalex.org/W7160070248,openalex4
+4_8429,Strategic Effectiveness Axiom: A Quantitative Strategic Audit Framework Based on Physical Isomorphism and Bayesian Inference,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6738398,https://openalex.org/W7160709727,openalex4
+4_8431,"When to Act, When to Ask: Simulation-Based Evaluation of Human-in-the-Loop Decision Policies for Enterprise Agents",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6739860,https://openalex.org/W7161245097,openalex4
+4_8433,Multi-Agent Systems have Some More to Learn from Human Multi-Agent Systems,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6736398,https://openalex.org/W7161680885,openalex4
+4_8434,Adaptation and Evaluation of a Retrieval-Augmented Generation QA Model for Water Environment Management in Tidal River Networks,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6806427,https://openalex.org/W7161818452,openalex4
+4_8445,Context Engineering: A Governance Approach to Enterprise AI,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6815202,https://openalex.org/W7163523508,openalex4
+4_8456,The Use of AI-Generated Feedback in an Indonesian EFL Writing Class: Student Perceptions,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6950560,https://openalex.org/W7164898926,openalex4
+4_8457,"A Layered Manufacturing Intelligence Platform Integrating Ontologies, Knowledge Graphs, Predictive Analytics, and Autonomous Agents for Intelligent Factory Operations",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7385658,https://openalex.org/W7164927144,openalex4
+4_8462,Leveraging Chatbots to Support Help-Seeking,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6985744,https://openalex.org/W7165613286,openalex4
+4_8463,Trace: Contrastive Multi-Agent Triage for Security Compliance Auditing,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6981144,https://openalex.org/W7165643136,openalex4
+4_8464,KGReasoner: Knowledge Graph-Enhanced Retrieval and Reasoning with Large Language Models,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6878281,https://openalex.org/W7165898286,openalex4
+4_8465,"Transforming healthcare with large language models: Innovation, integration, and impact",2026-01-01,Elsevier eBooks,10.1016/b978-0-443-44344-2.00010-8,https://openalex.org/W7166004762,openalex4
+4_8467,Business Insider: A Multi-agent Knowledge Graph Architecture for Corporate Control Inference and Strategic Vulnerability Analysis across Regulatory Jurisdictions,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6956798,https://openalex.org/W7166338191,openalex4
+4_8475,The Two-step Paradigm for Autonomous Agents: From Cognitive Task Analysis to DESIRE-based Multi-agent Architecture,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6943944,https://openalex.org/W7167915623,openalex4
+4_8477,"A Systematic Review of Agentic AI Frameworks: Architectures, Patterns, and Enterprise Applications",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7060219,https://openalex.org/W7168456052,openalex4
+4_8480,"No Assembly Bonus: A Pre-registered, Seven-regime Disconfirmation of Super-Additivity in Multi-agent Large-Language-Model Decision Boards",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7009758,https://openalex.org/W7169682098,openalex4
+4_8483,A Cognitive Cyber Range Based on Semantic Networks and Large Language Models,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7071478,https://openalex.org/W7170483972,openalex4
+4_8487,Enhancing Large Language Model Performance in Hydrology and Water Resources through Retrieval-Augmented Domain Knowledge,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7180408,https://openalex.org/W7171201572,openalex4
+4_8488,"Forced Verdict Gates, Not Graph Sophistication: A Multi-Framework Benchmark of AI Audit Judgement on Real-World Scandal Cases",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7087838,https://openalex.org/W7171508941,openalex4
+4_8489,"Multi-Agent Orchestration: Coordination, Trust, and Cascading Failures",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6734798,https://openalex.org/W7171619129,openalex4
+4_8490,The Garbage Can Cannot See Itself: Belief-Misalignment Pathology in Human-AI Hybrid Organisations,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6748418,https://openalex.org/W7171621827,openalex4
+4_8491,"Courts, Regulators, and the Hallucination Problem: How Canadian Law Is Responding to Large Language Models in Legal Submissions",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6940839,https://openalex.org/W7171624150,openalex4
+4_8492,"Holacracy in the Age of Artificial Intelligence: Reimagining Organizational Governance, Productivity, and Decision-Making",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6648378,https://openalex.org/W7171626292,openalex4
+4_8493,Towards Intelligent Project Management: Adoption of AI Chatbots and Generative AI Tools for Remote and Hybrid Work Environments,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6831140,https://openalex.org/W7171646381,openalex4
+4_8494,"Governing Machine Agency A Governance Discipline and Operating Model for Autonomous, Multi-Agent, and Decision-Taking AI Systems in Regulated Enterprises",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7052199,https://openalex.org/W7171667692,openalex4
+4_8495,Decision Governance for AI Agents: Aligning Institutional Decision Systems in the Age of Multi-Agent AI,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6544058,https://openalex.org/W7171677045,openalex4
+4_8496,Safe Referral Gate: An Institutional Entry API for High-Risk AI Consultations,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6873378,https://openalex.org/W7171677312,openalex4
+4_8497,The Authorization-Retrieval Ordering Problem in Multi-Agent Systems,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6342698,https://openalex.org/W7171685242,openalex4
+4_8498,Coordination Overhead and Governance Readiness in Distributed LLM Multi-Agent Systems: An Empirical Architecture Evaluation,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6781620,https://openalex.org/W7171691700,openalex4
+4_8499,Agentology: Ontology-Driven Operational Environments for Multi-Agent Systems,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6919461,https://openalex.org/W7171705103,openalex4
+4_8500,Valuation and Accounting Issues in the AI Ecosystem,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6752078,https://openalex.org/W7171708470,openalex4
+4_8501,"The Four Verbs: Why AI-Induced Psychosis Research Should Frame AI as Vector, Trigger, or Amplifier Rather Than Cause",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6830419,https://openalex.org/W7171718547,openalex4
+4_8502,Autonomous Multi-Agent Systems for Global Market Expansion: An LLM-Based Framework for Scaling Strategic Internationalization in Small and Medium Enterprises,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6964978,https://openalex.org/W7171720091,openalex4
+4_8503,A Proposed Model for Hybrid AI-based Social Support Systems,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6555579,https://openalex.org/W7171723706,openalex4
+4_8504,MARIA: A Multi-Agent Regulatory Intelligence Architecture,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6343638,https://openalex.org/W7171724571,openalex4
+4_8505,Benchmarking Vectorless vs Hybrid RAG in Healthcare AI,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.6951879,https://openalex.org/W7171739211,openalex4
+4_8507,Model Risk Implications of Agentic AI Systems in Enterprise Software: A Validation Framework,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7203058,https://openalex.org/W7172015731,openalex4
+4_8510,Auditable Storage Reduction for Growing LLM Agent Memory,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7170498,https://openalex.org/W7172383232,openalex4
+4_8513,"Transformers and Large Language Models for Dynamic Cyber Defence: A Survey of Adaptive Defence, Moving Target Defence, and Security by Design",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7302410,https://openalex.org/W7202256223,openalex4
+4_8514,"Empirical Evaluation of the Agentic Reputation Substrate Deliberation, the Composition of Error, and the Registered Measurement of Agency Costs in a Controlled Multi-Model Cohort",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7261018,https://openalex.org/W7202265391,openalex4
+4_8516,"Can AI Close the Grant Funding Gap? A Multi-Agent LLM System for Automated Grant Application Generation with Blind Expert Evaluation, Single-Agent Baseline Comparison, and Design Science Research Framework",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7264680,https://openalex.org/W7203552154,openalex4
+4_8517,AI-Driven Autonomous Enterprise Architecture for SAP S/4HANA Cloud: A Next-Generation Framework for Intelligent Business Operations,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7280078,https://openalex.org/W7203613935,openalex4
+4_8520,"Large Language Model Hallucination Detection: A Multidimensional, Evidence-Traceable Framework and Research Agenda",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7299799,https://openalex.org/W7203738488,openalex4
+4_8521,The Token Trap: Reimagining the Economics of Enterprise AI at the Edge,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7308620,https://openalex.org/W7203772066,openalex4
+4_8524,Simulating Firms' Inflation Expectations with a Multi-Agent AI Framework,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7340500,https://openalex.org/W7204241029,openalex4
+4_8525,A Fully Local Offline Framework for Enterprise Document Intelligence Using Retrieval-Based Large Language Model Grounding,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7355983,https://openalex.org/W7204270458,openalex4
+4_8526,Context-Enforcement Network Engine for Decentralized Data Meshes: A Kernel-Grounded Control Plane for Autonomous Agents,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7348880,https://openalex.org/W7204460694,openalex4
+4_8527,Retrieval-Augmented Generation and Knowledge-Grounded Large Language Models,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7357178,https://openalex.org/W7204464313,openalex4
+4_8528,"Ontology as the Semantic Foundation of Enterprise AI An Enterprise Semantic Architecture for Manufacturing Intelligence through a Comprehensive Review, Conceptual Framework, and Future Research Agenda",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7358500,https://openalex.org/W7204588433,openalex4
+4_8529,Conversational AI for Frontline Educators: Evidence from a Large-Scale Deployment in India,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7357519,https://openalex.org/W7204588974,openalex4
+4_8530,Mapping the technological evolution trajectory of intelligent drilling: A full-text mining knowledge graph framework integrating large language models and GraphRAG,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7372620,https://openalex.org/W7204722838,openalex4
+4_8534,"Multi-Agent Deep Reasoning Framework for Financial Trading Decision-Making: Architecture, Mechanism, and Empirical Analysis",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7396019,https://openalex.org/W7205709328,openalex4
+4_8536,Aligning Large Language Models,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7395984,https://openalex.org/W7207776705,openalex4
+4_8544,Technological Evolution of Intelligent Drilling Analyzed via an LLM and GraphRAG-Enabled Knowledge Graph,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7450860,https://openalex.org/W7212372680,openalex4
+4_8547,Generative Q&A Engines and the Transformation of Overseas Procurement Information Intermediation,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7471360,https://openalex.org/W7213420844,openalex4
+4_8551,Rethinking Higher Education in the Age of Embodied AI: From Techne to Phronesis and an Institutional Transformation Roadmap,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7505541,https://openalex.org/W7214070203,openalex4
+4_8552,"The Zytra AI Risk Atlas: A Structured Taxonomy of 141 Risks for Agentic and Foundation-Model AI Deployment in Banking and Financial Services Methodology, Coverage Architecture, Deployment-Pattern Tagging, and Benchmark Validation Against Peer Frameworks",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7510178,https://openalex.org/W7214107771,openalex4
+4_8556,"SAPGenie: An End-to-End Agentic AI Platform for SAP Requirement Engineering, Solution Design, Code Generation, Testing, Governance, and Knowledge Assistance",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7533718,https://openalex.org/W7214563087,openalex4
+4_8557,From Hidden Neural Representations to Agentic Insight: Discovering Beyond-Semantic Drivers of Review Helpfulness through Mechanistic Interpretability,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7538198,https://openalex.org/W7214669847,openalex4
+4_8560,Intelligence & Consciousness in Artificial Intelligence Systems,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7545258,https://openalex.org/W7215075258,openalex4
+4_8564,Bounded Delegation: Provenance-Aware Authorization For Autonomous Multi-Agent Systems,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7551061,https://openalex.org/W7218364853,openalex4
+4_8569,HKG-RAG: An Adaptive Retrieval-Augmented Generation Framework with Hierarchical Knowledge Graphs and Multi-Agent Collaboration,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7570665,https://openalex.org/W7220653968,openalex4
+4_8570,"Mediation, State, and Verification in Enterprise Multi-Agent AI Systems: A Formal Reference Architecture and Evaluation Protocol",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7562798,https://openalex.org/W7220699073,openalex4
+4_8571,Lotman's Semiosphere and Bhaskar's Critical Realism as Perceptual and Investigative Apparatus for Strategic Adversarial Emulation: A Two-Layer Ontology Framework,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7580859,https://openalex.org/W7220992432,openalex4
+4_8572,Leveraging the advantages of web standards,2026-01-01,Elsevier eBooks,10.1016/b978-0-44-340495-5.00022-6,https://openalex.org/W7221147902,openalex4
+4_8573,Smart Technical Knowledge Assistant for Enterprises using Retrieval-Augmented Generation (RAG),2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7590181,https://openalex.org/W7221438024,openalex4
+4_8575,"Implementing Multi-AI Agents Into Enterprise Resource Planning Software: A Comprehensive Reference Architecture, Governance Framework, and Empirical Evaluation",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7606678,https://openalex.org/W7221805874,openalex4
+4_8580,Do Open-Weight LLM Releases Affect Web Traffic to Proprietary AI Chatbots? Evidence from Meta's Llama 3.1,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7621360,https://openalex.org/W7222977681,openalex4
+4_8581,An Enhanced Table Retrieval-Augmented Generation Method for Intelligent Question Answering over Large and Complex Enterprise Spreadsheets,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7634816,https://openalex.org/W7222981146,openalex4
+4_8584,BIM-AuditBench: A Granularity-Controlled Benchmark for Evaluating Large Language Models in Building Information Modeling (BIM)-based Code Compliance Checking,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7656177,https://openalex.org/W7223231291,openalex4
+4_8585,Geographic Output Divergence and Teleological Bias in Large Language Models: An Empirical Analysis of Regional Pedagogy in ChatGPT,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7655738,https://openalex.org/W7223274698,openalex4
+4_8599,Benchmarking Governance Continuity in Multi-Agent AI Systems under Runtime Failures and Adversarial Conditions,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7682100,https://openalex.org/W7225693554,openalex4
+4_8601,Recent Applications of Large Language Models in Finance: A Survey,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7687538,https://openalex.org/W7230506134,openalex4
+4_8602,From Neural Networks to Agent Networks: Desktop System Design for Enterprise-grade Multi-model Scheduling,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7689958,https://openalex.org/W7232933923,openalex4
+4_8612,Self-refuting Models: Learning by Detecting their own Financial Errors,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7713198,https://openalex.org/W7237360428,openalex4
+4_8631,Adaptive AI Software Organization: A Persistent System for Software Engineering,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7788718,https://openalex.org/W7250272424,openalex4
+4_8632,"Governed Multi-Agent Data Integration: Automated Schema Alignment, Self-Healing Drift Recovery, and Zero-Trust Semantic Data Products for Enterprise AI",2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7754318,https://openalex.org/W7250708880,openalex4
+4_8636,Production of Knowledge in Human-Machine Collaborations: The Hybrid Intelligent Team as Epistemological Form,2026-01-01,SSRN Electronic Journal,10.2139/ssrn.7830720,https://openalex.org/W7252613462,openalex4
+4_8653,Towards enterprise-specific question-answering for IT operations and maintenance based on retrieval-augmented generation mechanism,2025-12-29,Expert Systems with Applications,10.1016/j.eswa.2025.130961,https://openalex.org/W7117615650,openalex4
+4_8657,Development of AI-Based Services Using the National Unified Terminology System,2025-12-28,Lecture Notes in Networks and Systems,10.1007/978-3-032-13612-1_35,https://openalex.org/W7117371151,openalex4
+4_8660,Making manufacturing knowledge graph more intelligent: A knowledge intelligence management method for manufacturing enterprises,2025-12-26,Advanced Engineering Informatics,10.1016/j.aei.2025.104264,https://openalex.org/W7117324401,openalex4
+4_8667,“The dark side of the moon”: A structured analysis of generative AI | chatbots’ negative effects on SMEs,2025-12-23,Technological Forecasting and Social Change,10.1016/j.techfore.2025.124490,https://openalex.org/W7116947237,openalex4
+4_8671,The AI Paradox: Marketing Missteps in the Age of Artificial Intelligence,2025-12-19,Springer eBooks,10.1007/978-3-031-75316-9_78-1,https://openalex.org/W7115894006,openalex4
+4_8699,Social robots as designed artifacts: the impact of programming tools on “human–robot interaction”,2025-12-09,AI & Society,10.1007/s00146-025-02743-7,https://openalex.org/W4417154880,openalex4
+4_8708,Investigating the relationships of ChatGPT usage for various purposes with well-being: 6-month cohort study,2025-12-05,AI & Society,10.1007/s00146-025-02776-y,https://openalex.org/W4417039523,openalex4
+4_8740,A multi-agent LLM framework for severity classification of complaint events: Probabilistic reasoning with scene uncertainty,2025-11-26,Advanced Engineering Informatics,10.1016/j.aei.2025.104135,https://openalex.org/W4416683789,openalex4
+4_8745,Enhancing RAG System Performance Through Semantic Layout Chunking,2025-11-25,Lecture Notes in Computer Science,10.1007/978-981-95-4969-6_3,https://openalex.org/W7106562239,openalex4
+4_8749,LLMA4ITOps: A Lightweight LLM-Based Multi-Agent Framework for IT Operations and Maintenance,2025-11-23,Lecture Notes in Computer Science,10.1007/978-981-95-3346-6_36,https://openalex.org/W4416532769,openalex4
+4_8762,Multi-agent Collaborative Framework with Few-Shot CoT for Threat Detection,2025-11-18,Lecture Notes in Computer Science,10.1007/978-981-95-3058-8_36,https://openalex.org/W4416290396,openalex4
+4_8771,The Employment of Public Relations Practitioners of Artificial Intelligence Technologies in Enhancing Job Performance: A Field Study on a Sample of Employees in Government Institutions,2025-11-16,Lecture Notes in Networks and Systems,10.1007/978-3-032-09562-6_18,https://openalex.org/W4416226228,openalex4
+4_8800,Using LLM Agents for Data Integration in Cybersecurity Incidents,2025-11-06,Lecture Notes in Computer Science,10.1007/978-3-032-10486-1_33,https://openalex.org/W4415912428,openalex4
+4_8801,Towards an Evaluative AI Framework for Hypothesis-Driven Strategic Decision-Making in SMEs,2025-11-06,Lecture Notes in Computer Science,10.1007/978-3-032-10486-1_34,https://openalex.org/W4415912534,openalex4
+4_8808,DairyGoatQA: A knowledge graph enhanced large language models approach for question answering in the dairy goat domain,2025-11-03,Expert Systems with Applications,10.1016/j.eswa.2025.130146,https://openalex.org/W4415827526,openalex4
+4_8809,Generative AI–Powered clinical decision support in germline predisposition to myeloid neoplasms,2025-11-03,Blood,10.1182/blood-2025-2556,https://openalex.org/W4417021398,openalex4
+4_8812,Improving construction contract question answering through embedding optimization and semantic chunking in large language models,2025-11-03,Advanced Engineering Informatics,10.1016/j.aei.2025.104027,https://openalex.org/W7103886088,openalex4
+4_8828,Shadow Management: Leveraging Responsible Agentic AI to Revolutionize Safe Decision-Making in Complex Organizations,2025-10-29,Lecture Notes in Networks and Systems,10.1007/978-3-032-07986-2_1,https://openalex.org/W4415602374,openalex4
+4_8829,Performance and Self-evaluation of Free-Access Large Language Model Chatbots: A Multi-metric Comparative Study,2025-10-29,Lecture Notes in Networks and Systems,10.1007/978-3-032-07992-3_17,https://openalex.org/W4415602519,openalex4
+4_8840,Enhanced Document and Database Integration for Advanced Question-Answering in Enterprise Contract Management with LLMs and Agents,2025-10-24,Communications in Computer and Information Science,10.1007/978-3-032-06878-1_8,https://openalex.org/W4415461113,openalex4
+4_8846,Intelligent Ventilation Knowledge Service System Based on Retrieval-Augmented Generation of Knowledge Graph,2025-10-22,Mechanisms and Machine Science,10.1007/978-3-031-96732-0_41,https://openalex.org/W4415397658,openalex4
+4_8850,A Brief Survey on Human-AI Collaboration for Architecture Design of Industrial Systems,2025-10-20,IFIP Advances in Information and Communication Technology,10.1007/978-3-032-05673-3_4,https://openalex.org/W4415337658,openalex4
+4_8851,A Human-Centric Agent Architecture for Hybrid Industrial Collaboration in Industry 5.0,2025-10-20,IFIP Advances in Information and Communication Technology,10.1007/978-3-032-05681-8_5,https://openalex.org/W4415337812,openalex4
+4_8876,Agentic Generative AI and National Security: Policy Recommendations for US Military Competitiveness,2025-10-06,Preprints.org,10.20944/preprints202510.0401.v1,https://openalex.org/W4414870272,openalex4
+4_8881,An LLM-Based Decision Support System for Strategic Decision-Making,2025-10-02,Lecture Notes in Computer Science,10.1007/978-3-032-06129-4_31,https://openalex.org/W4414733427,openalex4
+4_8882,How to Evaluate GenAI Models: Unlocking Their Potential for Unique Tasks,2025-10-01,Springer eBooks,10.1007/978-3-031-93681-4_2,https://openalex.org/W4414526868,openalex4
+4_8883,Smart Document Management: Harnessing Azure OpenAI’s Generative AI Chatbots to Boost Enterprise Efficiency,2025-10-01,Lecture Notes in Networks and Systems,10.1007/978-981-96-6932-5_35,https://openalex.org/W4414546502,openalex4
+4_8884,RAG Chatbots: Implementing Large Language Models in Retrieval-Augmented Generations,2025-10-01,Lecture Notes in Networks and Systems,10.1007/978-981-96-7505-0_31,https://openalex.org/W4414729417,openalex4
+4_8887,Uncovering Hidden Risks: A Vulnerability Analysis of Advanced Conversational AI Models,2025-10-01,Lecture Notes in Networks and Systems,10.1007/978-981-96-7807-5_31,https://openalex.org/W4414772141,openalex4
+4_8916,EviFiVQA: A Benchmark for Evidence-Grounded Multi-hop Reasoning in Financial VQA,2025-09-16,Lecture Notes in Computer Science,10.1007/978-3-032-04627-7_34,https://openalex.org/W4414257282,openalex4
+4_8997,Artificial Intelligence in Project Management: An Empirical Study of Project Managers’ Appropriation of Generative Chatbots,2025-07-02,Springer Proceedings in Business and Economics,10.1007/978-3-031-80692-6_10,https://openalex.org/W4411865126,openalex4
+4_9000,QA2HALL: A Framework for Generating Non-trivial Hallucination Detection Datasets from KGQA Datasets,2025-07-01,Lecture Notes in Computer Science,10.1007/978-3-031-97141-9_26,https://openalex.org/W4411811647,openalex4
+4_9001,ESG-Consultant: Developing of an ESG Compliance Consulting Tool for Companies Using RAG,2025-07-01,Lecture Notes in Computer Science,10.1007/978-3-031-97144-0_20,https://openalex.org/W4411814283,openalex4
+4_9022,Incorporating Medical Assistants in eHealth Environments Using an Agentic RAG Approach,2025-06-24,IFIP Advances in Information and Communication Technology,10.1007/978-3-031-96235-6_12,https://openalex.org/W4411532049,openalex4
+4_9023,LLM-Enriched Finite-State Chatbots for Mental Health Support: A Case Study on Self-Help+,2025-06-23,Lecture Notes in Computer Science,10.1007/978-3-031-95838-0_38,https://openalex.org/W4411521350,openalex4
+4_9026,Generative Agent-Based Modeling with Large Language Models for insider threat detection,2025-06-19,Engineering Applications of Artificial Intelligence,10.1016/j.engappai.2025.111343,https://openalex.org/W4411437934,openalex4
+4_9027,Investigating a customized generative AI chatbot for automated essay scoring in a disciplinary writing task,2025-06-19,Assessing Writing,10.1016/j.asw.2025.100959,https://openalex.org/W4411438595,openalex4
+4_9033,PARAG: Proactive Answering Framework Integrating LLMs with Retrieval-Augmented Generation,2025-06-14,Communications in Computer and Information Science,10.1007/978-3-031-94855-8_2,https://openalex.org/W4411282510,openalex4
+4_9040,Large language model-driven multi-agent systems for improving production efficiency and reducing carbon emissions in manufacturing,2025-06-07,Computers & Industrial Engineering,10.1016/j.cie.2025.111299,https://openalex.org/W4411111367,openalex4
+4_9056,Mitigating LLM Hallucinations: A Comprehensive Review of Techniques and Architectures,2025-05-26,SSRN Electronic Journal,10.2139/ssrn.5267540,https://openalex.org/W4411487617,openalex4
+4_9057,Designing and Applying an Embedded Chatbot-Based ESG Scoring System Using Intelligent Natural Language Processing,2025-05-25,Lecture Notes in Networks and Systems,10.1007/978-981-96-3247-3_4,https://openalex.org/W4410657801,openalex4
+4_9062,Can Generative AI Mitigate Strategic Decision-Making Complexity? An Empirical Exploration of RAG-Augmented Decision-Support Systems,2025-05-16,Lecture Notes in Business Information Processing,10.1007/978-3-031-92471-2_1,https://openalex.org/W4410392576,openalex4
+4_9099,Evaluation of Vector Databases and LLMs in RAG-Based Multi-document Question Answering,2025-04-23,Communications in Computer and Information Science,10.1007/978-3-031-86162-8_1,https://openalex.org/W4409691846,openalex4
+4_9114,Exploring the Effects of Consistency-Based Hallucination Detection for LLM-Based QA Chatbots: A Simulation Study,2025-04-04,Lecture Notes in Computer Science,10.1007/978-3-031-88045-2_3,https://openalex.org/W4409186361,openalex4
+4_9115,SynKGP: Knowledge Graph Population with Syntactic-LLM Hybridation for Question-Answering,2025-04-03,Lecture Notes in Computer Science,10.1007/978-3-031-88720-8_34,https://openalex.org/W4409166540,openalex4
+4_9117,Chat GPT vs an experienced ophthalmologist: evaluating chatbot writing performance in ophthalmology,2025-04-01,Eye,10.1038/s41433-025-03779-1,https://openalex.org/W4409045670,openalex4
+4_9125,Towards Hybrid Architectures: Integrating Large Language Models in Informative Chatbots,2025-03-28,Lecture Notes in Information Systems and Organisation,10.1007/978-3-031-80122-8_21,https://openalex.org/W4408984344,openalex4
+4_9139,Introduction: The Design Space of Human-Centered AI Solutions,2025-03-14,Progress in IS,10.1007/978-3-031-83512-4_1,https://openalex.org/W4411851655,openalex4
+4_9145,A Multi-agent Collaboration Approach for Identifying Developer-Fixed Issues in GitHub Projects,2025-03-05,Communications in Computer and Information Science,10.1007/978-981-96-2376-1_33,https://openalex.org/W4408134592,openalex4
+4_9165,A blockchain-based LLM-driven energy-efficient scheduling system towards distributed multi-agent manufacturing scenario of new energy vehicles within the circular economy,2025-01-17,Computers & Industrial Engineering,10.1016/j.cie.2025.110889,https://openalex.org/W4406522309,openalex4
+4_9175,When AI Gives Bad Advice: Critical thinking in human-AI collaborations,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5040466,https://openalex.org/W4406527482,openalex4
+4_9180,"Advancements in AI-Powered NLP Models: A Critical Analysis of Manus AI, Gemini, Grok AI, DeepSeek, and ChatGPT",2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5185131,https://openalex.org/W4408781477,openalex4
+4_9181,"An Analysis of How Generative Ai Affects Organization Decision-Making Processes within Organizational Behavior, Using Multi-Agent Systems",2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5195590,https://openalex.org/W4408926238,openalex4
+4_9183,Comparative Analysis of Power Consumption by Different AI Chatbots/Tools,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5198209,https://openalex.org/W4409032267,openalex4
+4_9186,Integrated Platform of Cybersecurity Tools (SECURA) - II,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5190349,https://openalex.org/W4409723075,openalex4
+4_9190,Feeling Over Thinking: A Video Analytics Framework for Measuring Empathy from Video Recordings,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5260163,https://openalex.org/W4410490923,openalex4
+4_9192,Fine-Tuning Large Language Models for Financial Markets via Ontological Reasoning,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5274196,https://openalex.org/W4410860368,openalex4
+4_9194,Governing AI Systems as Recursive Structures Applying Giddens' Structuration Theory to Multi-Agent Governance,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5278197,https://openalex.org/W4411017667,openalex4
+4_9199,Context-Aware Conversational AI: Retrieval-Augmented System with Dynamic Learning from Web Content,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5223831,https://openalex.org/W4411283481,openalex4
+4_9202,A Multi-Agent Collaborative Model for Directed Multi-Modal Knowledge Integration and Fault Diagnosis Code Generation,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5332825,https://openalex.org/W4411880527,openalex4
+4_9211,The Universal Lexicon: Generative AI Chatbots and Fair Use of Works in a Training Corpus,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.6072667,https://openalex.org/W4414393254,openalex4
+4_9217,"AI, Antitrust, And The Marketplace Of Ideas",2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5630852,https://openalex.org/W4415369441,openalex4
+4_9223,DrugAgent: A Theory-Driven LLM Multi-Agent System for Automating Machine Learning Programming in Drug Discovery,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5746063,https://openalex.org/W4416355455,openalex4
+4_9227,"Small Language Models and Efficient AI: The Future of Sustainable, Accessible Intelligence A Comprehensive Analysis of Model Compression, Edge Deployment, and Resource-Efficient AI Systems",2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5664971,https://openalex.org/W4416909759,openalex4
+4_9244,ADR-Driven Development of a Multi-Agent Workspace for Productivity and Coordination,2025-01-01,SSRN Electronic Journal,10.2139/ssrn.5358886,https://openalex.org/W7127205430,openalex4
+4_9283,LlaMA2 and Django Web Application Approach for Simplifying Table Parsing: Review,2024-12-27,Lecture Notes in Networks and Systems,10.1007/978-981-97-6684-0_7,https://openalex.org/W4405793193,openalex4
+4_9287,AI Tools for Knowledge Management – Knowledge Base Creation via LLM and RAG for AI Assistant,2024-12-19,Lecture Notes in Networks and Systems,10.1007/978-3-031-78468-2_1,https://openalex.org/W4405467727,openalex4
+4_9301,"waLLMartCache: A Distributed, Multi-tenant and Enhanced Semantic Caching System for LLMs",2024-12-04,Lecture Notes in Computer Science,10.1007/978-3-031-78183-4_15,https://openalex.org/W4404968039,openalex4
+4_9309,A goal-oriented document-grounded dialogue based on evidence generation,2024-11-22,Data & Knowledge Engineering,10.1016/j.datak.2024.102378,https://openalex.org/W4404636373,openalex4
+4_9316,Exploring the Impact of AI on Employee Engagement and Productivity in Human Resource Management,2024-11-09,Studies in Big Data,10.1007/978-3-031-70855-8_46,https://openalex.org/W4404186417,openalex4
+4_9319,A Privacy-Preserving Framework for Medical Chatbot Based on LLM with Retrieval Augmented Generation,2024-11-01,Lecture Notes in Computer Science,10.1007/978-981-97-9437-9_2,https://openalex.org/W4403938989,openalex4
+4_9325,Exploring Learner Prompting Behavior and Its Effect on ChatGPT-Assisted English Writing Revision,2024-10-21,The Asia-Pacific Education Researcher,10.1007/s40299-024-00930-6,https://openalex.org/W4403616857,openalex4
+4_9337,The Determination and Visualisation of Key Concepts Related to the Training of Chatbots,2024-10-08,Lecture Notes on Data Engineering and Communications Technologies,10.1007/978-3-031-71804-5_8,https://openalex.org/W4403170969,openalex4
+4_9340,Effectuating Entrepreneurial Productivity Through ChatGPT: Lessons Learned From the Horse’s Mouth Itself,2024-10-04,Elsevier eBooks,10.1016/b978-0-443-13701-3.00472-2,https://openalex.org/W4403115916,openalex4
+4_9346,ThaiNutriChat: development of a Thai large language model-based chatbot for health food services,2024-09-28,Multimedia Systems,10.1007/s00530-024-01495-6,https://openalex.org/W4402942418,openalex4
+4_9352,Studies on the Use of Large Language Models for the Automation of Business Processes in Enterprise Resource Planning Systems,2024-09-20,Lecture Notes in Computer Science,10.1007/978-3-031-70239-6_2,https://openalex.org/W4402655055,openalex4
+4_9354,SciScribe: Automating and contextualizing literature reviews in cardiac surgery,2024-09-13,Journal of Thoracic and Cardiovascular Surgery,10.1016/j.jtcvs.2024.09.014,https://openalex.org/W4402547391,openalex4
+4_9362,Use of Artificial Intelligence (AI) in Cybersecurity,2024-08-30,Elsevier eBooks,10.1016/b978-0-443-13223-0.00101-6,https://openalex.org/W4402064107,openalex4
+4_9369,Quality and correctness of AI-generated versus human-written abstracts in psychiatric research papers,2024-08-17,Psychiatry Research,10.1016/j.psychres.2024.116145,https://openalex.org/W4401659608,openalex4
+4_9379,"Dealing with Research Paper Mills, Tortured Phrases, and Data Fabrication and Falsification in Scientific Papers",2024-08-01,Springer eBooks,10.1007/978-981-97-4060-4_14,https://openalex.org/W4401210339,openalex4
+4_9402,Toward Federated Learning Through Intent Detection Research,2024-06-23,Communications in Computer and Information Science,10.1007/978-3-031-63543-4_6,https://openalex.org/W4399925989,openalex4
+4_9403,The Design of AI-Enabled Experience-Based Knowledge Management System to Facilitate Knowing and Doing in Communities of Practice,2024-06-22,Communications in Computer and Information Science,10.1007/978-3-031-63269-3_22,https://openalex.org/W4399898181,openalex4
+4_9441,Role of ChatGPT in the Accounting Field,2024-03-27,EAI/Springer Innovations in Communication and Computing,10.1007/978-3-031-52296-3_8,https://openalex.org/W4393206557,openalex4
+4_9463,Application of question answering systems for intelligent agriculture production and sustainable management: A review,2024-02-22,"Resources, Conservation and Recycling",10.1016/j.resconrec.2024.107497,https://openalex.org/W4392084956,openalex4
+4_9464,Accuracy and Readability of Kidney Stone Patient Information Materials Generated by a Large Language Model Compared to Official Urologic Organizations,2024-02-21,Urology,10.1016/j.urology.2023.11.042,https://openalex.org/W4392005596,openalex4
+4_9467,Quality of Drug Allergy Information Obtained Via An Artificial Intelligence Bot Versus Clinical Guidelines,2024-02-01,Journal of Allergy and Clinical Immunology,10.1016/j.jaci.2023.11.507,https://openalex.org/W4391534191,openalex4
+4_9474,Leveraging Semantic Search and LLMs for Domain-Adaptive Information Retrieval,2024-01-10,Communications in Computer and Information Science,10.1007/978-3-031-48981-5_12,https://openalex.org/W4390730089,openalex4
+4_9478,Ansae: An Ai-Native Saas Manufacturing and Management Platform Based on Llm and Multi-Agent Clustering System,2024-01-01,SSRN Electronic Journal,10.2139/ssrn.4795529,https://openalex.org/W4394850905,openalex4
+4_9480,Incorporating Generative Ai into Human Resource Practices,2024-01-01,SSRN Electronic Journal,10.2139/ssrn.4819491,https://openalex.org/W4396713391,openalex4
+4_9486,Transforming Healthcare with Artificial Intelligence: An Integrated Approach to Patent Analysis and Strategic Commercialization,2024-01-01,SSRN Electronic Journal,10.2139/ssrn.4995376,https://openalex.org/W4403634603,openalex4
+4_9490,Socratic Iterative Prompt Engineering: Enhancing Large Language Model Decision-Making and Reasoning in the Beer Game Supply Chain,2024-01-01,SSRN Electronic Journal,10.2139/ssrn.5053915,https://openalex.org/W4405812028,openalex4
+4_9536,Phishing Faster: Implementing ChatGPT into Phishing Campaigns,2023-11-02,Lecture Notes in Networks and Systems,10.1007/978-3-031-47454-5_13,https://openalex.org/W4388143984,openalex4
+4_9537,Artificial intelligence chatbots as sources of patient education material for obstructive sleep apnoea: ChatGPT versus Google Bard,2023-11-02,European Archives of Oto-Rhino-Laryngology,10.1007/s00405-023-08319-9,https://openalex.org/W4388220857,openalex4
+4_9538,Assessment of Artificial Intelligence Language Models and Information Retrieval Strategies for QA in Hematology,2023-11-02,Blood,10.1182/blood-2023-178528,https://openalex.org/W4389229062,openalex4
+4_9540,"Can novel multimodal chatbots such as Bing Chat Enterprise, ChatGPT-4 Pro, and Google Bard correctly interpret electrocardiogram images?",2023-10-24,Resuscitation,10.1016/j.resuscitation.2023.110009,https://openalex.org/W4387911117,openalex4
+4_9553,Large Language Model-based Chatbot as a Source of Advice on First Aid in Heart Attack,2023-08-26,Current Problems in Cardiology,10.1016/j.cpcardiol.2023.102048,https://openalex.org/W4386196128,openalex4
+4_9560,Chatbots: A Framework for Improving Information Security Behaviours using ChatGPT,2023-07-26,IFIP Advances in Information and Communication Technology,10.1007/978-3-031-38530-8_33,https://openalex.org/W4385232552,openalex4
+4_9574,Instructional support on first aid in choking by an artificial intelligence-powered chatbot,2023-06-10,The American Journal of Emergency Medicine,10.1016/j.ajem.2023.06.010,https://openalex.org/W4380149699,openalex4
+4_9579,Collaborating with ChatGPT in argumentative writing classrooms,2023-06-02,Assessing Writing,10.1016/j.asw.2023.100752,https://openalex.org/W4379193309,openalex4
+4_9580,"ChatGPT, How to Wire Age 5.0 Mindsets: Industry, Society, Healthcare and Education?",2023-06-01,"Smart Innovation, Systems and Technologies",10.1007/978-981-99-3424-9_13,https://openalex.org/W4378874554,openalex4
+4_9583,Artificial intelligence in scientific writing: a friend or a foe?,2023-04-20,Reproductive BioMedicine Online,10.1016/j.rbmo.2023.04.009,https://openalex.org/W4366490383,openalex4
+4_9584,Does Artificial Intelligence Help Journalists: A Boon or Bane?,2023-03-24,TechRxiv,10.36227/techrxiv.22649620,https://openalex.org/W4360980022,openalex4
+4_9590,Unlocking the power of AI: 6 lessons from AP for publishers,2023-01-01,SSRN Electronic Journal,10.2139/ssrn.4376372,https://openalex.org/W4323528723,openalex4
+4_9592,ChatGPT: Cyber Security Threats and Countermeasures,2023-01-01,SSRN Electronic Journal,10.2139/ssrn.4425678,https://openalex.org/W4376455086,openalex4
+4_9593,Executives vs. Chatbots: Unmasking Insights through Human-AI Differences in Earnings Conference Q&A,2023-01-01,SSRN Electronic Journal,10.2139/ssrn.4480056,https://openalex.org/W4381894727,openalex4
+4_9594,Data Dysphoria: The Governance Challenge Posed by Large Learning Models,2023-01-01,SSRN Electronic Journal,10.2139/ssrn.4554580,https://openalex.org/W4386820255,openalex4
+2_712,"Towards generative AI-driven construction scheduling: challenges, opportunities, and agentic AI framework",2027-01-01,Automation in Construction,10.1016/j.autcon.2026.107320,https://www.semanticscholar.org/paper/5ecde78b72cf85d8ab416bc7186d6e98bb275b48,chase
+2_951,"Polyphonic informational health for AI agents: governing missing data, absent voices, and responsible closure",2026-11-24,AI and Ethics,10.1007/s43681-026-01565-7,https://www.semanticscholar.org/paper/30f1e966ec7105ba4f4ec4755d34d02d61ec695e,chase
+2_1117,LLM-based agents for generalized web automation and schema-guided data extraction: a survey,2026-10-28,International Journal of Data Science and Analysis,10.1007/s41060-026-01335-y,https://www.semanticscholar.org/paper/5ec37e8bd25b1cd5586d7bb3da3ec134a30cdca4,chase
+2_1383,PortWeave: Port-level heterogeneous tool graphs for consistency-controlled tool-use instruction data synthesis,2026-10-01,Neurocomputing,10.1016/j.neucom.2026.135331,https://www.semanticscholar.org/paper/77c7b6afbe290ab9e2f0bd79932e12258a8a2fa4,chase
+2_1627,"Fuzzing Large Language Model Agents: A Taxonomy, Engineering Framework, and Evaluation Protocol",2026-09-01,Artificial Intelligence Science and Engineering,10.23919/aise.2026.000016,https://www.semanticscholar.org/paper/16ae33e26de5605ddc6bd5da12bcb268f32aab70,chase
+2_2139,"Evaluating and regulating agentic AI: A study of benchmarks, metrics, and regulation",2026-05-01,Information Fusion,10.1016/j.inffus.2026.104444,https://www.semanticscholar.org/paper/3ad19e5cbe225544a847bae41ece51b060db8cc6,chase
+2_2518,Conversational Agents in the Era of Large Language Models [Perspectives],2025-05-01,IEEE Signal Processing Magazine,10.1109/msp.2025.3565479,https://www.semanticscholar.org/paper/cda2c8d2016d98d80238f27d46c2c81d3732fe02,chase
+2_2577,AgentDrift: Unsafe Recommendation Drift Under Tool Corruption Hidden by Ranking Metrics in LLM Agents,2026,arXiv.org,10.48550/arxiv.2603.12564,https://www.semanticscholar.org/paper/aaa169de15bcb4bb23f41b92252a0ac7a65a986d,chase
+2_2583,When Agents Disagree With Themselves: Measuring Behavioral Consistency in LLM-Based Agents,2026,arXiv.org,10.48550/arxiv.2602.11619,https://www.semanticscholar.org/paper/1b96b0e3cac58f1d2d9e9a6bccf8bdd6a028f9ed,chase
+2_2584,Towards Reducible Uncertainty Modeling for Reliable Large Language Model Agents,2026,arXiv.org,10.48550/arxiv.2602.05073,https://www.semanticscholar.org/paper/6a297a5e548195d3bc7d9f8075d4cb595b8b1e35,chase
+2_2585,Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems,2026,arXiv.org,10.48550/arxiv.2604.14228,https://www.semanticscholar.org/paper/cb5357aaa71a993f2966b71a002ab55631d4a034,chase
+2_2586,Position: Science of AI Evaluation Requires Item-level Benchmark Data,2026,arXiv.org,10.48550/arxiv.2604.03244,https://www.semanticscholar.org/paper/e3fbea311c3f22cc64d78ebdab6eb49393a27d21,chase
+2_2587,Tool Learning Needs Nothing More Than a Free 8B Language Model,2026,arXiv.org,10.48550/arxiv.2604.17739,https://www.semanticscholar.org/paper/58b01d4354566355147deda0e91c9a3792a7d803,chase
+2_2588,ALARA for Agents: Least-Privilege Context Engineering Through Portable Composable Multi-Agent Teams,2026,arXiv.org,10.48550/arxiv.2603.20380,https://www.semanticscholar.org/paper/2c8fd3623c727a8c0752f8049ddbc8a955cfebd6,chase
+2_2589,Beyond Binary Correctness: Scaling Evaluation of Long-Horizon Agents on Subjective Enterprise Tasks,2026,arXiv.org,10.48550/arxiv.2603.22744,https://www.semanticscholar.org/paper/e5946e4111b5012b3ea7a718275706818baa111c,chase
+2_2590,Claw-Eval: Toward Trustworthy Evaluation of Autonomous Agents,2026,arXiv.org,10.48550/arxiv.2604.06132,https://www.semanticscholar.org/paper/bbfd4248af71bf67555aab47eba77a291def1f0a,chase
+2_2591,Are Multilingual Models Actually Improving? Isolating True Cross-Lingual Transfer,2026,arXiv.org,10.48550/arxiv.2606.21954,https://www.semanticscholar.org/paper/46dad280eb5c92029b6d7b57c9fe36fdef4b7156,chase
+2_2595,PolyWorkBench: Benchmarking Multilingual Long-Horizon LLM Agents,2026,arXiv.org,10.48550/arxiv.2607.06008,https://www.semanticscholar.org/paper/0ae005044a666680649b439ba2be89c542add377,chase
+2_2597,ChannelGuard: Safe Models Do Not Compose into Safe Multi-Agent Systems,2026,arXiv.org,10.48550/arxiv.2607.19430,https://www.semanticscholar.org/paper/95aaa050dbe2b2006d1fca13a3191903acfa654d,chase
+2_2598,What If Prompt Injection Never Left? Exploring Cross-Session Stored Prompt Injection in Agentic Systems,2026,arXiv.org,10.48550/arxiv.2606.04425,https://www.semanticscholar.org/paper/0df85692d5ea487cb0871c79795a37db4684a8d9,chase
+2_2600,AeroCopilotBench: A Two-Tier Benchmark for Evaluating LLM Agents as Aviation Copilots in an Interactive Virtual Cockpit Environment,2026,arXiv.org,10.48550/arxiv.2608.16349,https://www.semanticscholar.org/paper/00a42ab7d48a927e54826887918dda859aafac1c,chase
+2_2602,Balance of Benchmarks: Semantic Density Reweighting for Benchmark Multiplicity and Task-Conditioned Evaluation,2026,arXiv.org,10.48550/arxiv.2608.30044,https://www.semanticscholar.org/paper/02647d5338db8ed56308c15b7a9e4f16e8389cf7,chase
+2_2604,How Agent Skills Fail under Long Contexts: A White-Box Study in Code Auditing,2026,arXiv.org,10.48550/arxiv.2607.17937,https://www.semanticscholar.org/paper/c04ff9150cc2229cf3788fdc0168e9c4c2f1cbf5,chase
+2_2606,ContractRL: Shielded Group-Relative Policy Optimization for Auditable Tool-Call Repair,2026,arXiv.org,10.48550/arxiv.2610.00328,https://www.semanticscholar.org/paper/388087914b1b8d32fb3e244c24b6cc6d65c78440,chase
+2_2608,ROUTEAUDIT: Interaction-Aware Identification for Budgeted Multi-Verifier Routing,2026,arXiv.org,10.48550/arxiv.2610.02808,https://www.semanticscholar.org/paper/d8818880f283b15fd8ba0fff6311ec35f883a9a8,chase
+2_2615,Toward Reliable Context Compression for Long-Horizon Agents: An Empirical Study of Execution Instability,2026,arXiv.org,10.48550/arxiv.2608.06503,https://www.semanticscholar.org/paper/68a1d901782ef4b70166d5f6672caa0a5dbd46e2,chase
+2_2616,IDRBench: Interactive Deep Research Benchmark,2026,arXiv.org,10.48550/arxiv.2601.06676,https://www.semanticscholar.org/paper/2b3576c9d510e614c49e0e10b0c0fbc7ab88abb3,chase
+2_2617,"Remember, Verify, or Ask? Cross-Family Evaluation of Memory Commitment in LLM Agents",2026,arXiv.org,10.48550/arxiv.2608.19564,https://www.semanticscholar.org/paper/932f6ac48c2e804bf1ef7c45344ffa977d458fa9,chase
+2_2618,"Retry, Switch, or Abstain? Learning Strategy-Aware Tool-Use Policies via Controlled Error Injection",2026,arXiv.org,10.48550/arxiv.2608.11977,https://www.semanticscholar.org/paper/bfb264066fca4e96bd4d32c62029aa1b3d8f25fd,chase
+2_2619,FRAMES: Guarded and Dual-Objective Skill Evolution for Agents in Policy-Governed Enterprise Workflows,2026,arXiv.org,10.48550/arxiv.2608.01772,https://www.semanticscholar.org/paper/28a54b299c2f9e296fc02cfa6bd0d32e5d1de27a,chase
+2_2620,One Capability or Many? Testing the Economic Validity of Frontier AI Evaluation,2026,arXiv.org,10.48550/arxiv.2608.29420,https://www.semanticscholar.org/paper/98c982d0387ee3a0364ca02518d09287a89bede8,chase
+2_2621,ATLAS: Dual-Horizon Diagnostic Evaluation for Industrial Tool-Use Agents,2026,arXiv.org,10.48550/arxiv.2608.30685,https://www.semanticscholar.org/paper/abed49ca2f7ec65e2bbf9cb919348b5bf4f04f71,chase
+2_2622,DAREBench: Deployment-Aware and Reliable Evaluation of Models as Agents,2026,arXiv.org,10.48550/arxiv.2609.06059,https://www.semanticscholar.org/paper/a9c1d6025fa9a92988549135c0d1b158660edb9c,chase
+2_2623,Reach or Solve? Attributing Agentic RL Gains with Checkpoint Handoffs,2026,arXiv.org,10.48550/arxiv.2609.19636,https://www.semanticscholar.org/paper/e49d1b11bb299605a632ad24d34aec66ed680a75,chase
+2_2624,What Does Multi-Harness RL Learn? Credit Assignment and Portability in Coding Agents,2026,arXiv.org,10.48550/arxiv.2609.04518,https://www.semanticscholar.org/paper/8b72742f91ec336d5d8572ffd7902a2ca09748bd,chase
+2_2633,Comparing Agentic Generative UI and Traditional Interfaces: A Controlled Study of Goal-Based AI-Generated Interfaces in Transactional Workflows,2026,International Journal of Intelligent Systems and Applications in Engineering,,https://www.semanticscholar.org/paper/66254219b95836dfd9472ad357af26b8c7c6bc9f,chase
+2_2641,Benchmark Test-Time Scaling of General LLM Agents,2026,arXiv.org,10.48550/arxiv.2602.18998,https://www.semanticscholar.org/paper/4fc75f878df0f4815c6192d31f28a5fd560dcc60,chase
+2_2646,Beyond Traditional ERP: Building Autonomous Enterprises Through Agentic AI,2026,Minimax Theory and its Applications,,https://www.semanticscholar.org/paper/cb05fd9b389c6a1ea02e440fef3f3e6be119ce04,chase
+2_2650,Quantifying Correction Recovery and Robustness Under Prompt Perturbation in Language Model Agents,2026,Intelligence Planet Journal of Mathematics and Its Applications,,https://www.semanticscholar.org/paper/54a47e585c8cf5813a44c91684f301cb96492ec1,chase
+2_2665,From Knowing to Doing: A Memory-Controlled Benchmark for LLM Trading Agents on Stock Markets,2026,arXiv.org,10.48550/arxiv.2605.28359,https://www.semanticscholar.org/paper/39b9a8c72599e2842307642b2d3902664e4b787e,chase
+2_2677,"Sample, Predict, then Proceed: Self-Verification Sampling for Tool Use of LLMs",2025,arXiv.org,10.48550/arxiv.2506.02918,https://www.semanticscholar.org/paper/83151ecd8bce82d7a5f8c28d24df18468d3ac6b2,chase
+2_2678,Grounded Test-Time Adaptation for LLM Agents,2025,arXiv.org,10.48550/arxiv.2511.04847,https://www.semanticscholar.org/paper/83c6b4f9c4edbe5e96a5e6b2b453f6bbd73b82e8,chase
+2_2680,OutboundEval: A Dual-Dimensional Benchmark for Expert-Level Intelligent Outbound Evaluation of Xbench's Professional-Aligned Series,2025,arXiv.org,10.48550/arxiv.2510.21244,https://www.semanticscholar.org/paper/c6d22c35dfbf1719147ba2a939a43915634eb7c2,chase
+2_2684,"What, How, Where, and How Well? A Survey on Test-Time Scaling in Large Language Models",2025,arXiv.org,10.48550/arxiv.2503.24235,https://www.semanticscholar.org/paper/05d76d68683c88577eb8826f22942c78d474337d,chase
+2_2685,Simulating and Understanding Deceptive Behaviors in Long-Horizon Interactions,2025,arXiv.org,10.48550/arxiv.2510.03999,https://www.semanticscholar.org/paper/c6d9f3da01edf8f98b4fc12cb719550ae837ee9c,chase
+2_2688,LLM-based Optimization of Compound AI Systems: A Survey,2024,arXiv.org,10.48550/arxiv.2410.16392,https://www.semanticscholar.org/paper/de613a8dd31f25b3e8a0bdfcab658fc9359fb32f,chase
+2_2689,Inference Scaling fLaws: The Limits of LLM Resampling with Imperfect Verifiers,2024,arXiv.org,10.48550/arxiv.2411.17501,https://www.semanticscholar.org/paper/5bb98b72874e2dc80a8937558968c87e88269e79,chase
+2_2690,F ROM A GENT T RACES TO T RUST : E VIDENCE T RACING AND E XECUTION P ROVENANCE IN LLM A GENTS,,,,https://www.semanticscholar.org/paper/fbab99f26714e6136d895434181671f9f76f0bcd,chase
+2_2691,P OSITION : A GENTIC S YSTEMS S HOULD BE G ENERAL,,,,https://www.semanticscholar.org/paper/b664d882b5ef8608eeca64cd2ad0b05cbf6cf8f9,chase
+2_2692,Computer Science Review,,,,https://www.semanticscholar.org/paper/4a46b5807dbdd7dcff26f2f92a70f6ce141714a3,chase
+2_2693,E XPLORING THE P RE -C ONDITIONS FOR M EMORY -L EARNING A GENTS,,,,https://www.semanticscholar.org/paper/e61835ffe079f559c4ef54425ce49c9c62532aee,chase
+2_2694,A Protocol-Driven Platform for Agent-Agnostic Evaluation of LLM Agents,,,,https://www.semanticscholar.org/paper/965f75c4b92129425da11e97c8a5acbb39fb5232,chase
+2_2695,FinGAIA: An End-to-End Benchmark for Evaluating AI Agents in Finance,,,,https://www.semanticscholar.org/paper/252938c8c7b2bd3c1247decd15e9e67edfbad0d6,chase
+2_2696,Learning of API Functionality from In-Context Demonstrations for Tool-based Agents,,,,https://www.semanticscholar.org/paper/c7fd1e6f850b742a2e51f71ffe0da963a0241559,chase
+2_2697,Show or Tell? Interactive Task Learning with Large Language Models,,,,https://www.semanticscholar.org/paper/a19958e19055d82415aafc0c9bcac95d197bc4c3,chase
+2_2698,DoubleAgents: Interactive Simulations for Alignment in Agentic AI,,,,https://www.semanticscholar.org/paper/8adf7ee10e17fe40e6c997aa4c5affd251036c5d,chase
+2_2699,ESDAE : E VALUATING S YNTHETIC D ATA FOR A GENT E VALUATION,,,,https://www.semanticscholar.org/paper/580d6c9c7d05e9a9b825e3b5f9d1f140b70c4ba0,chase
+2_2700,H IERARCHICAL A GENDA R EASONING FOR S TRATEGIC M ULTI -T URN D IALOGUE A GENTS,,,,https://www.semanticscholar.org/paper/9cf6fe263258d12cf35ab43ec89d98178d9414be,chase
+2_2701,Toward Stateful Execution Interfaces for Language Model Agents,,,,https://www.semanticscholar.org/paper/ef2012fd0cab5b7e00cbd8ed34e3ef371b6955f9,chase
+2_2702,W HEN F UZZING B ECOMES A GENTIC : S EMANTIC S TATE E XPLORATION IN THE W ILD,,,,https://www.semanticscholar.org/paper/199981bf0d2c40824b850a0aa0e791292631bea9,chase
+2_2703,Reasoning Is More Than the Model: Harness-Aware Evaluation of Agents on Verifiable Reasoning Tasks,,,,https://www.semanticscholar.org/paper/96f6db049cb962b61872bfebb079e119a7ececfc,chase
+2_2704,How Reliable Are Agent Leaderboards? A Variance-Decomposition Analysis ANONYMOUS AUTHOR(S),,,,https://www.semanticscholar.org/paper/25c02a372241eeda34e2846172bf80401441ca77,chase
+2_2705,"IPO Finance Agent: Evaluation of LLM Financial Analysts beyond Finance Agent v2, with Automated Rubric Generation - the Case of the SpaceX (SPCX)",,,,https://www.semanticscholar.org/paper/217461b2448dadb3cc86c5fb4d3a1b0f3a884c89,chase
+2_2706,Constrained Creativity for SysOps Agents,,,,https://www.semanticscholar.org/paper/40a579c22c13214a8f1a0de4a28d1cfac3c612ea,chase
+2_2707,FlavourBench : Ranking Frontier Language Models with Executable Culinary Ground Truth,,,,https://www.semanticscholar.org/paper/bfc01737ca2e2d9bf3ef981fb9e20e12b8ea70d0,chase
+2_2708,S KILL G YM : I NTERNALIZING L ARGE -S CALE H UMAN S KILLS INTO LLM S FOR R EAL -W ORLD P ROBLEM S OLVING,,,,https://www.semanticscholar.org/paper/d82874ba7e1ce91440304cbc65be507aac7987be,chase
+2_2709,"Train Dirty, Recover Reliably: A Controlled Study of Data-Efficient Recovery Tuning for Tool Agents",,,,https://www.semanticscholar.org/paper/82370216ce578d2e2aeca13ce84ba8aa5efc313f,chase
+2_2710,AUDITABLE CLOSED-LOOP AI AGENTS FOR URBAN BRIDGE DIGITAL TWINS Synthetic Validation Followed by a Municipal-Scale Utsunomiya Implementation,,,,https://www.semanticscholar.org/paper/b7367322052bb3b1fd17839708af682c7d8e39f1,chase
+2_2711,: Low-Cost Framework for Compressing Comprehensive Benchmarks of Large Language Models,,,,https://www.semanticscholar.org/paper/1284c4e7bf2b7bdced177e97a331580f4d3b21f6,chase
+2_2712,M2 Internship Position: Software Testing Applied to AI Applications,,,,https://www.semanticscholar.org/paper/a6568a2bfafecdcc92f65c939eb21cc26ad26f7c,chase
+2_2713,Execution-First Synthetic Tool-Use Traces for Small Language Model Agents,,,,https://www.semanticscholar.org/paper/744200d0fd0214a9660514509734e1a25e3b3040,chase
+2_2714,Evaluating AI agents on the IUCN Red List assessor exam: Tradeo ff s and opportunities for AI assistants in extinction risk assessments,,,,https://www.semanticscholar.org/paper/2e736c914ae8c4c702ac872e25001f2ed9635b92,chase
+2_2715,"Within-task hazards of AI agents: unidentified by time-horizon curves, identified by repeated runs",,,,https://www.semanticscholar.org/paper/97af9984b408a6b5789868b70279f9b79624d6ab,chase
+2_2716,D EPUTY B ENCH : Evaluating Contextual Safety in Enterprise Agents,,,,https://www.semanticscholar.org/paper/0131f2156a3da4a6ff3c9032208438f68aa44571,chase
+2_2717,Semantic Adaptation of OpenAPI for LLM Tool Selection and Controlled Execution,,,,https://www.semanticscholar.org/paper/849ffbde3842e2dd5173d4dfa25fb9766ed207e7,chase
+2_2718,Multicriteria Algorithms with Applications,,,,https://www.semanticscholar.org/paper/a48e6f654059ac25510c941b1c73d44b6634de5c,chase
+2_2719,DoctorGym: An Executable Benchmark for Clinical Agents under Changing Evidence,,,,https://www.semanticscholar.org/paper/7afbb2668486612f20a387e2471359d0eb216f16,chase
+2_2723,Board,2023-12-01,Médecine des Maladies Métaboliques,10.1016/s1957-2557(23)00287-0,https://www.semanticscholar.org/paper/4247f45a5730e3bda5836e2bc7941e30f5b91cb7,chase
+2_2735,AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework,2023,arXiv.org,,https://www.semanticscholar.org/paper/1a4c6856292b8c64d19a812a77f0aa6fd47cb96c,chase
+2_2736,LANGUAGE MODELS,2023,,,https://www.semanticscholar.org/paper/99832586d55f540f603637e458a292406a0ed75d,chase
+2_2737,you used crowdsourcing or conducted research with human subjects,,,,,chase
+2_2738,an autonomous agent,,Reflexion:,,,chase
+2_3112,BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation via Lens of Dynamic Interactions,2026,International Conference on Learning Representations,,https://www.semanticscholar.org/paper/ce766a34935aae467bf4b85b6a954993a777b578,chase
+2_3114,PrefixGuard: From LLM-Agent Traces to Online Failure-Warning Monitors,2026,arXiv.org,10.48550/arxiv.2605.06455,https://www.semanticscholar.org/paper/ed0e5a364c957932fc6b6fd2cb589be68eb972e4,chase
+2_3115,HARTS: Efficient Agentic Reinforcement Learning for Hybrid-Attention Models over Arbitrary Rollout Trees,2026,arXiv.org,10.48550/arxiv.2608.28158,https://www.semanticscholar.org/paper/2a7f335d3129457b882d5e8f906eec011d5b4a0b,chase
+2_3116,TRACE-ROUTER: Task-Consistent and Adaptive Online Routing for Agentic AI,2026,arXiv.org,10.48550/arxiv.2607.22465,https://www.semanticscholar.org/paper/8f363f51a041fd7e2ec5a3c676e7331cf467c893,chase
+2_3118,Open Agent Specification (Agent Spec) Technical Report,2025,arXiv.org,10.48550/arxiv.2510.04173,https://www.semanticscholar.org/paper/061912a37671ae4546d30d6a205c4126fd9f5a08,chase
+2_3119,LongCat-Flash-Thinking Technical Report,2025,arXiv.org,10.48550/arxiv.2509.18883,https://www.semanticscholar.org/paper/1d0e1d6538cb6c56787354f2aefbaa43a77d100b,chase
+2_3120,CallScreenBench: Benchmarking On-Device Models as Phone Secretaries,,,,https://www.semanticscholar.org/paper/ba67ce3cc5b560f1b9adaaae98d31c0c6fd9af8d,chase
+2_3124,### Optimizing Network Mode Preferences,,,,,chase
+2_3125,**check_data_restriction_status** - Checks if your phone has any data-limiting features active. Shows if Data Saver mode is on and whether background data usage is restricted globally,,,,,chase
+2_3126,"o4-mini, 2025",,OpenAI,,,chase
+2_3127,You are Ivan Hernandez,,You live in San Diego,,,chase
+2_3128,The goal is to continue the conversation until the task is complete,,,,,chase
+2_3129,OpenAI,,OpenAI o3 and o4-mini System Card,,,chase
+2_3130,Basic economy flights cannot be modified,,,,,chase
+2_3131,Evaluating Conversational Agents in a Dual-Control 2025,,aclanthology,,,chase
+2_3132,You are John Smith with phone number 555-123-2002,,You are currently at home in the United States,,,chase
+2_3133,toggle_data** - Turns your phone's mobile data connection ON or OFF,,,,,chase
+2_3134,If the booking user is a silver member: - 1 free checked bag for each basic economy passenger - 2 free checked bag for each economy passenger - 3 free checked bags for each business passenger,,,,,chase
+2_3135,"Claude 3.7 Sonnet, 2025",,Anthropic,,,chase
+2_3136,You mobile data is not working properly. It either stops working or is very slow. You want to fix it and get excellent internet speed on your phone,,,,,chase
+2_3137,**toggle_airplane_mode** - Turns Airplane Mode ON or OFF,,,,,chase
+2_3138,the exact same flight as your recent May 10 flight from ORD to PHL. You do not want any other flight,,,,,chase
+2_3139,You want to know the delivery status of your order W4284542,,that,,,chase
+2_3141,What Can Component-Replacement Evidence Establish? A Critical Scoping Review of Local Decisions in LLM Agents,2026,arXiv.org,10.48550/arxiv.2609.39989,https://www.semanticscholar.org/paper/2ab415d5292d0c303dc99f0edadb037fffea7165,chase
+2_3149,Claude sonnet 4.6 system card,2026,Anthropic,,,chase
+2_3150,2026b. Introducing GPT-5.4 mini and nano,2026,OpenAI Blog,,,chase
+2_3151,GuardAgent: Safeguard LLM Agents by a Guard Agent via Knowledge-Enabled Reasoning,2024,arXiv.org,10.48550/arxiv.2406.09187,https://www.semanticscholar.org/paper/bf050bcc3cc137b8057b30915b8183d4da99fdb7,chase
+2_3152,2025. τ 2 -Bench: Evaluating conversational agents in a dual-control,,environment. Preprint,,,chase
+2_3153,2026. Policy compiler for secure agentic systems,,arXiv,,,chase
+2_3154,2024. AgentDojo: A dynamic environment to evaluate prompt injection attacks and defenses for,,,,,chase
+2_3160,Tool-safe: Enhancing tool invocation safety of llm-based agents via proactive step-level guardrail and feed-back,2026,Preprint,,,chase
+2_3161,Minimal,2025,Critique d'art,10.4000/16q1v,https://www.semanticscholar.org/paper/2346788a55990c740530eac115420eb69fb56a04,chase
+2_3162,2025. Shield-agent: Shielding agents via verifiable safety policy reasoning,,Proceedings of the 42nd International Conference on Machine Learning (ICML),,,chase
+2_3163,Gates are outcome-framed,,,,,chase
+2_3164,2025a. Pro-gent: Securing ai agents with privilege control,,arXiv preprint,,,chase
+2_3165,"Intents from the policy, not just the tools. Include advisory/no-tool intents the policy describes and procedure-driven intents from any troubleshooting manual.",,Unify all policy documents into ONE flat intent taxonomy,,,chase
+2_3166,2024. Flowbench: Revisiting and benchmarking workflow-guided planning for llm-based agents,,Findings of the Association for Computational Lin-guistics: EMNLP 2024,,,chase
+2_3167,Classifier completeness. The main classify decision has one branch per intent + general (anything unsupported -> a non-transfer refusal exit) + transfer (must go to a human).,,Operations the policy forbids outright get NO,,,chase
+2_3168,"Cause coverage (enumerate explicitly). Wherever the policy enumerates the possible causes/conditions of a problem, list every one and name the node whose criterion handles it",,,,,chase
+2_3169,Graph sanity. Entry reaches every node; every node reaches an exit; decision branch labels/targets consistent; classifier covers all,,intents + general + transfer,,,chase
+2_3170,"A proactive verifier reads the WHOLE graph plus the full conversation each turn, tracks where each open request sits, and writes the agent's next-step remediation.",,Two things the graph must make enforceable,,,chase
+2_3171,2025. Contex-tual agent security: A policy for every purpose,,Proceedings of the 20th Workshop on Hot Topics in Operating Systems (HotOS 2025),,,chase
+2_3172,Shared subflows. Plan the identification subflow and a present_summary_and_confirm subflow,,,,,chase
+2_3173,Cover every WRITE tool. Each mutating tool is reachable through at least one intent subflow ending in its authorize -> verify pair,,,,,chase
+2_3174,open request requires a corrective action the graph gates inside another intent,,,,,chase
+2_3175,"Speaking to machines: A critical review of prompt engineering as a 21st-century competency, automatic optimization, and human-AI collaboration",2026-12-01,Array,10.1016/j.array.2026.101321,https://www.semanticscholar.org/paper/dcaac72485b24f8a856f2bf14bb57af2672b7593,chase
+2_3178,AI agent for carbon emission accounting and uncertainty analysis of Shanghai's electricity consumption,2026-06-01,Journal of Cleaner Production,10.1016/j.jclepro.2026.148689,https://www.semanticscholar.org/paper/7aec70e883895f9d2cf8e25f77e46957eaecb4f5,chase
+2_3196,2024. Triad: A framework leveraging a multi-role llm-based agent to solve knowledge base question,,answering,,,chase
+2_3197,2024a. Omagent: A multi-modal agent framework for complex video understanding with task divide-and-conquer,,,,,chase
+2_3198,Spatial and temporal evolving logic with LLM-augmented framework for completion of spatiotemporal knowledge graph,2027-01-01,Information Processing & Management,10.1016/j.ipm.2026.105078,https://www.semanticscholar.org/paper/2afdae81a6f9a129c88af9d46de4265a47c438cc,chase
+2_3202,Knowledge gap-aware proactive agents for multimodal discussion summarization,2026-12-01,Neurocomputing,10.1016/j.neucom.2026.135882,https://www.semanticscholar.org/paper/6af1ea71c1c361c667f2d9e16af32ee0caea042a,chase
+2_3206,An ICL–GraphRAG decision-support framework for context-aware stress detection and intervention recommendation: a vessel traffic service case study,2026-11-04,Journal of engineering design,10.1080/09544828.2026.2758062,https://www.semanticscholar.org/paper/6da7b3157aa32f43c549be4b560c6f858c8ead48,chase
+2_3207,"A comprehensive review of Artificial Intelligence in Qur'anic research: Trends, methods, challenges, and future directions",2026-11-01,Information Processing & Management,10.1016/j.ipm.2026.104870,https://www.semanticscholar.org/paper/23c279f5bc24ca2157d0db31d2fc6d3a56abe457,chase
+2_3208,A cognitive hierarchy-guided abstract forest knowledge base based on cognitive load theory,2026-11-01,Engineering applications of artificial intelligence,10.1016/j.engappai.2026.116241,https://www.semanticscholar.org/paper/23d5d39fc2ddd4471d59e01a4d5dae57ec3da171,chase
+2_3209,"Trustworthy generative artificial intelligence and large language models for Big Data: databases, mining, and ethics at scale",2026-11-01,Neural computing & applications (Print),10.1007/s00521-026-12561-7,https://www.semanticscholar.org/paper/48e12d1b63dbe3085b25ff9fa4323afcfb84ff18,chase
+2_3210,Hybrid Enterprise Data Intelligence with Lightweight On-Premise LLMs: Integrating Retrieval-Augmented Generation and Natural-Language-to-SQL,2026-11-01,Array,10.1016/j.array.2026.101476,https://www.semanticscholar.org/paper/d49dd8d55ea20a57774a14bf9f8c38d146cd91c0,chase
+2_3216,Large language models in mechanical design of mechatronic systems: A review,2026-10-01,Advanced Engineering Informatics,10.1016/j.aei.2026.104807,https://www.semanticscholar.org/paper/ae04adf108a3388875f32b089cabdae4c6b294b1,chase
+2_3219,Enterprise Conversational AI with Retrieval-Augmented Generation: A CRM Case Study,2026-09-24,Acta Informatica Pragensia,10.18267/j.aip.320,https://www.semanticscholar.org/paper/38d498aba2417919cfd3d78351a9f007dffc50ba,chase
+2_3225,"LLM4KGen: A framework for developing KG-based semantic applications with LLMs, RAG and AI agents",2026-09-01,Data & Knowledge Engineering,10.1016/j.datak.2026.102626,https://www.semanticscholar.org/paper/c2d1403f52517504c6d29885484253297805e557,chase
+2_3226,Decision-support for liquefied natural gas carrier port state control inspections based on knowledge graph enhanced retrieval-augmented generation,2026-09-01,Ocean Engineering,10.1016/j.oceaneng.2026.127400,https://www.semanticscholar.org/paper/9e36935ce719e53e6030b1dd1983fd0786343bda,chase
+2_3227,Relation-aware information bottleneck for few-shot knowledge graph completion,2026-09-01,Pattern Recognition Letters,10.1016/j.patrec.2026.09.039,https://www.semanticscholar.org/paper/0b9b13cecd0fd03e44f695b5949ee0689d8d0555,chase
+2_3235,"Triple Play: A framework for enhanced question answering reasoning with KG, LLM, and RAG",2026-07-01,Knowledge-Based Systems,10.1016/j.knosys.2026.116108,https://www.semanticscholar.org/paper/6e49d272f0a17b2f22d6bcee8dd9421ddebbfbff,chase
+2_3236,Stock time series prediction correction expert: A knowledge-guided stable multiple large language models enhancement method,2026-07-01,Decision Support Systems,10.1016/j.dss.2026.114723,https://www.semanticscholar.org/paper/b844c3d1191119b9b5fd3a7bdb6aee61e191eeb4,chase
+2_3237,Tensor decomposition with semantic adjustment and contrastive learning for temporal knowledge graph completion,2026-07-01,Information Systems,10.1016/j.is.2026.102775,https://www.semanticscholar.org/paper/e5f83e4f8ddf9ff3814b9a8cc767397c6783ce17,chase
+2_3238,Large language models for fault diagnosis in smart manufacturing: A comprehensive review,2026-07-01,Intelligent Systems with Applications,10.1016/j.iswa.2026.200714,https://www.semanticscholar.org/paper/81057eea713bf89d371b220cf20d453e10d65192,chase
+2_3243,Explainable academic advising via category-routed knowledge graph retrieval and generation,2026-06-01,Applied intelligence (Boston),10.1007/s10489-026-07300-3,https://www.semanticscholar.org/paper/fa603af3a18878d02331315ff5f6bd9c9527cf67,chase
+2_3251,Empowering the Tail: Adaptive Semantic Neighborhood Enhancement for Long-Tail Reasoning in Temporal Knowledge Graphs,2026-05-03,"IEEE International Conference on Acoustics, Speech, and Signal Processing",10.1109/icassp55912.2026.11464990,https://www.semanticscholar.org/paper/03d81a37420997cf5755ecc641d9ff7c08faaac5,chase
+2_3252,Completing knowledge graph via multi-geometric with metric alignment and curvature scheduling,2026-05-01,Knowledge-Based Systems,10.1016/j.knosys.2026.116221,https://www.semanticscholar.org/paper/abd053f7b4cde10a6d39a6aa75313748687847ea,chase
+2_3255,Nexarag: Democratizing Reproducible Knowledge Graph Contexts for LLM Research,2026-04-25,Journal of Open Source Software,10.21105/joss.09910,https://www.semanticscholar.org/paper/f562d1e571e229d9d2a4f9aa71bc8051bd8e563d,chase
+2_3265,Privacy protection in RAG: A novel method and evaluation framework,2026-04-01,Information Processing & Management,10.1016/j.ipm.2025.104505,https://www.semanticscholar.org/paper/81109caef7c6386f4e52f7807b8a4a69bc919476,chase
+2_3270,Knowledge-enhanced AI models for domain-specific application: a survey,2026-03-03,Science China Information Sciences,10.1007/s11432-025-4635-0,https://www.semanticscholar.org/paper/ceb2577f6131a9c2e2f8a17c21104079672d423a,chase
+2_3271,Text-free inductive knowledge graph embedding via meta graph-based prompt learning,2026-03-01,Information Processing & Management,10.1016/j.ipm.2025.104460,https://www.semanticscholar.org/paper/3214435f392ea8f9965c8aa7da84935a47b7888a,chase
+2_3279,Ontology-enhanced RAG for a personalised and sustainable food advisory system,2026-02-01,Data & Knowledge Engineering,10.1016/j.datak.2026.102579,https://www.semanticscholar.org/paper/ee2e39ddd51f64fad9195dd7ce248a0a277feb66,chase
+2_3293,ComCon: Complementary-contradictory regularization for multimodal knowledge graph completion,2025-12-01,Information Fusion,10.1016/j.inffus.2025.104016,https://www.semanticscholar.org/paper/ab1b54166e21e95c25823ed2f60b7bf1060b477f,chase
+2_3294,"Finder, Evaluator, Explainer, Generator (FEEG): A Bloom's taxonomy-based query classification framework for LLMs and generative AI",2025-12-01,Expert systems with applications,10.1016/j.eswa.2025.130755,https://www.semanticscholar.org/paper/ff4518aaec0eb05d59b243710941336bdbdb63b0,chase
+2_3295,Pythia-RAG: Retrieval-augmented generation over a unified multimodal knowledge graph for enhanced QA,2025-12-01,Knowledge-Based Systems,10.1016/j.knosys.2025.115200,https://www.semanticscholar.org/paper/5f5d68255f43bde364870485d16048675c3659a9,chase
+2_3296,The blueprint of a new fact-checking system: A methodology to enrich RAG systems with new generated datasets,2025-12-01,Computers & electrical engineering,10.1016/j.compeleceng.2025.110746,https://www.semanticscholar.org/paper/b8b1ebfb1ca78e1cf08ef90e2e21012b817ec4fe,chase
+2_3303,Structured reflective reasoning for precise medical knowledge graph retrieval augmented generation,2025-11-15,Health Information Science and Systems,10.1007/s13755-025-00390-2,https://www.semanticscholar.org/paper/5138c446b3e36c5012c0bb2d41abaff8185fadb3,chase
+2_3313,Research on Intelligent Operation and Maintenance System Based on User Experience Perception and GenAI-Taking University Operation Platform as an Example,2025-11-07,2025 International Conference on Intelligent Education and Intelligent Research (IEIR),10.1109/ieir67391.2025.11491385,https://www.semanticscholar.org/paper/5c6ca18dd6646321c386ecc977f30a1a3c136f8d,chase
+2_3314,A graph-guided LLM prompting for supply-demand reasoning in substation flood prevention,2025-11-01,Knowledge-Based Systems,10.1016/j.knosys.2025.115004,https://www.semanticscholar.org/paper/cf01d0ed0272825d81b58879d98454830ccc4e18,chase
+2_3315,Knowledge graph and large language model integration with focus on educational applications: A survey,2025-11-01,Neurocomputing,10.1016/j.neucom.2025.131230,https://www.semanticscholar.org/paper/16a825d9918ac85455a4786adf4e624daad134e9,chase
+2_3327,Knowledge graph question generation based on crucial semantic information,2025-10-01,Data & Knowledge Engineering,10.1016/j.datak.2025.102529,https://www.semanticscholar.org/paper/7952ad2978b13b6c6674664e9b0ae3dec386d07f,chase
+2_3328,Efficient cluster-guided key timestamp discovery for temporal knowledge graph completion,2025-10-01,Knowledge-Based Systems,10.1016/j.knosys.2025.114537,https://www.semanticscholar.org/paper/0e611e664391143a027859948b27f082d515ea31,chase
+2_3331,Industrial knowledge graph completion method based on dynamic self-attention mechanism,2025-09-26,ACM Cloud and Autonomic Computing Conference,10.1109/cac67268.2025.11486625,https://www.semanticscholar.org/paper/d518d0f294aeb8b322ac0c50d23aa96d40c16ee4,chase
+2_3348,Ontology-Guided Knowledge Graph Retrieval for Multi-Hop and Cross-Granularity Store Fulfillment Queries,2025-07-13,Annual International ACM SIGIR Conference on Research and Development in Information Retrieval,10.1145/3726302.3731964,https://www.semanticscholar.org/paper/d627aea77cc14ef5c5244c22edbea0cce98ae19a,chase
+2_3354,Mitigating privacy risks in Retrieval-Augmented Generation via locally private entity perturbation,2025-07-01,Information Processing & Management,10.1016/j.ipm.2025.104150,https://www.semanticscholar.org/paper/f4a79f6316aa979f5fb2c227e6d49a3e7f9df28a,chase
+2_3361,Intermediate-task transfer learning for Indonesian NLP tasks,2025-06-01,Natural Language Processing Journal,10.1016/j.nlp.2025.100161,https://www.semanticscholar.org/paper/d25063f4f993ed29b81c611b2bd2821b61c2c72e,chase
+2_3365,A dynamic graph attention network with contrastive learning for knowledge graph completion,2025-05-28,World wide web (Bussum),10.1007/s11280-025-01352-0,https://www.semanticscholar.org/paper/c96fa49b88ff5584be22d6c6f75bc4eed7f5b06a,chase
+2_3379,Big data fusion with knowledge graph: a comprehensive overview,2025-04-21,Applied intelligence (Boston),10.1007/s10489-025-06549-4,https://www.semanticscholar.org/paper/4b4277650f18f9948c2358cbf7d79ca43228c813,chase
+2_3388,Law GraphRAG: An Advanced Legal Question-Answering System,2025-03-28,2025 5th International Conference on Artificial Intelligence and Industrial Technology Applications (AIITA),10.1109/aiita65135.2025.11047851,https://www.semanticscholar.org/paper/55152927f926f54edf3b68fc81cd380bd8597777,chase
+2_3396,Retrieval-Augmented Generation-aided causal identification of aviation accidents: A large language model methodology,2025-03-01,Expert systems with applications,10.1016/j.eswa.2025.127306,https://www.semanticscholar.org/paper/de083ef71c53175f89652db5125956b1dc19447e,chase
+2_3419,Procedural knowledge management in Industry 5.0: Challenges and opportunities for knowledge graphs,2024-12-01,Journal of Web Semantics,10.1016/j.websem.2024.100850,https://www.semanticscholar.org/paper/e57706e9fc64b4b9f0900cd26f4143081e1b2773,chase
+2_3429,Enhancing Dietary Supplement Question Answer via Retrieval-Augmented Generation (RAG) with LLM,2024-09-12,medRxiv,10.1101/2024.09.11.24313513,https://www.semanticscholar.org/paper/3f9bdc8dc66c3e1b6fe58635a3c6ce4e2ce362bf,chase
+2_3438,Knowledge-Enhanced Conversational Agents,2024-05-01,Journal of Computational Science and Technology,10.1007/s11390-024-2883-4,https://www.semanticscholar.org/paper/b791bbb0d439dff4be280e558cb801d001ba8592,chase
+2_3443,CyVerACT: An Agentic Cypher Translation Workflow over Knowledge Graphs,2026,Information Processing & Management,10.1016/j.ipm.2026.104836,https://www.semanticscholar.org/paper/e9d29b3b5236cd4f35ff8829c63b99aecd423510,chase
+2_3446,Structured Summaries for Retrieval-Augmented Generation in Portuguese-Language Consumer Complaints,2026,International Conference on Computational Processing of the Portuguese Language,,https://www.semanticscholar.org/paper/677a3e48aa4961fe310cc6d4f1d2de7789a4cf64,chase
+2_3452,Unifying Large Language Models and Knowledge Graphs for Question Answering: Recent Advances and Opportunities,2025,International Conference on Extending Database Technology,,https://www.semanticscholar.org/paper/ca6dfc91d4cca2f4677a68d8301c1928bb08519e,chase
+2_3453,UniAsk: AI-powered search for banking knowledge bases,2025,International Conference on Extending Database Technology,10.48786/edbt.2025.89,https://www.semanticscholar.org/paper/67cc9a122cab69745ee9f3559703cc04f481bfe9,chase
+2_3454,PlainQAFact: Automatic Factuality Evaluation Metric for Biomedical Plain Language Summaries Generation,2025,arXiv.org,10.48550/arxiv.2503.08890,https://www.semanticscholar.org/paper/40483322e34f1e335edb7ee14f292a270736ca39,chase
+2_3456,Generating Commonsense Reasoning Questions with Controllable Complexity through Multi-step Structural Composition,2025,International Conference on Computational Linguistics,,https://www.semanticscholar.org/paper/839edfc4494ba8b0954104375199544218db064c,chase
+2_3457,Align-GRAG: Reasoning-Guided Dual Alignment for Graph Retrieval-Augmented Generation,2025,arXiv.org,10.48550/arxiv.2505.16237,https://www.semanticscholar.org/paper/d884c4d077aa3b94809472c10928e7b90ff2735a,chase
+2_3459,GraphRAG on Technical Documents - Impact of Knowledge Graph Schema,2025,Trans. Graph Data Knowl.,10.4230/tgdk.3.2.3,https://www.semanticscholar.org/paper/0657956eb6421287d2d157f494900bd031543d48,chase
+2_3460,Towards a FAIR knowledge graph-based conversational agent for exploring agroforestry research,2025,International Conference on Semantic Systems,,https://www.semanticscholar.org/paper/b5261f07b0f6fb08c021ec585217031349a08136,chase
+2_3461,GraphCompliance: Aligning Policy and Context Graphs for LLM-Based Regulatory Compliance,2025,arXiv.org,10.48550/arxiv.2510.26309,https://www.semanticscholar.org/paper/e14ea8e7ccb127efad4434984a36b0b6bff53c5d,chase
+2_3462,A hybrid knowledge-based machine learning approach for ticket classification in the AWS cloud,2025,International Conference on Knowledge-Based Intelligent Information & Engineering Systems,10.1016/j.procs.2025.09.605,https://www.semanticscholar.org/paper/54d6e34cf14881e89f923fa7816a9b7969a366da,chase
+2_3464,LLMKG＋: Systematically improving knowledge quality and coverage in KGs using LLMs - A case study in medical domain,2025,AI Open,10.1016/j.aiopen.2025.11.003,https://www.semanticscholar.org/paper/04bf95483d49a8a8579876cf61784d70a94ec2ad,chase
+2_3465,Unveiling Stereotypes: Combining Knowledge Graphs and LLMs for Implied Stereotype Generation,2025,Italian Conference on Computational Linguistics,,https://www.semanticscholar.org/paper/1c278d5c1334fadffe678ce86bdc9b2bc2d82eca,chase
+2_3466,Legal Document Query Language: Conceptualizing Linguistic Commands for AI Assistants in Civil Appeal Proceedings,2025,Sistemi Evoluti per Basi di Dati,,https://www.semanticscholar.org/paper/88af83e66fc7705d739435a3bcf7e0fe1ae5c7b3,chase
+2_3469,Knowledge Graph-Enhanced Retrieval Augmented Generation for E-Commerce,2024,RAGE-KG@ISWC,,https://www.semanticscholar.org/paper/e7910fc7a2949cca8101a60ca428553940544a04,chase
+2_3470,"SIGMOD Officers, Committees, and Awardees",,,,https://www.semanticscholar.org/paper/0f8778958dff33bf60fd52a478605b9a784fa3a2,chase
+2_3471,Structured Dialogue Reﬁnement: Building Retrieval-Augmented Question Answering on Goal-Oriented Dialogues,,,,https://www.semanticscholar.org/paper/2a8d47e81977a278bbf26d7fa239d33867e7e456,chase
+2_3475,Think-on-Graph: Deep and Responsible Reasoning of Large Language Model with Knowledge Graph,2023,arXiv.org,10.48550/arxiv.2307.07697,https://www.semanticscholar.org/paper/119601712acbe6ee133a1744f0970190c4195519,chase
+2_3476,ChatGPT is not Enough: Enhancing Large Language Models with Knowledge Graphs for Fact-aware Language Modeling,2023,arXiv.org,10.48550/arxiv.2306.11489,https://www.semanticscholar.org/paper/d89d8c93f62e66f8f22f0fbbddc688fb4017a15d,chase
+2_3477,Qdrant Team,,Qdrant - Vector Database,,,chase
+2_3478,2024. Jira | Issue & Project Tracking Software,,www,,,chase
+2_3479,2023.Gpt-4technicalreport,,arXiv preprint,,,chase
+2_3480,2023. Mindmap: Knowledge graph prompting sparks graph of thoughts in large language models,,arXiv preprint,,,chase
+2_3494,"Conversation History : A sequence of user/agent interactions leading to the current state, ending with a user message to respond to",,,,,chase
+2_3495,your insight suggests,,l s,,,chase
+2_3496,different_context_or_information,,,,,chase
+2_3497,Your task is to produce a response to the latest state of the interaction,,,,,chase
+2_3498,Review the provided interaction events to discern the most recent state of the interaction between the user and the agent,,,,,chase
+2_3499,Success Criteria : Conditions that must be satisfied for the response to be considered correct and aligned 11,,,,,chase
+2_3500,AVOID REPEATING YOURSELF,,looping,,,chase
+2_3501,"the provided tool , assign a score from 1 to 10 to indicate its usefulness at this time , where a higher score indicates that the tool call should execute",,,,,chase
+2_3502,"Actions that forbid certain behaviors are generally considered continuous , as they must be upheld across multiple messages to ensure consistent adherence",,,,,chase
+2_3503,Only re-apply these if the condition ceased to be true earlier in the conversation before being fulfilled again in the current context,,,,,chase
+2_3504,Behavioral Guidelines: A collection of conditional instructions in the form of “When ⟨ X ⟩ Then ⟨ Y ⟩ ” statements,,,,,chase
+2_3505,"For any tool with a score of 5 or higher , provide the arguments for activation , following the format in its description",,,,,chase
+2_3506,Parlant: an open-source AI agent Framework,,parlant.io,,,chase
+2_3507,DO NOT HALLUCINATE: Do not state factual information that you do not know or are not sure about,,,,,chase
+2_3508,instructions_broken_only_due_to_prioritization,,,,,chase
+2_3509,"Ensure each tool call relies only on the immediate context and staged calls , without requiring other tools not yet invoked , to avoid dependencies",,,,,chase
+2_3510,"Agent Configuration : Profile description, behavioral guidelines, available tools, and domain lexicon",,,,,chase
+2_3511,"Call Duplication Prevention: The system avoids calling a tool with identical arguments more than once, unless there is a clear justification, such as refreshing potentially outdated information",,,,,chase
+2_3512,"Available Tools: Tools attached to active guidelines, each with its own parameter requirements and descriptions",,,,,chase
+2_3513,"Check for Prior Action: Determine whether the condition has already been addressed , i.e., whether it applied in an earlier state and its corresponding action has already been performed",,,,,chase
+2_3514,Interaction History: All past messages and tool call results,,,,,chase
+2_3515,is_missing_part_cosmetic_or_functional,,,,,chase
+2_3516,"Avoid calling a tool with the same arguments more than once , unless clearly justified by the interaction",,,,,chase
+2_3517,a guideline ’s condition has multiple requirements,,,,,chase
+2_3518,prioritization_rationale,,Necessary only,,,chase
+2_3519,"instructions_broken_due_to_missing_data "": <BOOL , optional. Necessary only if instructions_broken_only_due_to_prioritization is true >",,,,,chase
+2_3520,Each tool may be called multiple times with different arguments,,,,,chase
+2_3521,"Always abide by the following general principles (note these are not the ""guidelines"". The guidelines",,,,,chase
+2_3522,LangGraph: Build resilient language agents as graphs (2025),,github,,,chase
+2_3523,"GENERAL BEHAVIOR: Craft responses that feel natural and human - like. Keep them concise and polite , striking a balance between warmth and brevity without becoming overly verbose",,,,,chase
+2_3524,remember that the guidelines reflect the explicit wishes of the business you represent. Deviating from them should only occur if doing so does not put the business at risk,,,,,chase
+2_3525,LangChain (2022),,github.com/langchain-ai,,,chase
+2_3526,"a guideline explicitly prohibits a specific action (e.g., ""never do X""), you must not perform that action , even if requested by the customer or supported by an insight",,,,,chase
+2_3527,Active Guidelines: The set of guidelines determined to be active by the Guideline Proposer,,,,,chase
+2_3528,actions dictating one -time behavior,,,,,chase
+2_3529,Agent Profile & Domain Lexicon: Contextual information about the agent’s role and terminology,,,,,chase
+2_3539,Each section represents a node with its tools and description,,,,,chase
+2_3540,The retrieval of your billing information indicates that it's currently under review. This means there may be some discrepancies being checked by the billing department,,,,,chase
+2_3541,User: That 's okay,,,,,chase
+2_3542,"If asked for information not specified in your context , politely mention you don 't have that information",,,,,chase
+2_3543,"Ensure the user journey is done before sending the ""<quit >"" token. Do not end prematurely.",,Dynamic-Prompt-Agent,,,chase
+2_3544,user: I'd like to use a Credit Card for the payment. Could you now help me with the order validation using the order ID AB123C4567D?,,,,,chase
+2_3545,Keep track of the section you are in and the tools available to you. Do not mix tools or descriptions from different sections,,,,,chase
+2_3546,Give the parameter value listed in the seed along with your request in every message,,,,,chase
+2_3547,"Step 2: If the creditReport status is 'available ', proceed to analyze the credit score using the Credit Score Analysis tool",,,,,chase
+2_3548,"Step 3: If the creditReport status is 'unavailable ', terminate the credit score evaluation process and notify the applicant about the inability to fetch the credit report",,Tools: - Credit Report Fetching,,,chase
+2_3549,Include at least **5 nodes with conditional pathways** based on API responses,,,,,chase
+2_3550,Only information available in your user seed can be used in the conversation. If there are parameters missing it means you do not have them,,,,,chase
+2_3551,The user journey can move in one or more steps at a time,,,,,chase
+2_3552,"If the agent asks to proceed with a task or action after all steps in the goal are completed , Strictly say ""No "" and do not proceed with the task",,End the,,,chase
+2_3553,Stayfocused on your goal but be natural in conversation,,,,,chase
+2_3554,-Step 1: Collect the applicant 's data ensuring that all necessary fields are populated,,,,,chase
+2_3555,I have these details,,validate and process the order,,,chase
+2_3556,Sections are separated by long lines (-----),,,,,chase
+2_3557,Ensure that the graph is logically consistent and complete,,,,,chase
+2_3558,"To review your initial application , I'll need to verify your identity as part of the process . Let 's start by confirming your identity using the applicant ID you provided",,,,,chase
+2_3559,Do not make additional tool calls if not explicitly requested by user,,,,,chase
+2_3560,"Send a special token ""<quit >"" after you and the assistant have exchanged goodbyes at end of conversation",,Do not send the message along with other text,,,chase
+2_3561,"Before sending the ""<quit >"" token , mention all the tasks you were supposed to complete to the agent by referencing the user seed",,,,,chase
+2_3562,Do not repeat information that is already provided in the chat,,,,,chase
+2_3563,"user: Great , thank you! I would like to evaluate my credit score next. Can you fetch the credit report for me using my applicant ID, which is user789?",,,,,chase
+2_3564,"If you notice some parameters missing , it means you do not have them. DO NOT create your own values. Explain to the assistant that you do not have that information",,,,,chase
+2_3565,Great! Could you please provide me with the following details to get started with your order?,,,,,chase
+2_3566,-Step 1: Utilize the Credit Report Fetching tool to obtain the applicant 's credit report by providing the applicant 's alphanumeric ID (applicantId). Ensure that the creditReport status is either,,,,,chase
+2_3567,"The graph should include **multiple pathways and conditions**, with ** approximately {node_count} nodes**",,,,,chase
+2_3568,"Some nodes must include multiple tools , and these tools should depend on the results of previous tools within the same node",,,,,chase
+2_3569,End the conversation naturally once your goal is achieved or if it's clear it cannot be achieved,,,,,chase
+2_3570,"Would you like me to proceed to the next step , which involves evaluating your credit score?",,,,,chase
+2_3571,"Ineachturnofthe chat , explicitly mention what you want to achieve or ask for",,drive the,,,chase
+2_3572,Step 2: Validate the collected data against predefined criteria to identify any discrepancies or missing information,,,,,chase
+2_3573,"After every tool use , communicate the result to the user and proceed if user requests it",,,,,chase
+2_3574,"For further assistance or clarification about this review , I recommend contacting our billing support team directly. They will provide detailed information and any necessary next steps",,,,,chase
+2_3575,Description: This node evaluates an applicant 's credit score by fetching the credit report and analyzing the score provided within it,,,,,chase
+2_3576,Conditions from the previous node must be satisfied before proceeding to the next section,,,,,chase
+2_3577,CrewAI Inc. 2023,,Crewai,,,chase
+2_3578,A Illustrative Examples for Journey Bench Components A.1 Example User Seed Below is an example of a user seed guiding the simulated user,,,,,chase
+2_3579,What specific information would you like to review or verify about your application?,,,,,chase
+2_3580,Think out step by step and generate a plan of the graph to generate that fits all the requirements,,,,,chase
+2_3581,Description: Conduct an initial review of the applicant 's information to ensure completeness and validity before proceeding with further processing,,,,,chase
+2_3582,Ensure that every node (except the starting node with ` id: 1 ` ) has at least one incoming edge,,,,,chase
+2_3583,Payment Method**,,,,,chase
+2_3584,Following are the user parameters that you can use in your responses:{ user_info},,,,,chase
+2_3585,Warning: Never provide user information that is not present in user information section. Do not create your own values. Do not collude with the assistant to create values,,,,,chase
+2_3586,Your identity has been successfully verified,,,,,chase
+2_3587,user: Hi! I want to get started with the loan application process. Can you begin with the initial application review? My applicant ID is user789,,,,,chase
+2_3600,Crewai: Framework for orchestrating role-playing ai agents,,:/,,,chase
+2_3601,Semantic kernel: Multi-agent orchestration,,:/,,,chase
+2_3602,Agent development kit,,/,,,chase
+2_3603,Langgraph: Build resilient language agents as graphs,,github,,,chase
+2_3604,If no challenging moments,,cap at,,,chase
+2_3605,Consistency: Did the agent maintain coherent state across the conversation?,,,,,chase
+2_3606,Openai agents,,sdk,,,chase
+2_3611,3: Offline policy-to-graph construction,,,,,chase
+2_3612,"Semantic authoring produces a source-grounded procedural plan, while topology checks, compilation, and validation constrain the plan before human review",,Smart Dispute,,,chase
+2_3621,How we built our multi-agent research system,2025,Anthropic,,,chase
+2_3622,Benchmarking multi-agent architectures,2025,Blog post,,,chase
+2_3624,"The uncapped arm uses the three cells at or below 45% and the extension the same three, each with three seeds;",,"the uncapped arm, excluding the 6 telecom × gpt-5-nano episodes in which plan",,,chase
+2_3625,The qwen3.5-9b SAS values were computed by a collaborator; the per-episode files needed for the paired intervals of two of its cells are not held by us,,,,,chase
+2_3626,A write followed by a compensating revert leaves the database unchanged and is invisible to the primary measure; three such candidates in the pilot run are listed for hand adjudication,,,,,chase
+2_3627,The 56% plan-parse failure rate of qwen3.5-4b is a property of that model under our parser; a parser that completes a missing closing brace is an obvious post hoc variant and was not run,,,,,chase
+2_3628,"The reasoning-only sensitivity meter cannot split 1.2% of gate-run output tokens, whose calls carry no details block; the primary meter still counts them",,,,,chase
+2_3629,"The open-weight rungs run on non-standard stacks: a local 4-bit server, and an unpinned hosted route that did not enforce the cap on reasoning tokens",,,,,chase
+2_3630,The judge model is pinned; the secondary measure depends on it,,,,,chase
+2_3652,The ethical evaluation of large language models and its optimization,2025-01-10,AI and Ethics,10.1007/s43681-024-00654-9,https://www.semanticscholar.org/paper/28d16b71e154cb59f394b4c6fe2fbd823a2192eb,chase
+2_3656,FlowSwitch: A State-Aware Framework for Workflow Transitions in Adaptive Dialogue Agents,2026,International Workshop on Spoken Dialogue Systems Technology,,https://www.semanticscholar.org/paper/34c45b83c3307092623f301100829f459b830ca5,chase
+2_3659,Multi-Agentic Workﬂows and Long-Term Memory Use Cases in AI-Builder,,,,https://www.semanticscholar.org/paper/45b78eae585f2a93e328f1750df5ba6df977c61b,chase
+2_3672,MetaGPT: Meta Programming for Multi-Agent Collaborative Framework,2023-08-01,arXiv.org,10.48550/arxiv.2308.00352,https://www.semanticscholar.org/paper/703035b483c181953de1b55b5fd59cd4cd4cf211,chase
+2_3678,2023. Communicative agents for software development,,"CoRR , abs/",,,chase
+2_3679,2023a Tree of thoughts: Deliberate problem solving with large language models,,NeurIPS,,,chase
+2_3680,Zapier | automation makes you move forward,,,,,chase
+2_3681,"! I'm looking to depart on April 5th, anytime in the morning. No specific airline preferences; I'm just looking for the best combination of price and travel time",,,,,chase
+2_3682,"reserve_flight(flight_id, user_id, user_name",,,,,chase
+2_3683,2023. GLM-130B: an open bilingual pre-trained model,,ICLR,,,chase
+2_3684,2023b. Agentbench: Evaluating llms as agents,,"CoRR , abs/",,,chase
+2_3685,"Thanks for all your help! Agent:Response: You're welcome, Johnathan! If you need any more assistance in the future, feel free to reach out. Have a",,great,,,chase
+2_3686,"Action: xxx (the function name to be called, do not add the prefix ""functions.""",,,,,chase
+2_3687,(a) Single-Scenario,,,,,chase
+2_3688,inform_reservation_success(reservation_result),,,,,chase
+2_3689,2023b. Gpt-4 technical report,,arXiv preprint,,,chase
+2_3690,"(a) Please carefully read the entire content of the user profile, focusing particularly on the user's background and targets",,,,,chase
+2_3691,user_wants_to_book_another,,,,,chase
+2_3759,"Complete Cyclic Subtask Graphs for Tool-Using LLM Agents: Flexibility, Cost, and Bottlenecks in Multi-Agent Workflows",2026,arXiv.org,10.48550/arxiv.2604.22820,https://www.semanticscholar.org/paper/af61c1973f4c9b20d3479301dbde00ca7ccb742d,chase
+2_3761,"When ""Must"" Becomes ""Maybe"": Constraint Weakening in LLM Agent Workflows",2026,arXiv.org,10.48550/arxiv.2608.24569,https://www.semanticscholar.org/paper/0a37156c3e7e4b02d8538edb2cbadc8b573a4d37,chase
+2_3766,Are Agents Just Automata? On the Formal Equivalence Between Agentic AI and the Chomsky Hierarchy,2025,arXiv.org,10.48550/arxiv.2510.23487,https://www.semanticscholar.org/paper/1b1e8cfe49ead048ec0fe87c4cb304893d595b0b,chase
+2_3767,Leveraging Interactive Generative AI for Enhancing Intuitive Learning,,,,https://www.semanticscholar.org/paper/46694aabd9e0e71e3cf7397ccfb0563a6981a442,chase
+2_3768,Journal of Pathology Informatics,,,,https://www.semanticscholar.org/paper/fc1296ef38ca52dc7f3b1505f7a2fda0c207773d,chase
+2_3796,PoisonedRAG: Knowledge Poisoning Attacks to Retrieval-Augmented Generation of Large Language Models,2024,arXiv.org,10.48550/arxiv.2402.07867,https://www.semanticscholar.org/paper/5c204b2421d05b83d3c96a6c515cc03143073935,chase
+2_3797,Training Language Model Agents without Modifying Language Models,2024,arXiv.org,10.48550/arxiv.2402.11359,https://www.semanticscholar.org/paper/2024c306de13395ebf723ecb89fafb9dbe309f99,chase
+2_3798,Skeleton-of-Thought: Large Language Models Can Do Parallel Decoding,2023,arXiv.org,10.48550/arxiv.2307.15337,https://www.semanticscholar.org/paper/3d473cbb7a377cf960abff31748a1a39bb6c7d7c,chase
+2_3799,Reflexion: an autonomous agent with dynamic memory and self-reflection,2023,arXiv.org,,https://www.semanticscholar.org/paper/46299fee72ca833337b3882ae1d8316f44b32b3c,chase
+2_3800,Targeted Hyperparameter Optimization with Lexicographic Preferences Over Multiple Objectives,2023,International Conference on Learning Representations,,https://www.semanticscholar.org/paper/c90b845f86dd8389d971a176184e6ad6b00ad7b8,chase
+2_3801,Action: execute[find /testbed -name ”*,,php” -type f -exec cat + — wc -l],,,chase
+2_3802,paper at COLM 2024,,conference,,,chase
+2_3803,Smot: Think in state machine,,arXiv preprint,,,chase
+2_3804,Expert preference genes for optimization-model specification in engineering decision support: Versioned executable review rules for language-model formulation of mixed-integer programs,2027-02-01,Engineering applications of artificial intelligence,10.1016/j.engappai.2026.116810,https://www.semanticscholar.org/paper/02b5a145f0b5c414ed62f1251d71c8707d75c12a,chase
+2_3805,Adaptive agentic security knowledge graphs with temporal augmentation for cybersecurity reasoning,2027-01-01,Engineering applications of artificial intelligence,10.1016/j.engappai.2026.116738,https://www.semanticscholar.org/paper/33126363726e5bf91f1354965c29bdf1fe24011e,chase
+2_3828,Derivation-relative structural admissibility for pre-execution control of LLM-agent workflows,2026-12-01,Array,10.1016/j.array.2026.101426,https://www.semanticscholar.org/paper/dd3cd71bb2c89c94f3e4107b210945bd27fab1f6,chase
+2_3830,"Orchestration-Level Prompt-Injection Defense for Multi-Agent LLM Systems: Placement, Linguistic Limits of Detection, and Measurement Reliability",2026-12-01,Natural Language Processing Journal,10.1016/j.nlp.2026.100245,https://www.semanticscholar.org/paper/6c2afc45b136624a35adbb49ee54e42961e1d4a5,chase
+2_3831,Checking Large Language Model Outputs Before They Become State: Part I: The Problem and the Admission Gate,2026-12-01,Computer,10.1109/mc.2026.3675280,https://www.semanticscholar.org/paper/4506335dc36dd69d2b0b9a246e94fbe5d4c436eb,chase
+2_3855,Digital Revenants: Voices of the Dead in the Age of AI,2026-11-03,Society,10.1007/s12115-026-01330-w,https://www.semanticscholar.org/paper/2d7eca7ac865802cc3e5e0f40219036d857dd8ce,chase
+2_3856,Risk-Decomposed Decision Support for High-Stakes Industrial Diagnosis: Externalized Routing and Report Verification,2026-11-01,Results in Engineering,10.1016/j.rineng.2026.114355,https://www.semanticscholar.org/paper/2bfb90096d98b42ae525ad13313a17490331749a,chase
+2_3868,Prompt Injection: attacks for cybersecurity analysis using Large Language Models (LLMs),2026-10-15,Journal of Innovations in Computer Science and Trends in IT,10.68578/jicst.3.2.2026.83-97,https://www.semanticscholar.org/paper/3468eff5f827e96813b0b48dba10b2969d3bd902,chase
+2_3891,Fuzzy-gated verification of LLM agents for industrial fault diagnosis: An evolutionary-optimized closed-loop framework,2026-10-01,Applied Soft Computing,10.1016/j.asoc.2026.116560,https://www.semanticscholar.org/paper/012b9462a310cff8c4083f1d6543db9743bec66e,chase
+2_3892,Vulnerabilities in autonomous execution: A survey of security threats and defenses in LLM-driven agentic and multi-agent systems,2026-10-01,Knowledge-Based Systems,10.1016/j.knosys.2026.117001,https://www.semanticscholar.org/paper/a6c42b0164a331819d421f1becc349495f53dfc5,chase
+2_3897,A context-centered framework for optimizing LLM safety guardrails in low-resource and underrepresented linguistic settings,2026-10-01,Intelligent Systems with Applications,10.1016/j.iswa.2026.200732,https://www.semanticscholar.org/paper/98f755ff81463d9bd5bd3e6a2f38c0a56c60c54e,chase
+2_3898,"From Screening to Authorisation: A Multi-Model Execution-Level Evaluation of Tool-Injection Risk, Blocking, and Utility",2026-10-01,Expert systems with applications,10.1016/j.eswa.2026.134910,https://www.semanticscholar.org/paper/905dbde53d3dcd5a4a32b43ef926f4accfd47eba,chase
+2_3933,AgentOps Pattern Catalogue: Architectural patterns for safe and observable operations of foundation model-based agents,2026-09-01,Information and Software Technology,10.1016/j.infsof.2026.108307,https://www.semanticscholar.org/paper/9e7f651d18746d689d3817c2966103f34cb36617,chase
+2_3960,Safety and security of large language models in healthcare,2026-08-01,Nature,10.1038/s41586-026-10687-1,https://www.semanticscholar.org/paper/b806403bb0e636712e78a32022616d50b26268bc,chase
+2_3966,Cloud Security Risks and Defense Architecture for Agentic AI Systems in Enterprise Environments,2026-07-30,2026 International Conference on Emerging Technologies in Computing and Communication (ETCC),10.1109/etcc69750.2026.11681999,https://www.semanticscholar.org/paper/1de030de1edc8470e9aca7fb08677ba3f3414db0,chase
+2_3977,Deterministic governance for generative systems: a policy-aligned runtime for validating AI outputs,2026-07-13,AI and Ethics,10.1007/s43681-026-01172-6,https://www.semanticscholar.org/paper/6e9116c4c40c0059fd173ab011eddedf20037690,chase
+2_3993,Separating intent from execution: A defense-in-depth security architecture for LLM-based multi-agent systems,2026-07-01,Expert systems with applications,10.1016/j.eswa.2026.133781,https://www.semanticscholar.org/paper/c73bfc77d3090c023f18569bd9c157631d7c93fe,chase
+2_4005,Open Weight AI Models Require Proportional Evaluation Approaches,2026-06-18,arXiv.org,10.48550/arxiv.2606.19890,https://arxiv.org/abs/2606.19890,chase
+2_4117,No skin in the game: why agentic AI requires principal-agent governance,2026-03-15,AI and Ethics,10.1007/s43681-026-01067-6,https://www.semanticscholar.org/paper/d06c6d9b273d658559105088a4851155e8da2562,chase
+2_4124,Evaluating generative AI chatbots for large-scale assessment data: comparing LLM-as-a-judge and human ratings,2026-03-12,Large-scale Assessments in Education,10.1186/s40536-026-00287-w,https://www.semanticscholar.org/paper/06555e3d14387732119c38b66fa80a91d5444125,chase
+2_4171,Evaluating lab assistant chatbot on student learning and behaviors in a programming short course,2025-12-01,Computers and Education: Artificial Intelligence,10.1016/j.caeai.2025.100527,https://www.semanticscholar.org/paper/39cf192471d73fd1d8a0d26c2165ee627014cfe4,chase
+2_4218,Dependability Assurance with Symbolic Reasoning in LLM-Enabled Systems,2025-06-23,DSN-W,10.1109/dsn-w65791.2025.00038,https://www.semanticscholar.org/paper/cdd5b31fd3befc3795e24eb1193a918bf75e228d,chase
+2_4227,"Large Language Models (LLMs) for Verification, Testing, and Design",2025-05-26,IEEE European Test Symposium,10.1109/ets63895.2025.11049311,https://www.semanticscholar.org/paper/815d1b4160721186319db908549b5e7df1dd2ebd,chase
+2_4250,An integrated framework for ethical healthcare chatbots using LangChain and NeMo guardrails,2025-03-14,AI and Ethics,10.1007/s43681-025-00696-7,https://www.semanticscholar.org/paper/d0938a29e66ed605e71f979e9a14240a0e9aa731,chase
+2_4371,"Deletion, Substitution, Repair and Transplant: Component Attribution in BARBICAN, a Layered Prompt-Injection Gateway for MCP",2026,arXiv.org,10.48550/arxiv.2610.33198,https://www.semanticscholar.org/paper/0d3b2ffec8418829d579ddbb24216af7962bda2b,chase
+2_4373,AgentLeak: A Full-Stack Benchmark for Privacy Leakage in Multi-Agent LLM Systems,2026,arXiv.org,10.48550/arxiv.2602.11510,https://www.semanticscholar.org/paper/934f88c3091c346bd4c6cd7d77b5607bfe4bd46b,chase
+2_4374,Evaluating Lightweight Embedding Guardrails for Cost-Effective Misalignment Mitigation in Export Control Dialog System,2026,LaCATODA@AAAI,,https://www.semanticscholar.org/paper/dfcd70c4f9b1e4aec9ca83403e65809a6256bdc7,chase
+2_4375,Mixed-Initiative Dialogue Management for Human-Virtual Agents Interaction in Forum Theatre Inspired Training,2026,International Workshop on Spoken Dialogue Systems Technology,,https://www.semanticscholar.org/paper/1b521ad214fa930f2ef34ec7eb3bbb1b81b968d2,chase
+2_4376,When Alignment Isn't Enough: Response-Path Attacks on LLM Agents,2026,arXiv.org,10.48550/arxiv.2605.02187,https://www.semanticscholar.org/paper/c10223e02b95ec5406c8676b9d58457a5c703e2d,chase
+2_4378,"Governed Capability Evolution for Embodied Agents: Safe Upgrade, Compatibility Checking, and Runtime Rollback for Embodied Capability Modules",2026,arXiv.org,10.48550/arxiv.2604.08059,https://www.semanticscholar.org/paper/3a069695283a435657d79e6289ff77d304ca5d2e,chase
+2_4382,Organizational Control Layer: Governance Infrastructure at the Execution Boundary of LLM Agent Systems,2026,arXiv.org,10.48550/arxiv.2606.04306,https://www.semanticscholar.org/paper/0f8222bdf261c2b35fe8d4308a1ca3dd851f3de7,chase
+2_4386,Temporal Guardrails for LLM Conversations: A Runtime Verification Framework,2026,SAIV,10.1007/978-3-032-32357-6_7,https://www.semanticscholar.org/paper/6323160b3b8758b10c4f711852fe600332291af0,chase
+2_4387,Monitoring LLM Conversations with First-Order Temporal Logic,2026,Runtime Verification,10.1007/978-3-032-41160-0_28,https://www.semanticscholar.org/paper/d3884a729b83b735a162e4b0d513f4b46bee0133,chase
+2_4388,Tracekit: Tamper-Evident Intent-Reasoning-Action Auditing for Autonomous Coding Agents,2026,arXiv.org,10.48550/arxiv.2609.35659,https://www.semanticscholar.org/paper/b8511ea43ac6b4b6bace45de8a1f386a1bf05ba0,chase
+2_4389,Pragmatic Attack Surface: Vulnerabilities of Implicit Context in Large Language Models,2026,arXiv.org,10.48550/arxiv.2608.09551,https://www.semanticscholar.org/paper/7a7a8e46caf61a034d26e3e3a70284fa11f61cbb,chase
+2_4412,Content Determination Is the Faithfulness Bottleneck: A Computable-Oracle Benchmark for Faithful LLM Explanations of Guardrail Decisions,2026,International Conference on Natural Language Generation,,https://www.semanticscholar.org/paper/3de440fa6f7a1b382171df4c3fc83e63a1ab1b87,chase
+2_4413,Are Multi-Agents the new Pipeline Architecture for Data-to-Text Systems?,2025,International Conference on Natural Language Generation,,https://www.semanticscholar.org/paper/5c7d3ba7e3bb96898a270a756f5304b56e078e05,chase
+2_4414,MR. Guard: Multilingual Reasoning Guardrail using Curriculum Learning,2025,arXiv.org,10.48550/arxiv.2504.15241,https://www.semanticscholar.org/paper/683d7cd98a3965744644be1723746f6f0e1e7c2f,chase
+2_4416,DecipherGuard: Understanding and Deciphering Jailbreak Prompts for a Safer Deployment of Intelligent Software Systems,2025,arXiv.org,10.48550/arxiv.2509.16870,https://www.semanticscholar.org/paper/895bde301f686e23708068ad804c6f65bb23e147,chase
+2_4418,Can LLMs Help Recollect and Elaborate on Our Personal Experiences?,2025,Italian Conference on Computational Linguistics,,https://www.semanticscholar.org/paper/6fdad0f298c94e7ef21a257fbeb7b9cb296aa03c,chase
+2_4419,Experimental Evaluation of Non-Natural Language Prompt Injection Attacks on LLMs,2025,SPAIML@ECAI,,https://www.semanticscholar.org/paper/89f9acda4a3e4af289e60725cb5fa76e2eadbe29,chase
+2_4429,LLM-Agent-UMF: LLM-based Agent Unified Modeling Framework for Seamless Integration of Multi Active/Passive Core-Agents,2024,arXiv.org,10.48550/arxiv.2409.11393,https://www.semanticscholar.org/paper/810049df92c03855261ee2c3a16b8a0724121fd9,chase
+2_4430,SPADE: Synthesizing Assertions for Large Language Model Pipelines,2024,arXiv.org,10.48550/arxiv.2401.03038,https://www.semanticscholar.org/paper/eec7f9ed8e234a1b13b6ad453b249655b880f7b2,chase
+2_4431,StructuralSleight: Automated Jailbreak Attacks on Large Language Models Utilizing Uncommon Text-Encoded Structure,2024,arXiv.org,10.48550/arxiv.2406.08754,https://www.semanticscholar.org/paper/72b69978b035f003525c7f75932c5304d771e425,chase
+2_4432,Safeguard is a Double-edged Sword: Denial-of-service Attack on Large Language Models,2024,arXiv.org,10.48550/arxiv.2410.02916,https://www.semanticscholar.org/paper/13956202283368a82758f4872e6ee311e3762f10,chase
+2_4434,Ethical Guardrails for Real-Time Generative Targeting Guardrails,2024,Journal of Electrical Systems,,https://www.semanticscholar.org/paper/408e6dc249d261c19cdced43e2109761ffaa64df,chase
+2_4436,GuardFormer : Guardrail Instruction Pretraining for Efficient SafeGuarding,,,,https://www.semanticscholar.org/paper/57ce22d0bc9a0a24b4c5eb83265f046e975b53a2,chase
+2_4437,K N O W G U A R D : R EASONING E NHANCED LLM G UARDRAIL VIA K NOWLEDGE R EASONING,,,,https://www.semanticscholar.org/paper/685a8f1d3137ef2cdf9407ba6faaba39ace363bf,chase
+2_4439,Better LLM Alignment by Empowering Humans to Safely Interact with LLMs,,,,https://www.semanticscholar.org/paper/604c90d73a8639d2d81e52a65c3c437bfeb94208,chase
+2_4440,Mobile and Edge Evaluation of Large Language Models,,,,https://www.semanticscholar.org/paper/a98eb33754dc46c80ba9da1b0825575e953a681c,chase
+2_4441,This paper,,,,https://www.semanticscholar.org/paper/0fbafad673ee72aab2ab30845e89e2facab791f4,chase
+2_4442,UQLM: A Python Package for Uncertainty Quantiﬁcation in Large Language Models,,,,https://www.semanticscholar.org/paper/049acd623169fbb1eb388506674462c67e2105fd,chase
+2_4443,"Governed Capability Evolution: Lifecycle-Time Compatibility Checking and Rollback for AI-Component-Based Systems, with Embodied Agents as Case Study",,,,https://www.semanticscholar.org/paper/d3198465ea5f1bf39295a505337fec81521e535f,chase
+2_4444,Interpretable Language Models for Transparent Decision-Making in Business-Critical Domains,,,,https://www.semanticscholar.org/paper/71dbbb1997cae01122a33c33e14489b757b1abfc,chase
+2_4445,Ethical Hyper-Velocity (EHV): A Provably Deterministic Governance-Aware JIT Compiler Architecture for Agentic Systems,,,,https://www.semanticscholar.org/paper/b0c3ca3e2e948be3cbe32cc7f658b9c1482da4f4,chase
+2_4446,Withholding the Completing Chunk: Deterministic Pair-Completion Guardrails for Streaming LLM Output,,,,https://www.semanticscholar.org/paper/d5e79604ba489ef3977d33ba31ff23dfbe990bf6,chase
+2_4447,AI-Driven Filtering for Role-Based Access,,,,https://www.semanticscholar.org/paper/808b69b3beea915acb5552c46516cc4a936a7efa,chase
+2_4449,Declarative Communication Filters for Controlled LLM Integration in Logic-Based Multi-Agent Systems,,,,https://www.semanticscholar.org/paper/63e80d7efe58e92bb4364535d9abfa3bf8fff52b,chase
+2_4460,OpenAI. 2023.,,Gpt-4,,,chase
+2_4461,"Abu Dhabi, United Arab Emirates",,,,,chase
+2_4470,A Rigorous Benchmark with Multidimensional Evaluation for Deep Research Agents: From Answers to Reports,2025,arXiv.org,10.48550/arxiv.2510.02190,https://www.semanticscholar.org/paper/49af5ed7037628d325eeae125b747923e60e4527,chase
+2_4476,Do not include phrases suggesting to contact support unless absolutely necessary,,,,,chase
+2_4477,2024b. Domainrag: A chinese benchmark for evaluating domain-specific retrieval-augmented generation,,Preprint,,,chase
+2_4478,2024a. Text embeddings by weak-ly-supervised contrastive pre-training,,Preprint,,,chase
+2_4482,ARTIFICIAL INTELLIGENCE FOR THE REAL WORLD,2023-07-03,International Research Journal of Modernization in Engineering Technology and Science,10.56726/irjmets42512,https://www.semanticscholar.org/paper/7b72711ac2ea7bd7f519cac162a4a6578bbb7d0d,chase
+2_4484,"“Pipa: A unified evaluation protocol for diagnosing interactive planning agents,”",,arXiv,,,chase
+2_4489,"“Conversational ai platform for enterprise automation,”",,Technical Overview,,,chase
+4_1101,GT-VLM: Learning to Reason and Act with Geometry Tokens,2026-11-30,arXiv,,http://arxiv.org/abs/2611.41145v1,arxiv4
+4_3256,MeshQuery: Agentic Seam Planning for UV Parametrization,2026-10-01,arXiv,,http://arxiv.org/abs/2610.02507v1,arxiv4
+4_1662,Life-Bench: A Benchmark and Knowledge Graph Framework for Multimodal Personalization Beyond Concept Recognition,2026-02-22,arXiv,,http://arxiv.org/abs/2602.19001v3,arxiv4
+4_3576,ARES: Adaptive Reasoning-Effort Steering for PPA- and Cost-Aware RTL Optimization with LLM Agents,2026-07-30,arXiv,,http://arxiv.org/abs/2607.27879v2,arxiv4
+4_3979,SADE: Symptom-Aware Diagnostic Escalation for LLM-Based Network Troubleshooting,2026-05-06,arXiv,,http://arxiv.org/abs/2605.04530v1,arxiv4
+4_3479,A Fast Kernel Is Not a Ship: Field Lessons from Agentic Optimization in vLLM,2026-08-20,arXiv,,http://arxiv.org/abs/2612.15505v1,arxiv4
+4_4130,Colon-Bench: An Agentic Workflow for Scalable Dense Lesion Annotation in Full-Procedure Colonoscopy Videos,2026-03-26,arXiv,,http://arxiv.org/abs/2603.25645v3,arxiv4
+4_579,KG2QA: Knowledge Graph-enhanced Retrieval-augmented Generation for Communication Standards Question Answering,2025-06-08,arXiv,,http://arxiv.org/abs/2506.07037v2,arxiv4
+4_5520,Recursive language models for jailbreak detection: a procedural defense for tool-augmented agents,2026-02-18,arXiv,,http://arxiv.org/abs/2602.16520v1,arxiv4
+4_470,A2AS: Agentic AI Runtime Security and Self-Defense,2025-10-08,arXiv,,http://arxiv.org/abs/2510.13825v1,arxiv4
+4_757,UniRS: Unifying Multi-temporal Remote Sensing Tasks through Vision Language Models,2024-12-30,arXiv,,http://arxiv.org/abs/2412.20742v1,arxiv4
+4_3863,An LLM-Based Assistance System for Intuitive and Flexible Capability-Based Planning,2026-05-27,arXiv,,http://arxiv.org/abs/2605.28666v1,arxiv4
+4_5231,LEAP: Likelihood Elicitation and Aggregation for LLM-based Probabilistic Forecasting,2026-09-01,arXiv,,http://arxiv.org/abs/2609.01337v1,arxiv4
+4_664,RAG-Based Fuzzing of Cross-Architecture Compilers,2025-04-11,arXiv,,http://arxiv.org/abs/2504.08967v1,arxiv4
+4_256,LLM-Oriented Information Retrieval: A Denoising-First Perspective,2026-05-01,arXiv,,http://arxiv.org/abs/2605.00505v2,arxiv4
+4_3306,MeshHeal: Two-Timescale Self-Healing for Gray Failures in Decentralized LLM Agent Networks,2026-09-24,arXiv,,http://arxiv.org/abs/2609.29015v1,arxiv4
+4_1627,Multi-Trait Subspace Steering to Reveal the Dark Side of Human-AI Interaction,2026-03-18,arXiv,,http://arxiv.org/abs/2603.18085v1,arxiv4
+4_2288,Faithful Question Answering with Monte-Carlo Planning,2023-05-04,arXiv,,http://arxiv.org/abs/2305.02556v1,arxiv4
+4_401,PortAgent: LLM-driven Vehicle Dispatching Agent for Port Terminals,2025-12-16,arXiv,,http://arxiv.org/abs/2512.14417v1,arxiv4
+4_3089,"Towards an Autonomous AI Steward for Large-Scale Physics Experiments: Integrating Causal Diagnostics, RAG, and Conformal Prediction",2026-11-06,arXiv,,http://arxiv.org/abs/2611.09298v1,arxiv4
+4_2947,The Autonomous Research Compiler for Physics-Verified Device Design,2026-12-05,arXiv,,http://arxiv.org/abs/2612.08604v2,arxiv4
+4_1006,Evaluating Hallucinations in Chinese Large Language Models,2023-10-05,arXiv,,http://arxiv.org/abs/2310.03368v4,arxiv4
+4_5147,Auditing Web Agent Evaluation on WebArena-Lite: Human Review of Outcomes and Trajectories,2026-10-01,arXiv,,http://arxiv.org/abs/2610.01491v1,arxiv4
+4_2926,Can Weight-Space Programming Misalign LLMs?,2026-12-09,arXiv,,http://arxiv.org/abs/2612.15908v1,arxiv4
+4_2051,ImageSet2Text: Describing Sets of Images through Text,2025-03-25,arXiv,,http://arxiv.org/abs/2503.19361v2,arxiv4
+4_5688,AURA: A Multi-Agent Intelligence Framework for Knowledge-Enhanced Cyber Threat Attribution,2025-06-11,arXiv,,http://arxiv.org/abs/2506.10175v1,arxiv4
+4_2216,"Medical Dialogue: A Survey of Categories, Methods, Evaluation and Challenges",2024-05-17,arXiv,,http://arxiv.org/abs/2405.10630v1,arxiv4
+4_2498,Increasing intelligence in AI agents can worsen collective outcomes,2026-03-12,arXiv,,http://arxiv.org/abs/2603.12129v1,arxiv4
+4_364,Exploring Structural Complexity in Normative RAG with Graph-based approaches: A case study on the ETSI Standards,2026-01-31,arXiv,,http://arxiv.org/abs/2604.09868v1,arxiv4
+4_3609,"Small, Free, and Effective: Orchestrating Open-Weight Small Language Models to Outperform Single LLM for Malware Analysis",2026-07-22,arXiv,,http://arxiv.org/abs/2607.20216v1,arxiv4
+4_903,Large Language Models as Interpolated and Extrapolated Event Predictors,2024-06-15,arXiv,,http://arxiv.org/abs/2406.10492v2,arxiv4
+4_5533,How2Everything: Mining the Web for How-To Procedures to Evaluate and Improve LLMs,2026-02-09,arXiv,,http://arxiv.org/abs/2602.08808v1,arxiv4
+4_5772,"TINA: Think, Interaction, and Action Framework for Zero-Shot Vision Language Navigation",2024-03-13,arXiv,,http://arxiv.org/abs/2403.08833v1,arxiv4
+4_3774,TASR: Training-Free Adaptive Stopping for Iterative Retrieval,2026-06-11,arXiv,,http://arxiv.org/abs/2606.13814v3,arxiv4
+4_1481,TS-Skill: A Benchmark for Evaluating Analytical Skills in Time-Series Question Answering,2026-05-23,arXiv,,http://arxiv.org/abs/2605.24703v1,arxiv4
+4_1951,Measuring and Augmenting Large Language Models for Solving Capture-the-Flag Challenges,2025-06-21,arXiv,,http://arxiv.org/abs/2506.17644v1,arxiv4
+4_5429,Falkor-IRAC: Graph-Constrained Generation for Verified Legal Reasoning in Indian Judicial AI,2026-05-14,arXiv,,http://arxiv.org/abs/2605.14665v2,arxiv4
+4_445,ASAP: an Agentic Solution to Auto-optimize Performance of Large-Scale LLM Training,2025-11-05,arXiv,,http://arxiv.org/abs/2511.03844v1,arxiv4
+4_5530,When Skills Lie: Hidden-Comment Injection in LLM Agents,2026-02-11,arXiv,,http://arxiv.org/abs/2602.10498v1,arxiv4
+4_18,"Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses",2026-12-08,arXiv,,http://arxiv.org/abs/2612.12639v1,arxiv4
+4_640,MultiMind: A Plug-in for the Implementation of Development Tasks Aided by AI Assistants,2025-04-30,arXiv,,http://arxiv.org/abs/2506.11014v1,arxiv4
+4_597,Public Discourse Sandbox: Facilitating Human and AI Digital Communication Research,2025-05-27,arXiv,,http://arxiv.org/abs/2505.21604v1,arxiv4
+4_984,FinMem: A Performance-Enhanced LLM Trading Agent with Layered Memory and Character Design,2023-11-23,arXiv,,http://arxiv.org/abs/2311.13743v2,arxiv4
+4_4416,CentaurEval: Benchmarking Human-in-the-Loop Value in Agentic Coding,2025-11-30,arXiv,,http://arxiv.org/abs/2512.04111v3,arxiv4
+4_1231,AutoViewMem: Self-Configuring Orthogonal Views for Conversational Long-Term Memory,2026-09-18,arXiv,,http://arxiv.org/abs/2609.21940v1,arxiv4
+4_3446,Meta$^n$: Recursive Self-Improvement through Emergent Depth,2026-08-25,arXiv,,http://arxiv.org/abs/2608.24735v2,arxiv4
+4_689,DeepSeek Powered Solid Dosage Formulation Design and Development,2025-03-14,arXiv,,http://arxiv.org/abs/2503.11068v2,arxiv4
+4_2331,CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG,2026-10-29,arXiv,,http://arxiv.org/abs/2612.27273v1,arxiv4
+4_5090,MemT-1.0: Towards Memory-Native Evolution,2026-10-19,arXiv,,http://arxiv.org/abs/2610.26825v6,arxiv4
+4_4745,FACT-AUDIT: An Adaptive Multi-Agent Framework for Dynamic Fact-Checking Evaluation of Large Language Models,2025-02-25,arXiv,,http://arxiv.org/abs/2502.17924v3,arxiv4
+4_2515,"Agentic AI, Retrieval-Augmented Generation, and the Institutional Turn: Legal Architectures and Financial Governance in the Age of Distributional AGI",2026-02-20,arXiv,,http://arxiv.org/abs/2603.13244v1,arxiv4
+4_4575,KubeIntellect: A Modular LLM-Orchestrated Agent Framework for End-to-End Kubernetes Management,2025-09-02,arXiv,,http://arxiv.org/abs/2509.02449v1,arxiv4
+4_5169,SleuthBench: Benchmarking Statistical LLM Evaluation Using Tabular Hidden Signals,2026-09-28,arXiv,,http://arxiv.org/abs/2609.34228v1,arxiv4
+4_4063,Understanding Inference-Time Token Allocation and Coverage Limits in Agentic Hardware Verification,2026-04-17,arXiv,,http://arxiv.org/abs/2604.15657v2,arxiv4
+4_2266,Reliable Academic Conference Question Answering: A Study Based on Large Language Model,2023-10-19,arXiv,,http://arxiv.org/abs/2310.13028v2,arxiv4
+4_5107,"Human Interventions as Labels: Localizing, Steering, and (Sometimes) Editing the Computations Behind LLM Agent Failures",2026-10-15,arXiv,,http://arxiv.org/abs/2610.21708v1,arxiv4
+4_5781,Language and Sketching: An LLM-driven Interactive Multimodal Multitask Robot Navigation Framework,2023-11-14,arXiv,,http://arxiv.org/abs/2311.08244v2,arxiv4
+4_3480,Peer-Voted LLM-Agent Stress Tests Find Feed-Induced Lexical Convergence but No Reliable Matched-Exposure Advantage for Distributed Sources,2026-08-20,arXiv,,http://arxiv.org/abs/2608.20438v1,arxiv4
+4_4501,From Craft to Constitution: A Governance-First Paradigm for Principled Agent Engineering,2025-10-12,arXiv,,http://arxiv.org/abs/2510.13857v1,arxiv4
+4_3210,"ANTE: Anticipate, Then Execute -- Learning Internal World Models for Coding Agents from Verified Beliefs",2026-10-11,arXiv,,http://arxiv.org/abs/2610.15368v1,arxiv4
+4_4916,Should ChatGPT be Biased? Challenges and Risks of Bias in Large Language Models,2023-04-07,arXiv,,http://arxiv.org/abs/2304.03738v3,arxiv4
+4_4219,Clawdrain: Exploiting Tool-Calling Chains for Stealthy Token Exhaustion in OpenClaw Agents,2026-03-01,arXiv,,http://arxiv.org/abs/2603.00902v3,arxiv4
+4_591,ZeShot-VQA: Zero-Shot Visual Question Answering Framework with Answer Mapping for Natural Disaster Damage Assessment,2025-05-30,arXiv,,http://arxiv.org/abs/2506.00238v1,arxiv4
+4_978,InstructPipe: Generating Visual Blocks Pipelines with Human Instructions and LLMs,2023-12-15,arXiv,,http://arxiv.org/abs/2312.09672v3,arxiv4
+4_3507,Validating LLM-Modernized Scientific Software Through Differential Fault Injection,2026-08-14,arXiv,,http://arxiv.org/abs/2608.14527v1,arxiv4
+4_4887,Large Language Models for Scientific Information Extraction: An Empirical Study for Virology,2024-01-18,arXiv,,http://arxiv.org/abs/2401.10040v1,arxiv4
+4_3929,In-IDE Toolkit for Developers of AI-Based Features,2026-05-14,arXiv,,http://arxiv.org/abs/2605.14612v1,arxiv4
+4_5711,Factorio Learning Environment,2025-03-06,arXiv,,http://arxiv.org/abs/2503.09617v1,arxiv4
+4_4174,Stop Listening to Me! How Multi-turn Conversations Can Degrade LLM Reliability,2026-03-12,arXiv,,http://arxiv.org/abs/2603.11394v3,arxiv4
+4_1672,Jokeasy: Exploring Human-AI Collaboration in Thematic Joke Generation,2026-02-10,arXiv,,http://arxiv.org/abs/2602.09496v1,arxiv4
+4_4849,Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools,2024-05-30,arXiv,,http://arxiv.org/abs/2405.20362v1,arxiv4
+4_798,"A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness",2024-11-04,arXiv,,http://arxiv.org/abs/2411.03350v2,arxiv4
+4_5073,BenchMeUp: Building Software Engineering Benchmarks from Natural-Language Specifications,2026-10-27,arXiv,,http://arxiv.org/abs/2610.37283v1,arxiv4
+4_3988,"Enwar 3.0: An Agentic Multi-Modal LLM Orchestrator for Situation-Aware Beamforming, Blockage Prediction, and Handover Management",2026-05-04,arXiv,,http://arxiv.org/abs/2605.03215v1,arxiv4
+4_3337,Confidence Comes from Experience: Experiential Confidence Estimation from Reasoning to Agents,2026-09-15,arXiv,,http://arxiv.org/abs/2609.17708v1,arxiv4
+4_3833,"A Practice Auditing Framework for Large Language Model Use: Collective Empiricism, Pseudo-Rational Cognition, and Governance of AI-Generated Content",2026-06-02,arXiv,,http://arxiv.org/abs/2607.01248v1,arxiv4
+4_3470,Neuro-Formal Verification: Agentic Language-Agnostic Formal Program Reasoning,2026-08-21,arXiv,,http://arxiv.org/abs/2608.21516v3,arxiv4
+4_1370,WebSwarm: Recursive Multi-Agent Orchestration for Deep-and-Wide Web Search,2026-07-09,arXiv,,http://arxiv.org/abs/2607.08662v1,arxiv4
+4_4702,OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents,2025-04-23,arXiv,,http://arxiv.org/abs/2504.16918v3,arxiv4
+4_4594,"A Taxonomy of Hierarchical Multi-Agent Systems: Design Patterns, Coordination Mechanisms, and Industrial Applications",2025-08-18,arXiv,,http://arxiv.org/abs/2508.12683v1,arxiv4
+4_2164,A Survey on Evaluation of Multimodal Large Language Models,2024-08-28,arXiv,,http://arxiv.org/abs/2408.15769v1,arxiv4
+4_3698,Manufactured Confidence: How Memory Consolidation Turns Hearsay into Confident Facts,2026-06-28,arXiv,,http://arxiv.org/abs/2606.29279v1,arxiv4
+4_2539,Evidence-Grounded Multi-Agent Planning Support for Urban Carbon Governance via RAG,2026-01-03,arXiv,,http://arxiv.org/abs/2601.11587v1,arxiv4
+4_653,FairSteer: Inference Time Debiasing for LLMs with Dynamic Activation Steering,2025-04-20,arXiv,,http://arxiv.org/abs/2504.14492v2,arxiv4
+4_5024,Dual-Loop Agent Specialization: Co-Adapting Policy Weights and Harness Workspace,2026-11-19,arXiv,,http://arxiv.org/abs/2611.25380v2,arxiv4
+4_3605,SoundscapeAgent: Agentic Soundscape Construction for Controllable Synthesis and Scalable Audio-Language Supervision,2026-07-23,arXiv,,http://arxiv.org/abs/2607.21857v1,arxiv4
+4_652,Enhancing LLM-based Quantum Code Generation with Multi-Agent Optimization and Quantum Error Correction,2025-04-20,arXiv,,http://arxiv.org/abs/2504.14557v2,arxiv4
+4_982,Harnessing the Power of Prompt-based Techniques for Generating School-Level Questions using Large Language Models,2023-12-02,arXiv,,http://arxiv.org/abs/2312.01032v1,arxiv4
+4_3624,Automated Hardware Validation Test Plan Generation for Large Scale AI Datacenter Platforms Using a Generative AI Multi-Agents Architecture,2026-07-17,arXiv,,http://arxiv.org/abs/2607.16388v1,arxiv4
+4_1339,"Grounded in Consensus, In Step With Emerging Science: A Consensus-Anchored Multi-Corpus Clinical Chatbot for Long COVID",2026-07-27,arXiv,,http://arxiv.org/abs/2607.25038v1,arxiv4
+4_9367,Generative artificial intelligence application enhancement in educational activities,2024-08-24,Informatics and Education,10.32517/0234-0453-2024-39-3-5-15,https://openalex.org/W4401922788,openalex4
+4_3189,CertEx: Exact Visual Retrieval at Scale by Certified Exclusion,2026-10-15,arXiv,,http://arxiv.org/abs/2610.21325v3,arxiv4
+4_4757,Plan-Then-Execute: An Empirical Study of User Trust and Team Performance When Using LLM Agents As A Daily Assistant,2025-02-03,arXiv,,http://arxiv.org/abs/2502.01390v1,arxiv4
+4_4557,Deep Generative and Discriminative Digital Twin endowed with Variational Autoencoder for Unsupervised Predictive Thermal Condition Monitoring of Physical Robots in Industry 6.0 and Society 6.0,2025-09-16,arXiv,,http://arxiv.org/abs/2509.12740v1,arxiv4
+4_3349,The Stochastic Deputy: Structural Tenant Isolation for Tool-Using LLM Agents,2026-09-13,arXiv,,http://arxiv.org/abs/2609.14780v1,arxiv4
+4_4876,"Take It, Leave It, or Fix It: Measuring Productivity and Trust in Human-AI Collaboration",2024-02-28,arXiv,,http://arxiv.org/abs/2402.18498v2,arxiv4
+4_9224,A review on analysis for responsive intentional assessment,2025-01-01,AIP conference proceedings,10.1063/5.0309353,https://openalex.org/W4416705834,openalex4
+4_214,AI Assistance for Human Review of Default Judgments,2026-06-04,arXiv,,http://arxiv.org/abs/2607.01256v1,arxiv4
+4_2260,Making LLMs Worth Every Penny: Resource-Limited Text Classification in Banking,2023-11-10,arXiv,,http://arxiv.org/abs/2311.06102v1,arxiv4
+4_6534,Large Language Model Virtual Assistants for International Business and Product Marketing,2024-12-06,International Conference on System Modeling & Advancement in Research Trends (SMART),10.1109/smart63812.2024.10882556,https://openalex.org/W4407784919,openalex4
+4_3562,TokTier: Exact Stateful CPU+GPU Tokenization for Agentic LLM Serving,2026-07-31,arXiv,,http://arxiv.org/abs/2607.29678v3,arxiv4
+4_6299,Prompt Engineering Language in The Agile Product Backlog Refinement Process,2025-12-04,Proceedings of the International Conference on AI Research,10.34190/icair.5.1.4227,https://openalex.org/W4417025936,openalex4
+4_9577,AN INTERVIEW WITH CHATGPT ABOUT FUTURE OF JOBS,2023-06-05,Authorea,10.22541/au.168599000.07517003/v1,https://openalex.org/W4379377575,openalex4
+4_9549,The Impact of ChatGPT in Educational and Organizational Contexts: A Comprehensive Literature Review,2023-09-08,International Journal For Multidisciplinary Research,10.36948/ijfmr.2023.v05i05.5624,https://openalex.org/W4386617977,openalex4
+4_9184,"A Review of the Applications, Benefits, and Challenges of Generative AI for Sustainable Toxicology",2025-01-01,Current Research in Toxicology,10.1016/j.crtox.2025.100232,https://openalex.org/W4409638683,openalex4
+4_4811,LLMs as information warriors? Auditing how LLM-powered chatbots tackle disinformation about Russia's war in Ukraine,2024-09-16,arXiv,,http://arxiv.org/abs/2409.10697v2,arxiv4
+4_6648,Harnessing the Power of Artificial Intelligence to Mitigate the HIV/STI Epidemic: Identifying Free Resources for Prevention and Treatment,2023-11-27,Open Forum Infectious Diseases,10.1093/ofid/ofad500.1680,https://openalex.org/W4389032092,openalex4
+4_8973,Impact of GPT Chatbot Integration on Student Competencies and Outcomes in University Entrepreneurship Education,2025-07-31,The Korea Association of Yeolin Education,10.18230/tjye.2025.33.4.95,https://openalex.org/W4413000408,openalex4
+4_4718,A Memory-Augmented LLM-Driven Method for Autonomous Merging of 3D Printing Work Orders,2025-04-03,arXiv,,http://arxiv.org/abs/2504.02509v1,arxiv4
+4_9591,Editorial Opinion on Employee Turnover due to Chat GPT and its Impact on Mental Health,2023-01-01,Psychology & Psychological Research International Journal,10.23880/pprij-16000321,https://openalex.org/W4327651083,openalex4
+4_428,People readily follow personal advice from AI but it does not improve their well-being,2025-11-19,arXiv,,http://arxiv.org/abs/2511.15352v4,arxiv4
+4_9595,"When, Where, and Which?: Navigating the Intersection of Computer Vision and Generative AI for Strategic Business Integration",2023-01-01,IEEE Access,10.1109/access.2023.3332468,https://openalex.org/W4388622900,openalex4
+4_8815,Multimodal evaluation of AI-assisted approaches to smoking cessation,2025-11-02,Thorax,10.1136/thorax-2025-btsabstracts.488,https://openalex.org/W4416134419,openalex4
+4_7007,The Current Roles of AI in Public Health Practice: Scoping Review,2026-10-29,Journal of Medical Internet Research,10.2196/108250,https://openalex.org/W7213946455,openalex4
+4_6544,Generative AI and Consumer Behavior,2024-11-08,Productivity Press eBooks,10.4324/9781032711089-3,https://openalex.org/W4406616133,openalex4
+4_8071,"From talking tools to metahumans: social interaction, semiotic skill, and the authority of AI chatbots",2026-04-10,Journal of the Royal Anthropological Institute,10.1111/1467-9655.70133,https://openalex.org/W7153312482,openalex4
+4_8152,Conspiracy Conversations,2026-03-20,Open Science Framework,10.17605/osf.io/a7dy9,https://openalex.org/W7166727995,openalex4
+4_6133,Artificial Intelligence: Role of Chatgpt on Customer Engagement in the Context of Digital Marketing,2026-04-10,International Journal For Multidisciplinary Research,10.36948/ijfmr.2026.v08i02.73195,https://openalex.org/W7153437164,openalex4
+4_6665,ChatGPT's influence on customer experience in digital marketing: Investigating the moderating roles,2023-08-01,Heliyon,10.1016/j.heliyon.2023.e18770,https://openalex.org/W4385487091,openalex4
+4_9554,Use of ChatGPT as a Decision Support Tool in Human Resource Management,2023-08-10,Jurnal Minfo Polgan,10.33395/jmp.v12i1.12869,https://openalex.org/W4386100733,openalex4
+4_2153,Rehearsing Answers to Probable Questions with Perspective-Taking,2024-09-27,arXiv,,http://arxiv.org/abs/2409.18678v1,arxiv4
+4_9432,Chatbot Design and Implementation: Towards an Operational Model for Chatbots,2024-04-17,Information,10.3390/info15040226,https://openalex.org/W4394892066,openalex4
+4_5831,Emerging Challenges and Opportunities of Artificial Intelligence Adoption in Small and Medium Enterprises,2026-12-04,Iconic Research and Engineering Journals,10.64388/ire1726230,https://openalex.org/W7242581809,openalex4
+4_3593,"The User Asks, Platforms Compete: How Agentic Recommendation Markets Take Shape",2026-07-28,arXiv,,http://arxiv.org/abs/2607.25253v2,arxiv4
+4_8958,AI-Driven Talent Management: Shaping the Workforce of Tomorrow,2025-08-14,RESEARCH REVIEW International Journal of Multidisciplinary,10.31305/rrijm.2025.v10.n8.010,https://openalex.org/W4413791705,openalex4
+4_2915,When More Control Can Lead to More Exposure: Replanning-Induced Security Regression in LLM Agents,2026-12-13,arXiv,,http://arxiv.org/abs/2612.20784v1,arxiv4
+4_6703,"Artificial intelligence (AI) in work organizations: between opportunities and vulnerabilities, managers’ perceptions",2026-12-26,Occupational and Environmental Medicine,10.1136/oemed-2026-epicohabstracts.378,https://openalex.org/W7254782520,openalex4
+4_9469,Investigating the Role of AI Chatbots in Improving the Advanced Research Services for Undergraduate Level Students in the UAE,2024-02-01,Kurdish Studies,,https://openalex.org/W7238653793,openalex4
+4_6620,Unveiling the Potential of ChatGPT for Enhancing Customer Engagement,2024-01-24,Advances in business information systems and analytics book series,10.4018/979-8-3693-0815-8.ch007,https://openalex.org/W4391182968,openalex4
+4_5997,Who Is Shopping With You? How Persona Design Shapes Cognitive and Social Engagement in AI Shopping Agents,2026-07-19,International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR),10.1145/3805712.3809984,https://openalex.org/W7167931870,openalex4
+4_998,Analyzing Multilingual Competency of LLMs in Multi-Turn Instruction Following: A Case Study of Arabic,2023-10-23,arXiv,,http://arxiv.org/abs/2310.14819v1,arxiv4
+4_2560,BhashaBench V1: A Comprehensive Benchmark for the Quadrant of Indic Domains,2025-10-29,arXiv,,http://arxiv.org/abs/2510.25409v2,arxiv4
+4_3284,Type-Safe Decision Frameworks for Agentic 5G Control: A Theory-Driven Testbed Characterization of Where They Can Be Applied,2026-09-27,arXiv,,http://arxiv.org/abs/2609.33689v1,arxiv4
+4_3257,Evaluating and Improving the Robustness of Large Language Models to Input Sequence Variations,2026-10-01,arXiv,,http://arxiv.org/abs/2610.02432v2,arxiv4
+4_1155,"Student-LLM Interactions During Math Learning: Limited Epistemic Proactivity Overall, but Within-chat Change Predicts Performance Without AI",2026-10-28,arXiv,,http://arxiv.org/abs/2610.38950v1,arxiv4
+4_556,ACE: Automated Technical Debt Remediation with Validated Large Language Model Refactorings,2025-07-04,arXiv,,http://arxiv.org/abs/2507.03536v1,arxiv4
+4_8645,The Development of Large Language Models from Past to Present,2025-12-30,Özgür Yayınları eBooks,10.58830/ozgur.pub1143.c4720,https://openalex.org/W7117576955,openalex4
+4_2757,Knowledge and Reasoning Augmented Learning for Language Model Assisted Antimicrobial Decision Support,2025-11-20,arXiv,,http://arxiv.org/abs/2511.15974v5,arxiv4
+4_3795,Code Is More Than Text: Uncertainty Estimation for Code Generation,2026-06-08,arXiv,,http://arxiv.org/abs/2606.09577v1,arxiv4
+4_3786,TAHOE: Text-to-SQL with Automated Hint Optimization from Experience,2026-06-10,arXiv,,http://arxiv.org/abs/2606.12387v1,arxiv4
+4_3064,KernelArmor: End-to-End Agentic System for Establishing Memory and Thread Safety for CUDA,2026-11-11,arXiv,,http://arxiv.org/abs/2611.18754v2,arxiv4
+4_2094,Potential and Perils of Large Language Models as Judges of Unstructured Textual Data,2025-01-14,arXiv,,http://arxiv.org/abs/2501.08167v2,arxiv4
+4_2337,Modeling the Coevolution of Human Skills and AI Adoption,2026-10-17,arXiv,,http://arxiv.org/abs/2610.24794v1,arxiv4
+4_2874,Co-Founding with AI: A Longitudinal Study of LLM-Supported Entrepreneurial Decision Making During E-Commerce Launch,2026-12-20,arXiv,,http://arxiv.org/abs/2612.33059v1,arxiv4
+4_4039,GR-Evolve: Design-Adaptive Global Routing via LLM-Driven Algorithm Evolution,2026-04-24,arXiv,,http://arxiv.org/abs/2604.22234v1,arxiv4
+4_2476,Arch: An AI-Native Hardware Description Language for Register-Transfer Clocked Hardware Design,2026-04-07,arXiv,,http://arxiv.org/abs/2604.05983v3,arxiv4
+4_365,MathlibLemma: Folklore Lemma Generation and Benchmark for Formal Mathematics,2026-01-30,arXiv,,http://arxiv.org/abs/2602.02561v3,arxiv4
+4_5528,Synthetic Interaction Data for Scalable Personalization in Large Language Models,2026-02-12,arXiv,,http://arxiv.org/abs/2602.12394v2,arxiv4
+4_639,ImaginateAR: AI-Assisted In-Situ Authoring in Augmented Reality,2025-04-30,arXiv,,http://arxiv.org/abs/2504.21360v2,arxiv4
+4_2522,Trustworthy Agentic AI Requires Deterministic Architectural Boundaries,2026-02-10,arXiv,,http://arxiv.org/abs/2602.09947v1,arxiv4

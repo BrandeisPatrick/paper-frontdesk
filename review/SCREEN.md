@@ -25,3 +25,10 @@ Clarified on 27 Dec 2026 after the first six batches (one rule for all):
 - No abstract: `design0` if the title clearly names a design for such a desk, `test` if it clearly names a test of one, else `out` `unclear`.
 - An assistant for the public counts as a front desk when an organization offers it to people who ask that organization (patients of a clinic, guests of a hotel, members of a health plan, citizens). Medical diagnosis, study tutors, in-car assistants, financial advice in general, and tools used only inside engineering work (design, coding, drawings) are `out` `other`. A question-answering tool on a company's or project's own documents for its staff or clients counts.
 - General chatbots (ChatGPT, Gemini, Alexa) that were asked the questions people bring to one of these desks (for example Medicare rules or bank products) count as `test`: they show how often such answers are wrong. They propose no design. Answers about building codes stay out: public rules, used inside engineering work.
+- Makers' web pages and white papers are `out` `trade` here: they stand in their own list of company sources.
+- Dialogue systems for booking tasks (MultiWOZ and similar) whose abstract names no customer service and no organization's desk stay `out` `other`. The paper says so as a limit.
+- SOPBench counts as a customer-service test (its fields are banks, hotels, offices and similar desks). A joint result over two test sets counts when customer service is one of the two; over three or more it does not.
+- General legal question answering for citizens is `out` `other` when no organization's desk is named. The paper lists these as a neighbouring group, because several report false-answer rates.
+- Question answering on a company's documents counts only when the abstract ties it to an organization's own documents or its staff or customers; "upload your PDF" tools are out.
+- Marketing agencies' tests of which hotels a public chatbot names are `out` `trade`: no hotel's desk answers there.
+- If neither title nor abstract names a language model or generative AI, the record is `out` `nolm`, also when it looks like one.

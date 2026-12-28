@@ -3,11 +3,11 @@
 Written 27 Dec 2026 from Pat's messages. It becomes GOAL.md only after Pat approves it in their own words. After that only Pat changes it.
 
 ## The goal in two sentences (proposed by Claude, for Pat to approve)
-Write a review paper for business readers that maps every published design of a front-desk AI agent we can find, and says for each what has been measured about false answers, about the same answer again (also when the question is reworded) and about passing to a person, and says plainly where nothing has been measured. Where the papers leave this open, test six designs and the usual company mix ourselves, by typed chat, on five made-up desks: Medicare, engineering, banking, online shopping, hotels.
+Write a review paper for business readers that maps every published design of a front-desk AI agent we can find, and says for each what has been measured about false answers, about the same answer again (also when the question is reworded) and about passing to a person, and says plainly where nothing has been measured. Where the papers leave this open, test seven designs and the usual company mix ourselves, by typed chat, on five made-up desks: Medicare, engineering, banking, online shopping, hotels.
 
-What this can and cannot give: it compares designs over all five desks together. It does not name a winner for one industry, and it speaks about short handbooks. Toolkits (LangGraph, OpenAI Agents SDK, CrewAI, Parlant) are a side question: do they change anything when the design is the same?
+What this can and cannot give: it compares designs over all five desks together. It does not name a winner for one industry, and it speaks about short handbooks. Toolkits (LangGraph, OpenAI Agents SDK, CrewAI, Parlant) are a side question: do they change anything when the design is the same? A design counts as better only if it is proven to say fewer false things, and as measured it is at most 3 points worse on each of three others: calls for a person or questions back that were not needed, right and complete answers, questions passed on that need a person. We also check whether it wins just by answering less. The seventh design, a team of agents, was added on 27 Dec, about $4; Pat may leave it out.
 
-A first yes covers this goal, the full review (about 2 hours of Pat's time, whenever the draft is there) and the first stage of the test: at most $20 and about 70 minutes, to see if the test works. The rest (at most $165, about 3 hours) needs a second yes. "Review only" is possible: no test, at most $5.
+A first yes covers this goal, the full review (about 2 hours of Pat's time, whenever the draft is there) and the first stage of the test: at most $20, with the review's second AI reader, and about 70 minutes, to see if the test works. The rest (at most $165, about 3 hours) needs a second yes. "Review only" is possible: no test, at most $5.
 
 ## Changed by Pat on 27 Dec 2026
 

@@ -1,6 +1,6 @@
 # Goal (DRAFT: not approved, not locked)
 
-Written 27 and 28 December 2026 from Pat's messages. Pat locks it by saying yes in their own words. Then the date goes here, the fingerprint goes into [locked.txt](locked.txt), and only Pat changes it: a change is a new file, `goal-v2.md`, and this one stays.
+Written 27 and 28 December 2026 from Pat's messages. Pat locks it by saying yes in their own words to the goal, the checkpoints and the five frameworks. Then the date goes here, the fingerprint goes into [locked.txt](locked.txt), and only Pat changes it: a change is a new file, `goal-v2.md`, and this one stays.
 
 **Open question to Pat:** is fastWorkflow instead of GEPA fine? See [decisions](../log/decisions.md).
 

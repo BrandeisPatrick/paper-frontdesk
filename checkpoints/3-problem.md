@@ -6,7 +6,7 @@
 
 ## Test
 
-- The plain prompt alone, frozen at 2, answers 320 practice questions with the same mix of kinds as the real test. It is the first run of test (c) at 2, counted only once the scoring is trusted. An answer counts as false when the program or two of the three judges say so. The 30 flagged answers that Pat reads at 2 come from this run.
+- The plain prompt alone, frozen at 2, answers 320 practice questions with the same mix of kinds as the real test. It is the first run of test (c) at 2, counted only once the scoring is trusted. An answer counts as false when the program or two of the three judges say so. The flagged answers that Pat reads at 2 come from this run.
 
 ## Pass rule
 
@@ -16,7 +16,7 @@ All must hold:
 ## What happens then
 
 - **Go on:** Freeze this mix of kinds. Only now two helpers write the real questions, open and locked. Their answer keys pass test (d) of checkpoint 2 before the fingerprint is pushed.
-- **Change:** One second mix in all, with 320 new questions: a harder one if below 13; an easier one if above 64 and no fault in prompt or key is found. The rate of the first mix and of each kind of question is printed in any case.
+- **Change:** One second mix in all, with 320 new questions: a harder one if below 13; an easier one if above 64 and no fault in prompt or key is found. If a repair at 2 was needed too, the first $20 may not be enough: then stop and ask Pat. The rate of the first mix and of each kind of question is printed in any case.
 - **Stop:** Below 13 again: the finding is then "too few mistakes for this test to compare frameworks". Above 64: the test does not fit, and Pat decides.
 
 **Why it comes here:** Without mistakes in the plain prompt, no framework can show that it helps. We learn this for about $6 to $9, before any framework is set up.

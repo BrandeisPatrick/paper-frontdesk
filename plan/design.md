@@ -60,7 +60,7 @@ Same AI model for all: Qwen3.8-27B, randomness zero, long thinking off. Second m
 | Forbidden changes made | none; each is shown | 50 |
 | Cost, seconds per answer, set-up hours | shown | all |
 
-**Judges:** DeepSeek-V4.1-Flash and GPT-6 Luna look for false facts, Mistral 5 Flash settles ties and has the last word where two compared ways differ. They never see which way wrote an answer. **Pat reads** at most 100 answers of the open set and 100 of the locked one, also without names; 30 of each are random ones that no judge flagged.
+**Judges:** DeepSeek-V4.1-Flash and GPT-6 Luna look for false facts, Mistral 5 Flash settles ties and also reads the answers where two compared ways differ. An answer counts as false when the program or two of the three say so. They never see which way wrote an answer. **Pat reads** at most 100 answers of the open set and 100 of the locked one, also without names; 30 of each are random ones that no judge flagged.
 
 **Extra run:** on 160 open questions Dify and CUGA also run with the whole handbook in view, instead of their own search. We show how much each one changes, and draw no conclusion about the order.
 

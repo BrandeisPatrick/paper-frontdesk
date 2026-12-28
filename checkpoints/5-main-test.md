@@ -7,7 +7,7 @@
 ## Test
 
 - 640 open questions on five desks, all ways, among them the new control: the plain prompt with one second look at its own draft. 150 questions come in five wordings, twice.
-- Where two ways that are compared get different verdicts, the third judge reads both answers again without knowing who wrote what. Its verdict counts. Pat's 100 answers are drawn from these first.
+- An answer counts as false when the program or two of the three judges say so, here as everywhere. Where two compared ways get different verdicts, the third judge reads both answers too, without knowing who wrote what. If it disagrees with the verdict on more than 15 in 100 of these answers for one way, that way gets "cannot tell". Pat's 100 answers are drawn from these first.
 - If two or more ways give the same "wrong" answer, the key is worked out again by someone who does not see which ways.
 
 ## Pass rule

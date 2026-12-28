@@ -8,7 +8,7 @@
 
 - 640 locked questions on five new companies, once. A fresh helper sets everything up from the written guide only.
 - Four ways: ours, the best of the five, the plain prompt, the plain prompt with a second look.
-- Where two verdicts differ, the third judge settles it as at checkpoint 5.
+- Judged exactly as at checkpoint 5.
 - Then a second model (Gemma 4 31B), and 145 public questions that Claude did not write.
 
 ## Pass rule

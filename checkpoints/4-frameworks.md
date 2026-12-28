@@ -25,7 +25,7 @@ Per framework, all three:
 | Eclipse ADL | for a person | it says "no answer" | a card is picked for a simple question |
 | Dify | look-alike rules | the right passage is among the pieces it finds | not tested: its search always runs |
 
-The judges, for each framework: at least 34 of the 40 mistakes found. This is a test of the judges, not of the framework.
+The judges, for each framework: at least 34 of the 40 mistakes found, by the panel and by the third judge alone. This is a test of the judges, not of the framework.
 
 ## What happens then
 

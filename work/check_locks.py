@@ -4,7 +4,7 @@
 A change that Pat agrees to is a NEW file (goal-v2.md), so the old one stays. This check cannot stop anyone; it makes an edit visible.
 
 python3 work/check_locks.py [commit to compare with]     check (commit your work first)
-python3 work/check_locks.py lock plan/goal.md            lock a page (only after Pat's yes, or for a checkpoint right before its run)"""
+python3 work/check_locks.py lock plan/goal.md            lock a page (only after Pat's yes)"""
 import hashlib,pathlib,subprocess,sys
 ROOT=pathlib.Path(__file__).resolve().parent.parent; LIST=ROOT/"plan/locked.txt"
 git=lambda *a: subprocess.run(["git","-C",str(ROOT),*a],capture_output=True,text=True)

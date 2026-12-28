@@ -1,6 +1,6 @@
 # Handoff
 
-Rewritten at every handover. Last: 28 December 2026, 01:25 New York time.
+Rewritten at every handover. Last: 28 December 2026, 01:21 New York time.
 
 ## Where we are
 
@@ -15,10 +15,10 @@ Wait for Pat's answers to three questions:
 2. Is fastWorkflow instead of GEPA fine?
 3. May it start (first step, see the money line in the [goal](plan/goal.md))?
 
-If Pat only says "yes, start", ask about 1 and 2. When all three are answered:
+If Pat only says "yes, start", ask about 1 and 2. After a no or a change: correct the pages, write it into the decisions, ask again. Only when all three are a yes:
 1. Add a line per answer to `log/decisions.md`.
-2. Replace "DRAFT" and "PROPOSED" by the date of the yes in `plan/goal.md`, `plan/design.md` and the nine checkpoint pages. Lock all eleven with `python3 work/check_locks.py lock ...` and push.
-3. Begin with the first line of [checkpoint 1](checkpoints/1-field.md).
+2. Replace "DRAFT" and "PROPOSED" by the date of the yes in `plan/goal.md`, `plan/design.md` and the nine checkpoint pages. Take out the line "Open question to Pat" in the goal and update the first line and the table of `checkpoints/README.md`. Lock the eleven pages (not that README) with `python3 work/check_locks.py lock ...` and push.
+3. Begin with the first line of [checkpoint 1](checkpoints/1-field.md). If it finds no paper that already answers our question, a second agent starts [checkpoint 2](checkpoints/2-scoring.md) beside it.
 
 ## You may do now
 

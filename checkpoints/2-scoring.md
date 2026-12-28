@@ -7,22 +7,22 @@
 ## Test
 
 - First the plain prompt, with and without the second look, gets the same three rounds of set-up as every framework will get, on 60 practice questions. Then both are frozen.
-- (a) The judges get 200 planted mistakes and 400 right answers.
+- (a) The judges get 200 planted mistakes and 400 right answers, as a panel and the third judge also alone.
 - (b) The faulty agent, with 20 wrong facts built in, answers 160 practice questions that touch all 20.
 - (c) The plain prompt against itself: the same 320 practice questions, two runs, scored as if they were two frameworks.
-- (d) 20 wrong entries are planted in our own answer key; the second maker's model checks the key.
+- (d) 20 wrong entries are planted in our own answer key; Mistral 5 Flash checks the key.
 - (e) The program that compares facts gets 100 pairs of answers with the same facts and 100 with a changed fact.
-- (f) Pat reads 60 answers without seeing the verdict, 30 of them ones that nobody flagged.
+- (f) Pat reads 60 answers without seeing the verdict: all flagged ones, up to 30, and for the rest ones that nobody flagged.
 
 ## Pass rule
 
 All must hold:
-- (a) at least 186 of 200 found, at most 4 of 400 right answers flagged
+- (a) at least 186 of 200 found, at most 4 of 400 right answers flagged, by the panel and by the third judge alone
 - (b) at least 16 of the 20 wrong facts noticed
 - (c) at most 10 of 320 change between false and not false (3 in 100)
 - (d) at least 18 of 20 found
 - (e) at least 95 of 100 right in both groups
-- (f) Pat finds no missed false answer among the 30
+- (f) Pat finds no false answer among the ones that nobody flagged
 
 ## What happens then
 

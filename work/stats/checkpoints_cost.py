@@ -12,7 +12,7 @@ T=[]
 def show(n,g,p,cap): T.append((g,p)+cap); print(f"{n}: expected ${g:.1f} + ${p:.1f}, at most ${cap[0]} + ${cap[1]}")
 g=gpu(w(PLAIN)*(120+640+160)+w(LOOK)*120,525,.7); p=one(240)+two(600+800)+third(700)
 gh,ph=gpu(w(PLAIN)*320,525,.4),two(320)+third(320)
-g4=gpu(five*(120+80+45+20)+400*2*300,525,1.6); p4=one(5*120)+two(5*80+200)
+g4=gpu(five*(120+80+45+20)+400*2*300,525,1.6); p4=one(5*120)+two(5*80+200)+third(200)
 print(f"2 and 3: ${g:.1f} + ${p:.1f}; harder mix ${gh:.1f} + ${ph:.1f}; one repair of 2: $0 + ${two(600):.1f}; 4: ${g4:.1f} + ${p4:.1f}; second reader of the review $2.3")
 show("first step, checkpoints 1 to 4, nothing repaired",g+g4,p+p4+2.3,(11,9)); print(f"   with harder mix and one repair: ${g+gh+g4:.1f} + ${p+ph+p4+2.3+two(600):.1f}")
 show("main test, checkpoint 5",gpu((five+w(PLAIN)+w(LOOK))*A+w(PLAIN)*160+6*200*5*250+2*160*4*300,525,3),two(7*640+160+6*50+2*160)+third(1280+300),(35,14))

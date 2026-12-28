@@ -1,8 +1,24 @@
 # Data and result files
 
-As of 28 December 2026, 16:07 New York time. A new file gets a line here when it is made.
+As of 28 December 2026, 17:05 New York time. A new file gets a line here when it is made.
 
 **In short:** the only data so far come from the search for papers. There are no test questions, no answers of any framework and no results, because nothing was run.
+
+## Start here: the hand-over data set (private)
+
+In the folder `dataset/` of Pat's private Hugging Face data set `BrandeisPatrick/front-desk-agents-private`: 14 MB, seven tables in one format (JSON, one row per line). Every row has its source, licence and allowed use. The card on the first page of the data set explains the columns, the cleaning and what is missing.
+
+| Table | Rows | What |
+|---|---|---|
+| `papers` | 1,904 | papers kept, with abstract, design, industry, what was measured, short result |
+| `records` | 21,478 | every paper found, with what became of it and why |
+| `frameworks` | 147 | agent frameworks, with licence and use; the five chosen ones are marked |
+| `outside_data` | 58 | question sets and official texts by others: in the plan, may be used, pattern only, ask Pat first, do not use |
+| `public_questions` | 145 | the public questions of the plan (78 WixQA, 67 Corvane Life) |
+| `public_documents` | 87 | the pages those questions are about |
+| `known_papers` | 69 | papers known from elsewhere, for the share the search caught |
+
+Cleaning joined papers that stood under two titles. So it has 1,904 kept papers where the other pages here say 1,905, and 21,478 records found where they say 21,579. The 1,469 papers with a result are unchanged. It is private because abstracts belong to the publishers. `python3 dataset/check.py dataset` must end with "faults: 0".
 
 ## Public, in this repository: `work/review/`
 
@@ -22,11 +38,11 @@ The readable list of all 1,905 papers kept: [paper/33-papers-kept.md](../paper/3
 
 ## Private: Hugging Face data set `BrandeisPatrick/front-desk-agents-private`
 
-Holds what must not be public. The list of its files, with sizes and checksums, is inside it: `MANIFEST.csv`. The tables above can be made again from it. Access: only with Pat's Hugging Face account.
+Holds the hand-over data set (above) and everything else that must not be public. The list of its files, with sizes and checksums, is inside it: `MANIFEST.csv`. The tables above can be made again from it. Access: only with Pat's Hugging Face account.
 
-## Outside data the plan will use, not downloaded for use yet
+## Outside data the plan will use
 
-Names, licences and sizes: [paper/07-datasets.md](../paper/07-datasets.md) and [plan/DESIGN.md](../plan/DESIGN.md).
+The 145 public questions and their pages are in the hand-over data set, not yet checked in full: 58 of the 78 WixQA answers were not compared with their page, and Corvane Life gives no written answers. All other sets are only listed there, in `outside_data`. Notes on names, licences and sizes: [paper/07-datasets.md](../paper/07-datasets.md) and [plan/DESIGN.md](../plan/DESIGN.md).
 
 ## Does not exist yet
 

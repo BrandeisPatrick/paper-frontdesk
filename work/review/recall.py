@@ -15,6 +15,7 @@ def show(name,items):
     for i,t in items:
         if not(F.get(i) or F.get(norm(t))): print('   missing',i,t[:110])
 T=json.load(open('known_titles.json'))
+T|={x['id']:{'title':x['title']} for x in csv.DictReader(open('step1k.csv' if os.path.exists('step1k.csv') else 'step1k_no_abstracts.csv')) if x['id'] not in T}   # two known papers that came later
 show('papers we knew from reading (no starting points)',[(l[0],T[l[0]]['title']) for l in csv.reader(open('known_fit.csv')) if inn(l[1])])
 if os.path.exists('refs_fit.csv'):
     X={o[0]:o[1] for o in json.load(open('refs_reviews.json'))}; show('papers cited by other reviews',[(l[0],X[l[0]]) for l in csv.reader(open('refs_fit.csv')) if inn(l[1])])

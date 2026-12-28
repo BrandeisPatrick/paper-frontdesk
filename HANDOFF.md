@@ -1,12 +1,14 @@
 # Handoff
 
-Rewritten at every handover. Last: 28 December 2026, 16:09 New York time.
+Rewritten at every handover. Last: 28 December 2026, 17:05 New York time.
 
 ## Where we are
 
 **Before checkpoint 1. Plan only: launch nothing, spend nothing.** The plan, the design and nine checkpoints are written. Two independent critics read the checkpoints in three rounds; no critical point is open, but the last three fixes for one of them were not read again. The search for papers is done but for one last round. Nothing was installed, run, rented or paid for: $0 spent.
 
 In the night to 28 December Pat said yes to the goal, the checkpoints and fastWorkflow, without a start, and then (01:24) wanted to look at these decisions again. **So every yes is provisional and nothing is locked.** Pat reviews now, with a new agent.
+
+**Take the data from one place:** the hand-over data set, seven clean tables with source, licence and allowed use in every row (see [data files](work/DATA.md)). It lies in Pat's private Hugging Face data set; the card on its first page says what is in it and what is missing.
 
 Proof: [checkpoints](checkpoints/README.md), [decisions](log/decisions.md), [runs](log/runs.md) (empty), [data files](work/DATA.md).
 
@@ -61,5 +63,5 @@ Nothing. No rented machine, no job, no scheduled task, no cost.
 
 Names only; Pat adds keys in the environment settings, never in chat:
 
-- **works:** GitHub (this repository), Pat's Hugging Face account for the private data set `front-desk-agents-private`;
+- **works:** GitHub (this repository), Pat's Hugging Face account for the private data set `BrandeisPatrick/front-desk-agents-private`. Load a table with `load_dataset("BrandeisPatrick/front-desk-agents-private", "papers", split="train")`;
 - **missing, needed only after the yes:** the Runpod key, saved again (the saved one was refused on 27 and 28 December, error 401), and `OPENROUTER_API_KEY` for the AI judges.

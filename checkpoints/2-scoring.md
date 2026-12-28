@@ -1,12 +1,12 @@
 # 2. Can we trust our own scoring?
 
-**State: PROPOSED on 28 December 2026. Pat has not approved it. Not locked, not started.**
+**PROPOSED on 28 December 2026, not approved.** (After Pat's yes this line becomes "Approved by Pat on ...", and all nine pages are locked.)
 
 **Prediction** (Claude's guess, there to be proven wrong): The judges find about 95% of planted mistakes. The plain prompt, run twice, changes between false and not false on fewer than 1 question in 100.
 
 ## Test
 
-- First the plain prompt gets the same three rounds of set-up as every framework will get, on 60 practice questions. Then it is frozen.
+- First the plain prompt, with and without the second look, gets the same three rounds of set-up as every framework will get, on 60 practice questions. Then both are frozen.
 - (a) The judges get 200 planted mistakes and 400 right answers.
 - (b) The faulty agent, with 20 wrong facts built in, answers 160 practice questions that touch all 20.
 - (c) The plain prompt against itself: the same 320 practice questions, two runs, scored as if they were two frameworks.
@@ -19,16 +19,16 @@
 All must hold:
 - (a) at least 186 of 200 found, at most 4 of 400 right answers flagged
 - (b) at least 16 of the 20 wrong facts noticed
-- (c) the plain prompt is not "proven" better than itself
+- (c) at most 10 of 320 change between false and not false (3 in 100)
 - (d) at least 18 of 20 found
 - (e) at least 95 of 100 right in both groups
 - (f) Pat finds no missed false answer among the 30
 
 ## What happens then
 
-- **Go on:** All six hold. How often (c) changed is printed as the noise of the test.
-- **Change:** Repair once and test again on new cases. If (d) fails again, a second helper works out the whole key again. If (e) fails again, the second question of the paper cannot be measured this way, and Pat decides. If (f) fails again, Pat reads twice as many answers at 5.
-- **Stop:** (a), (b) or (c) fails twice.
+- **Go on:** All six hold. The count of (c) is printed as the noise of the test.
+- **Change:** Repair once and test again on new cases. If (c) is above 10 again, the noise is printed and stays: small differences will then end in "cannot tell". If (d) fails again, a second helper works out the whole key again. If (e) fails again, the second question of the paper cannot be measured this way, and Pat decides. If (f) fails again, Pat reads twice as many answers at 5.
+- **Stop:** (a) or (b) fails twice.
 
 **Why it comes here:** A wrong answer key looks exactly like a wrong agent. With 2 wrong entries in 100, checkpoint 3 would "find" a problem that is not there.
 

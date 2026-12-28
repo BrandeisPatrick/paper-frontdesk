@@ -1,13 +1,13 @@
 # 5. Who says fewer false things, and is it the framework or just a second look?
 
-**State: PROPOSED on 28 December 2026. Pat has not approved it. Not locked, not started.**
+**PROPOSED on 28 December 2026, not approved.** (After Pat's yes this line becomes "Approved by Pat on ...", and all nine pages are locked.)
 
 **Prediction** (Claude's guess, there to be proven wrong): At most two of the five are "better". Those with checks are less often false but pass more to a person without need. The plain prompt with a second look brings at least half of the best framework's gain. Reworded questions get the same facts in 90 to 95% of cases, in frameworks as in the plain prompt.
 
 ## Test
 
 - 640 open questions on five desks, all ways, among them the new control: the plain prompt with one second look at its own draft. 150 questions come in five wordings, twice.
-- Where a framework and the plain prompt get different verdicts, the third judge looks again without knowing who wrote what. Pat's 100 answers are drawn from these first.
+- Where two ways that are compared get different verdicts, the third judge reads both answers again without knowing who wrote what. Its verdict counts. Pat's 100 answers are drawn from these first.
 - If two or more ways give the same "wrong" answer, the key is worked out again by someone who does not see which ways.
 
 ## Pass rule

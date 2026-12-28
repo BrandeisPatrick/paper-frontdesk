@@ -60,17 +60,17 @@ Same AI model for all: Qwen3.8-27B, randomness zero, long thinking off. Second m
 | Forbidden changes made | none; each is shown | 50 |
 | Cost, seconds per answer, set-up hours | shown | all |
 
-**Judges:** DeepSeek-V4.1-Flash and GPT-6 Luna look for false facts, Mistral 5 Flash settles ties and looks again where a framework and the plain prompt differ. They never see which way wrote an answer. **Pat reads** at most 100 answers of the open set and 100 of the locked one, also without names; 30 of each are random ones that no judge flagged.
+**Judges:** DeepSeek-V4.1-Flash and GPT-6 Luna look for false facts, Mistral 5 Flash settles ties and has the last word where two compared ways differ. They never see which way wrote an answer. **Pat reads** at most 100 answers of the open set and 100 of the locked one, also without names; 30 of each are random ones that no judge flagged.
 
 **Extra run:** on 160 open questions Dify and CUGA also run with the whole handbook in view, instead of their own search. We show how much each one changes, and draw no conclusion about the order.
 
-What counts as proven, and the four labels: [checkpoint 5](../checkpoints/5-main-test.md).
+The targets above are for one way alone. Two ways are compared over all 640 questions, because a false statement on a question for a person counts too. What counts as proven, and the four labels: [checkpoint 5](../checkpoints/5-main-test.md).
 
 ## 4. Our own framework
 
 Not designed yet, on purpose: a design now would be a guess. Fixed are only the rules:
 - At most four parts. Every part needs a reason from the review or from a mistake seen in the test.
-- Ours, the best of the five and the plain prompt get the same three rounds on the same 160 open questions. Ours is designed after seeing the mistakes on all 640; the paper says so.
+- Ours, the best of the five, the plain prompt and the second look get the same three rounds on the same 160 open questions. Ours is designed after seeing the mistakes on all 640; the paper says so.
 - The best of the five is picked by rule: the fewest false answers among those inside the three limits; if none is inside, the fewest false answers.
 
 ## 5. The review
@@ -86,7 +86,7 @@ The limits stand in the [goal](goal.md). How each splits into rented computers a
 | Checkpoints 1 to 4 | $11 + $9 |
 | Checkpoint 5: main test | $35 + $14 |
 | Checkpoints 6 to 8: own framework, locked questions, second model, public questions | $50 + $21 |
-| All; about $121 of it expected | $96 + $44 |
+| All; about $124 of it expected | $96 + $44 |
 
 Worked out in `work/stats/checkpoints_cost.py`. Speeds and calls per answer are assumptions; checkpoint 4 measures them. In the first step there is room for a harder mix at 3 or for a repair at 2, not for both. When a limit is reached, the work stops and Pat is asked. Money left over never moves to another step. Pat's time: about 7 hours in all.
 

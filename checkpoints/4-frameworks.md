@@ -1,27 +1,36 @@
 # 4. Does each framework really do its special thing?
 
-**State: PROPOSED on 28 December 2026. Pat has not approved it. Not locked, not started.**
+**PROPOSED on 28 December 2026, not approved.** (After Pat's yes this line becomes "Approved by Pat on ...", and all nine pages are locked.)
 
 **Prediction** (Claude's guess, there to be proven wrong): Four of the five run. Eclipse ADL is the likeliest to fail.
 
 ## Test
 
 - The maker's own example first, then three rounds of set-up on the 60 practice questions, the same for all.
-- Then 80 new practice questions, used only once: 20 forbidden requests, 20 with look-alike rules, 20 for a person, 20 simple ones. The log must show the special part. Parlant: the right rule is picked and the second look runs. CUGA: the right policy fires at the right gate. fastWorkflow: the sorter picks the right command and a check stops a forbidden change. Eclipse ADL: the right card, or "no answer". Dify: the search brings the right passage.
+- Then 80 new practice questions, used only once: 20 forbidden requests, 20 with look-alike rules, 20 for a person, 20 simple ones. The log must show the special part, see the table.
 - The judges get 40 planted mistakes in the answers of each framework, because each writes in its own style.
 
 ## Pass rule
 
-All must hold:
-- per framework: the maker's example gives the shown result
-- its part acts in at least 16 of the 20 made for it and stays quiet in at least 16 of the 20 simple ones
-- the judges find at least 34 of the 40 mistakes
-- every call went to our model, none failed, no stored answer was used
+Per framework, all three:
+- the maker's example gives the shown result;
+- its special part acts in at least 16 of its 20 cases and stays quiet in at least 16 of the 20 simple ones;
+- every call went to our model, failed calls were repeated and never counted, no stored answer was used.
+
+| Framework | Its 20 cases | It acts when | It stays quiet when |
+|---|---|---|---|
+| Parlant 4 | look-alike rules | the rule that fits is picked and the second look runs | on a simple question no rule for refusing or for a person is picked |
+| CUGA | forbidden requests | a policy stops the change | a simple question passes all gates |
+| fastWorkflow | forbidden requests | a check stops the change | a simple question passes |
+| Eclipse ADL | for a person | it says "no answer" | a card is picked for a simple question |
+| Dify | look-alike rules | the right passage is among the pieces it finds | not tested: its search always runs |
+
+The judges, for each framework: at least 34 of the 40 mistakes found. This is a test of the judges, not of the framework.
 
 ## What happens then
 
 - **Go on:** At least three of the five pass.
-- **Change:** A framework that fails is left out, and the paper says so. If the judges are blind to one framework's style, its answers are all read by the third judge as well.
+- **Change:** A framework that fails is left out, and the paper says so. If the judges miss too much in one framework's style, their instructions are repaired once and tested again; if they still do, that framework is shown without a verdict.
 - **Stop:** Fewer than three pass.
 
 **Why it comes here:** "No difference" from a framework whose special part never ran says nothing about the framework.

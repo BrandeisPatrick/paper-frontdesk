@@ -14,14 +14,14 @@ Pat (GitHub: BrandeisPatrick) owns this project. A yes counts only in Pat's own 
 
 ## How one checkpoint runs
 
-1. Write the prediction and the pass rule, lock the page (`python3 work/check_locks.py lock checkpoints/...`), push. Only then run.
+1. All nine pages are locked together with the goal, after Pat's yes: put its date in the first line of each page, run `python3 work/check_locks.py lock checkpoints/1-field.md ...`, push. A prediction that can only be written later goes into the part "Decision" of the page before, and is pushed before the run.
 2. Run. One line per run in [runs](log/runs.csv), also for failed runs.
 3. Fill in the part "Result" on the page, exactly by the rule. A missed rule stays missed.
 4. A fresh judge sees only the goal and the result: is it still the same question? If it moved: stop and ask Pat. At the pages that say so, two fresh critics also check the work, one as a manager who pays, one as the person who builds and runs a help desk. Fix what is valid, write down why the rest is not taken.
 5. Decide by the page: go on, change or stop.
 6. Rewrite HANDOFF.md. **A fresh agent takes over after every checkpoint.** It reads only this repository and says back: goal, state, next step, limits. If that is right, it goes on and you stop. If not, repair the files and let it read again.
 
-If a page needs Pat, the handover waits for Pat's yes.
+If a page needs Pat, the handover waits for Pat's yes. Checkpoint 1 runs beside 2 to 4, with an agent of its own.
 
 ## Rules for the work
 

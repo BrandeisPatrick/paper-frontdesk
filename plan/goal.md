@@ -50,7 +50,7 @@ Business: a manager deciding whether to pay for this, and the person who must bu
 - Made-up or openly licensed company information only. Nothing from Pat's employer or its clients. No real company's help desk, no real customers.
 - A vendor's claim is not a finding. Say who sells what.
 - The work is done by Claude. If Claude is tested or used as judge, say so and add a judge from another maker.
-- No model training.
+- No model training. The small sorter inside fastWorkflow is the one exception asked for; see "Money and yeses" above.
 - Rented computers: Pat has one limit for all projects together. Name this project's share, smallest useful amount first, at the day's prices, and paid API costs apart. Machines are shut down when a job ends.
 - Pat has little time and a small budget.
 - Never move a threshold. Report failures.

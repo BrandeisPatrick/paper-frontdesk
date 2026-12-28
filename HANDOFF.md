@@ -10,12 +10,15 @@ Proof: [checkpoints](checkpoints/README.md), [decisions](log/decisions.md) (the 
 
 ## Do this next
 
-Wait for Pat's answer to three questions:
-1. Are these nine checkpoints right?
+Wait for Pat's answers to three questions:
+1. Are the nine checkpoints right, with the changes to version 9 marked "open" in [decisions](log/decisions.md)?
 2. Is fastWorkflow instead of GEPA fine?
 3. May it start (first step, see the money line in the [goal](plan/goal.md))?
 
-Only after a yes to 3: write the date into `plan/goal.md`, lock it, `plan/design.md` and `checkpoints/1-field.md`, push, and begin with the first line of [checkpoint 1](checkpoints/1-field.md).
+If Pat only says "yes, start", ask about 1 and 2. When all three are answered:
+1. Add a line per answer to `log/decisions.md`.
+2. Replace "DRAFT" and "PROPOSED" by the date of the yes in `plan/goal.md`, `plan/design.md` and the nine checkpoint pages. Lock all eleven with `python3 work/check_locks.py lock ...` and push.
+3. Begin with the first line of [checkpoint 1](checkpoints/1-field.md).
 
 ## You may do now
 
@@ -34,7 +37,7 @@ Read, search the web, check facts and links, correct errors, improve these files
 - **Dify** blocks private addresses by default. **CUGA** runs code that the model writes.
 - The machine here has 4 cores, 15 GB memory and little free disk: one framework at a time.
 - The saved Runpod key was refused on 27 December (error 401).
-- The search caught 56 of 64 known papers. Do not check it again with the same 64: they gave us search words.
+- The search caught 56 of 64 known papers (62 when the journal first says so; two were added later). Do not check it again with the same 64: they gave us search words.
 - One study that may come close (10.1109/prai67447.2025.11412852) is behind a paywall. Chinese journal databases were not searched.
 
 ## Still running

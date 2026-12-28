@@ -49,7 +49,7 @@ If an agent asks whether it should go ahead with a request, the runner answers *
 
 ## 3. Setting up each way
 
-Common rules: a helper follows the maker's own guide, first runs the maker's own example, then gets three rounds on the 60 practice questions (rounds two and three on 30 of them); the plain prompt gets the same. Hours and lines of text are logged. The way to set it up is then written down and frozen. Whoever sets up a desk never sees its questions. **Learning from use and stored answers are off in every framework,** or a second try would only be a copy of the first. The gate's log must show new calls for every repeat.
+Common rules: a helper follows the maker's own guide, first runs the maker's own example, then gets three rounds on the 60 practice questions (rounds two and three on 30 of them); the plain prompt, with and without the second look, gets the same. Hours and lines of text are logged. The way to set it up is then written down and frozen. Whoever sets up a desk never sees its questions. **Learning from use and stored answers are off in every framework,** or a second try would only be a copy of the first. The gate's log must show new calls for every repeat.
 
 | Way | Version read | Own model | Handbook | Must be added or watched |
 |---|---|---|---|---|

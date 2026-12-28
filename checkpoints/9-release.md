@@ -1,6 +1,6 @@
 # 9. Does the evidence carry every claim?
 
-**State: PROPOSED on 28 December 2026. Pat has not approved it. Not locked, not started.**
+**PROPOSED on 28 December 2026, not approved.** (After Pat's yes this line becomes "Approved by Pat on ...", and all nine pages are locked.)
 
 **Prediction** (Claude's guess, there to be proven wrong): A fresh agent gets every number again from the stored answers.
 

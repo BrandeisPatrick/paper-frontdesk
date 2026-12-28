@@ -1,0 +1,17 @@
+# Flags an edit to a locked page or a removed line in the log. Free for public repositories. Reads only.
+name: locked pages
+on: [push]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          git clone -q "https://github.com/$GITHUB_REPOSITORY" repo
+          cd repo
+          git checkout -q "$GITHUB_SHA"
+          python3 work/check_locks.py "$BEFORE"

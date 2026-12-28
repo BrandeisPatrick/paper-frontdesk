@@ -1,0 +1,2 @@
+# Fingerprints of locked pages. Lines are only added. See work/check_locks.py.
+# plan/goal.md is NOT locked yet: Pat has not approved it.

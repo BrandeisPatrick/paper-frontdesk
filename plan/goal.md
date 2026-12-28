@@ -1,13 +1,15 @@
-# Goal (DRAFT, not approved, not locked)
+# Goal (DRAFT: not approved, not locked)
 
-Written 27 and 28 Dec 2026 from Pat's messages. It becomes GOAL.md only after Pat approves it in their own words. After that only Pat changes it.
+Written 27 and 28 December 2026 from Pat's messages. Pat locks it by saying yes in their own words. Then the date goes here, the fingerprint goes into [locked.txt](locked.txt), and only Pat changes it: a change is a new file, `goal-v2.md`, and this one stays.
+
+**Open question to Pat:** is fastWorkflow instead of GEPA fine? See [decisions](../log/decisions.md).
 
 ## The goal in three sentences (proposed by Claude, for Pat to approve)
 Write a review paper for business readers on AI agents for the front desk that covers all papers we can find, and says what has been measured about false answers, about the same answer again (also when the question is reworded) and about passing to a person. Test whether five general open frameworks (Parlant 4, CUGA, fastWorkflow, Eclipse ADL, and Dify as the yardstick, the most used builder) beat one plain prompt, with the same AI model, on made-up desks for Medicare, engineering, banking, online shopping and hotels. From what we see, propose a framework of our own, and test it once on questions that were locked away before.
 
-What this can and cannot give: it compares frameworks over all five desks together, for single typed messages, with handbooks of up to 12 pages. It does not name a winner for one industry, and does not prove an order among the five; their numbers stand side by side. "Better" needs four things: proven to say fewer false things, and as measured at most 3 points worse on each of needless calls for a person or questions back, right and complete answers, and needed hand-overs. The share of questions answered stands beside every number. All verdicts come from single messages; longer talks are only shown. If our own framework loses on the locked questions, the paper says so.
+What this can and cannot give: it compares frameworks over all five desks together, for single typed messages, with handbooks of up to 12 pages. It does not name a winner for one industry, and does not prove an order among the five; their numbers stand side by side. What "better" means is fixed at [checkpoint 5](../checkpoints/5-main-test.md). The share of questions answered stands beside every number. All verdicts come from single messages; longer talks are only shown. If our own framework loses on the locked questions, the paper says so.
 
-A first yes covers this goal, the full review (about 2 hours of Pat's time, whenever the draft is there) and the first stage of the test: at most $20, with the review's second AI reader, and about 70 minutes, to see if the five run and the test works. It also covers that a small sorter inside fastWorkflow learns from sentences written by Qwen (no AI model is trained, nothing by Claude goes in). The rest (at most $125, about 4 hours) needs a second yes. "Review only" is possible: no test, at most $5.
+**Money and yeses (proposed):** at most $140, in three steps that each need their own yes: $20, $49, $71. The first yes covers this goal, the full review and checkpoints 1 to 4. It also covers that a small sorter inside fastWorkflow learns from sentences written by Qwen (no AI model is trained, nothing by Claude goes in). "Review only" is possible: no test, at most $5. Version 9, which Pat said looks good, had $145 in two steps.
 
 ## How Pat shaped it (summary; the exact words are kept in Pat's private data set)
 
@@ -15,6 +17,7 @@ A first yes covers this goal, the full review (about 2 hours of Pat's time, when
 - 27 Dec 2026, late evening: it needs five frameworks, a data set, measures, an evaluation, and at the end a newer framework proposed from what we see. Two independent reviewers check each plan first.
 - 28 Dec 2026, just after midnight: the five must be general and among the newest and most promising, from research or open source, not made for one kind of desk.
 - **28 Dec 2026, 00:40: the plan looks good, but nothing may be launched yet.** The repository is to hold the plan, instructions, the design and the progress. This is not the yes that locks the goal.
+- 28 Dec 2026, 01:06: every research repository gets the same layout, rules against drift, and a fresh agent after every checkpoint. The checkpoints must be real scientific ones, made for this paper; the ones here are a proposal.
 
 The five industries other than the two named, and the five frameworks, were picked by Claude after a search.
 

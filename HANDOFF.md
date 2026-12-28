@@ -1,6 +1,6 @@
 # Handoff
 
-Rewritten at every handover. Last: 28 December 2026, 17:05 New York time.
+Rewritten at every handover. Last: 28 December 2026, 17:07 New York time.
 
 ## Where we are
 
@@ -8,7 +8,7 @@ Rewritten at every handover. Last: 28 December 2026, 17:05 New York time.
 
 In the night to 28 December Pat said yes to the goal, the checkpoints and fastWorkflow, without a start, and then (01:24) wanted to look at these decisions again. **So every yes is provisional and nothing is locked.** Pat reviews now, with a new agent.
 
-**Take the data from one place:** the hand-over data set, seven clean tables with source, licence and allowed use in every row (see [data files](work/DATA.md)). It lies in Pat's private Hugging Face data set; the card on its first page says what is in it and what is missing.
+**Take the data from one place:** the hand-over data set, seven clean tables with source, licence and allowed use in every row (see [data files](work/DATA.md)). It lies in Pat's private Hugging Face data set; the [data card](work/DATA-CARD.md) says what is in it and what is missing.
 
 Proof: [checkpoints](checkpoints/README.md), [decisions](log/decisions.md), [runs](log/runs.md) (empty), [data files](work/DATA.md).
 

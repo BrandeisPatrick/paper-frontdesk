@@ -6,7 +6,7 @@ As of 28 December 2026, 17:05 New York time. A new file gets a line here when it
 
 ## Start here: the hand-over data set (private)
 
-In the folder `dataset/` of Pat's private Hugging Face data set `BrandeisPatrick/front-desk-agents-private`: 14 MB, seven tables in one format (JSON, one row per line). Every row has its source, licence and allowed use. The card on the first page of the data set explains the columns, the cleaning and what is missing.
+In the folder `dataset/` of Pat's private Hugging Face data set `BrandeisPatrick/front-desk-agents-private`: 14 MB, seven tables in one format (JSON, one row per line). Every row has its source, licence and allowed use. The [data card](DATA-CARD.md) explains the columns, the cleaning, the licences and what is missing.
 
 | Table | Rows | What |
 |---|---|---|

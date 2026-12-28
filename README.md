@@ -39,7 +39,7 @@ As a person or an AI agent: read [AGENTS.md](AGENTS.md), then [HANDOFF.md](HANDO
 | [plan/](plan/) | `GOAL.md`, `DESIGN.md`, `locked.txt` (fingerprints of locked pages) |
 | [checkpoints/](checkpoints/README.md) | one page each |
 | [log/](log/) | [journal](log/journal.md), [runs](log/runs.md), [decisions](log/decisions.md). Only added to, never edited |
-| [work/](work/) | [BUILD.md](work/BUILD.md) (how to build the test), [DATA.md](work/DATA.md) (every data file, where it is), calculations (`stats/`), search and screening of papers (`review/`), later the code |
+| [work/](work/) | [BUILD.md](work/BUILD.md) (how to build the test), [DATA.md](work/DATA.md) (every data file, where it is), [DATA-CARD.md](work/DATA-CARD.md) (what the hand-over data set holds and lacks), calculations (`stats/`), search and screening of papers (`review/`), later the code |
 | [paper/](paper/) | notes on what existing work says, with dates and what was not checked. Later the draft |
 | [.claude/skills/research/](.claude/skills/research/SKILL.md) | the research skill that this project follows |
 

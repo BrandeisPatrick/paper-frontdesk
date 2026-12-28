@@ -1,6 +1,6 @@
 # Handoff
 
-Rewritten at every handover. Last: 28 December 2026, 16:07 New York time.
+Rewritten at every handover. Last: 28 December 2026, 16:09 New York time.
 
 ## Where we are
 
@@ -14,8 +14,8 @@ Proof: [checkpoints](checkpoints/README.md), [decisions](log/decisions.md), [run
 
 | | Question | Advice of the last agent | What happens |
 |---|---|---|---|
-| 1 | Do the goal, the five frameworks and the nine checkpoints stand? The changes since version 9 are the lines marked "open" in [decisions](log/decisions.md) | Yes, as they are. The biggest gain: checkpoint 3 shows for about $6 to $9 whether a plain prompt makes enough mistakes to compare anything | Yes: lock the pages. A change: correct the pages, add a line to the decisions, ask again |
-| 2 | May it start? The first step is checkpoints 1 to 4, at most $20 | Yes, once 1 is settled and the two keys below are there | Yes: steps below. No: wait |
+| 1 | Do the goal, the five frameworks and the nine checkpoints stand? The changes since version 9 are the lines marked "open" in [decisions](log/decisions.md) | Yes, as they are. The biggest gain: checkpoint 3 shows for about $6 to $9 whether a plain prompt makes enough mistakes to compare anything | Yes: steps 3 and 4 below. A change: correct the pages, add a line to the decisions, ask again |
+| 2 | May it start? The first step is checkpoints 1 to 4, at most $20 | Yes, once 1 is settled and the two keys below are there | Yes: step 5 below. No: wait |
 
 A few points are not for a public page. They stand in `private/HANDOFF-PRIVATE.md` in Pat's private data set (see Access). Read it before you talk to Pat. If you cannot open it, ask Pat for access.
 
@@ -24,11 +24,14 @@ A few points are not for a public page. They stand in `private/HANDOFF-PRIVATE.m
 1. Say back to Pat in a few lines: goal, state, next step, limits.
 2. Go through question 1 with Pat, best along the [table of checkpoints](checkpoints/README.md). If Pat only says "yes, start", ask about 1 first.
 
-Only when both answers are a yes:
+**After a yes to question 1** (this starts nothing):
 
-3. Add a line per answer to `log/decisions.md`.
-4. Replace "DRAFT" and "PROPOSED" by the date of the yes in `plan/GOAL.md`, `plan/DESIGN.md` and the nine checkpoint pages. Update the first line and the table of `checkpoints/README.md` and the status in `README.md`. Lock the eleven pages (not that README) with `python3 work/check_locks.py lock ...` and push.
-5. Begin with the first line of [checkpoint 1](checkpoints/1-field.md). If it finds no paper that already answers our question, a second agent starts [checkpoint 2](checkpoints/2-scoring.md) beside it.
+3. Add a line to `log/decisions.md`.
+4. In `plan/GOAL.md`, `plan/DESIGN.md` and the nine checkpoint pages, replace every "DRAFT", "PROPOSED", "not approved", "not locked", "(proposed)" and "proposed by Claude, for Pat to approve" by "Approved by Pat on" and the date. Read the top of each page once more: what stands there stays forever. Update the first line and the table of `checkpoints/README.md` and the status in `README.md`. Lock the eleven pages (not that README) with `python3 work/check_locks.py lock ...` and push.
+
+**After a yes to question 2:**
+
+5. Add a line to `log/decisions.md`. Begin with the first line of [checkpoint 1](checkpoints/1-field.md). If it finds no paper that already answers our question, a second agent starts [checkpoint 2](checkpoints/2-scoring.md) beside it.
 
 ## You may do now
 

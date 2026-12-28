@@ -75,7 +75,7 @@ Not designed yet, on purpose: a design now would be a guess. Fixed are only the 
 
 ## 5. The review
 
-Searching and screening are done, apart from one more search: 21,579 records found, 5,412 read as abstracts, 1,905 kept, 1,469 of them with a measured result. Then two AI readers from different makers read in this order: 60 papers to test the sorting rules; all that measure repeats or hand-over; all that compare designs; the rest. Rules: `work/review/SCREEN.md`, `paper/12-review-method.md`. Reporting follows PRISMA-ScR. First choice of journal: Communications of the AIS.
+Searching and screening are done, apart from one more search: 21,579 records found, 5,412 read as abstracts, 1,905 kept, 1,469 of them with a measured result. Then two AI readers from different makers (Claude and DeepSeek-V4.1-Flash) read in this order: 60 papers to test the sorting rules; all that measure repeats or hand-over; all that compare designs; the rest. Rules: `work/review/SCREEN.md`, `paper/12-review-method.md`. Reporting follows PRISMA-ScR. First choice of journal: Communications of the AIS.
 
 ## 6. Cost
 

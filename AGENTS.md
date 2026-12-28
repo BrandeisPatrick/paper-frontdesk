@@ -14,7 +14,7 @@ Pat (GitHub: BrandeisPatrick) owns this project. A yes counts only in Pat's own 
 
 ## How one checkpoint runs
 
-1. All nine pages are locked together with the goal, after Pat's yes: put its date in the first line of each page, run `python3 work/check_locks.py lock checkpoints/1-field.md ...`, push. A prediction that can only be written later goes into the part "Decision" of the page before, and is pushed before the run.
+1. All nine pages are locked together with the goal and the design, after Pat's yes to them (the yes to start is another one): put its date in the first line of each page, run `python3 work/check_locks.py lock checkpoints/1-field.md ...`, push. A prediction that can only be written later goes into the part "Decision" of the page before, and is pushed before the run.
 2. Run. One line per run in [runs](log/runs.md), also for failed runs.
 3. Fill in the part "Result" on the page, exactly by the rule. A missed rule stays missed.
 4. A fresh judge sees only the goal and the result: is it still the same question? If it moved: stop and ask Pat. At the pages that say so, two fresh critics also check the work, one as a manager who pays, one as the person who builds and runs a help desk. Fix what is valid, write down why the rest is not taken.
@@ -50,4 +50,4 @@ Tables in `work/review/` come from raw data in the private data set, folder `wor
 
 ## Git
 
-One branch, the default one. Small commits that say what changed. Look at the diff for private things before every push. Never rewrite the history, delete notes, open a pull request or push to another branch without Pat's yes. No folders inside the folders, except under `work/`. Older log lines name old places: `notes/` and `paper/sources/` are now `paper/`; `stats/` and `review/` are in `work/`; `plan/archive/` (version 9) is only in the history.
+One branch, the default one. You may push corrections to it without asking. Small commits that say what changed. Look at the diff for private things before every push. Never rewrite the history, delete notes, open a pull request or push to another branch without Pat's yes. No folders inside the folders, except under `work/`. Older log lines name old places: `notes/` and `paper/sources/` are now `paper/`; `stats/` and `review/` are in `work/`; `plan/archive/` (version 9) is only in the history.

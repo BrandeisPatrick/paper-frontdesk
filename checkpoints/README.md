@@ -4,7 +4,7 @@
 
 | | Question | Pat | State |
 |---|---|---|---|
-| | *Pat's yes: lock the goal, first money* | **decides** | **waiting** |
+| | *Pat: a yes to goal and pages locks them; another yes starts the first step* | **decides** | **waiting** |
 | [1](1-field.md) | What does the field already know, and did we find it? | checks numbers | not started |
 | [2](2-scoring.md) | Can we trust our own scoring? | reads answers | not started |
 | [3](3-problem.md) | Is there anything to fix? | | not started |

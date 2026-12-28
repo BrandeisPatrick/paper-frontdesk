@@ -26,3 +26,5 @@ Only add lines, never edit. A correction is a new line. Times are New York time.
 | 28 Dec, 01:18 | fastWorkflow in place of GEPA was open | fastWorkflow is in; the five are Parlant 4, CUGA, fastWorkflow, Eclipse ADL, Dify | All five can run a desk, so the comparison is fair | Pat said yes. This closes the open line on GEPA above |
 | 28 Dec, 01:28 | Goal, checkpoints and fastWorkflow: Pat said yes during the night, without a start | All provisional; nothing is locked | Pat wants to review tonight's research decisions again the next day | Pat. **Open** until Pat confirms |
 | 28 Dec, 15:57 | Layout of this repository | Public; the format shared by all research repositories; the research skill inside; old notes out | One format, clean and easy to pick up | Pat |
+| 28 Dec, 16:09 | Limit $145 (line above, marked open) | Replaced by the proposed $140 in three steps; only that line is still open | An old open line could mislead | Claude |
+| 28 Dec, 16:09 | One yes locks and starts | Two: a yes to the goal and the pages locks them, another yes starts the first step | Pat had given the first one without the second | Claude. **Open** |

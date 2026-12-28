@@ -1,13 +1,13 @@
 # Goal (DRAFT: not approved, not locked)
 
-Written 27 and 28 December 2026 from Pat's messages. Pat locks it by saying yes in their own words to the goal, the checkpoints and the five frameworks. Then the date goes here, the fingerprint goes into [locked.txt](locked.txt), and only Pat changes it: a change is a new file, `goal-v2.md`, and this one stays.
+Written 27 and 28 December 2026 from Pat's messages. Pat locks it by saying yes in their own words to the goal, the checkpoints and the five frameworks. Then the date goes here, the fingerprint goes into [locked.txt](locked.txt), and only Pat changes it: a change is a new file, `GOAL-v2.md`, and this one stays.
 
 ## The goal in three sentences (proposed by Claude, for Pat to approve)
 Write a review paper for business readers on AI agents for the front desk that covers all papers we can find, and says what has been measured about false answers, about the same answer again (also when the question is reworded) and about passing to a person. Test whether five general open frameworks (Parlant 4, CUGA, fastWorkflow, Eclipse ADL, and Dify as the yardstick, the most used builder) beat one plain prompt, with the same AI model, on made-up desks for Medicare, engineering, banking, online shopping and hotels. From what we see, propose a framework of our own, and test it once on questions that were locked away before.
 
 What this can and cannot give: it compares frameworks over all five desks together, for single typed messages, with handbooks of up to 12 pages. It does not name a winner for one industry, and does not prove an order among the five; their numbers stand side by side. What "better" means is fixed at [checkpoint 5](../checkpoints/5-main-test.md). The share of questions answered stands beside every number. All verdicts come from single messages; longer talks are only shown. If our own framework loses on the locked questions, the paper says so.
 
-**Money and yeses (proposed):** at most $140, in three steps that each need their own yes: $20, $49, $71. The first yes covers this goal, the full review and checkpoints 1 to 4. It also covers that a small sorter inside fastWorkflow learns from sentences written by Qwen (no AI model is trained, nothing by Claude goes in). "Review only" is possible: no test, at most $5. Version 9, which Pat said looks good, had $145 in two steps.
+**Money and yeses (proposed):** at most $140, in three steps that each need their own yes: $20, $49, $71. A yes to this goal alone locks the pages and starts nothing. The yes to start, a second one, covers the full review and checkpoints 1 to 4, at most $20. It also covers that a small sorter inside fastWorkflow learns from sentences written by Qwen (no AI model is trained, nothing by Claude goes in). "Review only" is possible: no test, at most $5. Version 9, which Pat said looks good, had $145 in two steps.
 
 ## How Pat shaped it (summary; the exact words are kept in Pat's private data set)
 

@@ -32,3 +32,4 @@ What was done, what surprised us. Only add lines at the end, never edit. A mista
 - 01:24 Pat approved fastWorkflow in place of GEPA. The goal, the checkpoints and the start still wait for a yes.
 - 01:28 Pat wants to review the research decisions again the next day. Goal, checkpoints and fastWorkflow are provisional until then. Nothing locked, started or spent.
 - 15:57 Moved to the shared format: `GOAL.md`, `DESIGN.md`, `log/runs.md`, notes directly in `paper/`, research skill added. Out of the current files: version 9 of the plan and two instructions for helpers. The parts of version 9 that stand nowhere else are now `paper/31` (why these five), `paper/32` (map of the papers) and `paper/33` (all 1,905 papers kept).
+- 16:07 Prepared for a new agent: HANDOFF rewritten with the open decisions and advice, list of all data files with checksums in `work/DATA.md`. Every private file was compared with its saved copy: nothing needed is only on the temporary machine.

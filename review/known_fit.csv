@@ -117,3 +117,4 @@
 "2603.29665","test","","","travel","task","Latent failures occur in 8-17% of trajectories involving mutating tool calls, even when the final outcome is correct"
 "2509.02563","out","other","","","",""
 "2603.21172","out","other","","","",""
+"2401.08772","design","","I; F","it","none","Stays silent when a message is off topic or the answer looks unsure; refuses off-topic messages with 99% precision and 92% recall"

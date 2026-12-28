@@ -1,6 +1,6 @@
-# How to design a front-desk AI agent: a review of the published designs
+# AI agents for the front desk: a review, a test of five published frameworks, and a new one proposed
 
-Plan and working material for a review paper for business readers. It maps the published designs of customer service, reception and help desk agents, and asks of each:
+Plan and working material for a review paper for business readers. It maps the published designs of customer service, reception and help desk agents, plans a test of five published frameworks (Parlant, MICA, Genie Worksheets, Marcel, HuixiangDou) beside one plain prompt, and ends with a proposal of its own. Two questions:
 
 1. how often the agent tells a customer something that is not true or not in the company's information;
 2. how often it gives the same answer when the same question comes again, also in other words.

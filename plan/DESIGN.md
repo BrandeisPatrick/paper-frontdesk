@@ -1,6 +1,6 @@
 # Design: frameworks, data, measures, cost
 
-DRAFT of 28 December 2026. This is version 9, which Pat said looks good (kept as it was in [archive/](archive/)), plus the changes that the proposed checkpoints need. Each change is a line marked "open" in [decisions](../log/decisions.md). The page is locked together with the goal. How to build it: [work/BUILD.md](../work/BUILD.md).
+DRAFT of 28 December 2026. This is version 9, which Pat said looks good (kept in the history of this repository, 28 December, 00:51), plus the changes that the proposed checkpoints need. Each change is a line marked "open" in [decisions](../log/decisions.md). The page is locked together with the goal. How to build it: [work/BUILD.md](../work/BUILD.md).
 
 ## 1. The ways that are compared
 
@@ -12,7 +12,7 @@ DRAFT of 28 December 2026. This is version 9, which Pat said looks good (kept as
 | **Eclipse ADL** (started by Deutsche Telekom, early version) | One card per case; the agent picks one or says "no answer" | Made for customer service by a company with millions of service calls | No measured result found; the likeliest to fail to run |
 | **Dify** (LangGenius, Dec 2026) | The usual click-together builder, closest open match to Kore.ai | The most used builder: the yardstick | Can answer freely when it finds nothing |
 
-All five are general, open and can be run by oneself. None is proven for a front desk. The rule that chose them: general, open, new since July 2025, a reason to expect more, a different way of working, and one place for the most used builder. The full list is in `archive/plan-v9.html`, section "The five frameworks".
+All five are general, open and can be run by oneself. None is proven for a front desk. The rule that chose them: general, open, new since July 2025, a reason to expect more, a different way of working, and one place for the most used builder. The full list: [why these five](../paper/31-why-these-five.md).
 
 Beside them run:
 - **the plain prompt:** one prompt with the whole handbook and the same three tools;
@@ -75,11 +75,11 @@ Not designed yet, on purpose: a design now would be a guess. Fixed are only the 
 
 ## 5. The review
 
-Searching and screening are done, apart from one more search: 21,579 records found, 5,412 read as abstracts, 1,905 kept, 1,469 of them with a measured result. Then two AI readers from different makers read in this order: 60 papers to test the sorting rules; all that measure repeats or hand-over; all that compare designs; the rest. Rules: `work/review/SCREEN.md`, `paper/sources/12-review-method.md`. Reporting follows PRISMA-ScR. First choice of journal: Communications of the AIS.
+Searching and screening are done, apart from one more search: 21,579 records found, 5,412 read as abstracts, 1,905 kept, 1,469 of them with a measured result. Then two AI readers from different makers read in this order: 60 papers to test the sorting rules; all that measure repeats or hand-over; all that compare designs; the rest. Rules: `work/review/SCREEN.md`, `paper/12-review-method.md`. Reporting follows PRISMA-ScR. First choice of journal: Communications of the AIS.
 
 ## 6. Cost
 
-The limits stand in the [goal](goal.md). How each splits into rented computers and paid AI:
+The limits stand in the [goal](GOAL.md). How each splits into rented computers and paid AI:
 
 | Step | Rented + paid AI, at most |
 |---|---|

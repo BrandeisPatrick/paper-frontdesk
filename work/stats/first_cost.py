@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Cost calculator for the front-desk agent test. No network, no AI calls.
 
-Run:      python3 08-cost.py                 (all price options, 1 and 3 tries)
-Change:   python3 08-cost.py --tries 2 --arms 5 --calls 2.5 --thinking 500
+Run:      python3 first_cost.py                 (all price options, 1 and 3 tries)
+Change:   python3 first_cost.py --tries 2 --arms 5 --calls 2.5 --thinking 500
 Prices:   official pages opened 27 Dec 2026, see 08-prices-models.md for each URL.
 All prices are US dollars per 1 million tokens.
 """

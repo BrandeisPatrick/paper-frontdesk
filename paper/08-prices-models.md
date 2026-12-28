@@ -1,7 +1,7 @@
 # 08 Prices and choice of models
 
 Checked 27 Dec 2026, about 19:00 New York time. All US dollars. All prices are vendors' own list prices, read on their pages today. No model was called, nothing was rented.
-Calculator: `08-cost.py` in this folder (no network; `python3 08-cost.py --help`).
+Calculator: `work/stats/first_cost.py` (no network; `python3 work/stats/first_cost.py --help`).
 
 ## 1. What should change the plan
 

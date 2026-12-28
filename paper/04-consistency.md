@@ -68,7 +68,7 @@ For question q with n tries (5 wordings x 2), fact record f:
 **Interval for C and agreement:** resample whole questions, 10,000 times, take the middle 95%. **For S and R:** Wilson interval on the count of questions. **If every question is perfect,** resampling wrongly gives 100-100: use the Wilson or exact interval. Basis: [Miller 2024](https://arxiv.org/abs/2411.00640) (cluster by question, compare question by question, more tries soon stop helping; Anthropic author; P) and [Bowyer et al. 2025](https://arxiv.org/abs/2503.01747) (usual formulas too narrow under a few hundred items; P).
 **Comparing frameworks:** same questions, take the difference per question, resample questions. Correct for several comparisons (Holm).
 
-### 3d. Worked widths (ours; script `04-consistency-sim.py`)
+### 3d. Worked widths (ours; script `work/stats/consistency_sim.py`)
 Assumed: a minority of questions is shaky (8%, 20% or 38% of them), the rest slips 0.2% of the time. **Real spread is unknown: redo after the first stage.**
 
 Usual-answer rate, 95% interval, half-width in points; 5 wordings. Results for 4, 2 or 1 tries per wording differ by 0.1 or less:

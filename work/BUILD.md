@@ -1,6 +1,6 @@
 # How to build the test
 
-A guide, not a locked page: steps and tools here may change, with the reason in the [journal](../log/journal.md). What is measured, on which data, and for how much money stands in [plan/design.md](../plan/design.md); the pass rules stand on the [checkpoint pages](../checkpoints/README.md).
+A guide, not a locked page: steps and tools here may change, with the reason in the [journal](../log/journal.md). What is measured, on which data, and for how much money stands in [plan/DESIGN.md](../plan/DESIGN.md); the pass rules stand on the [checkpoint pages](../checkpoints/README.md).
 
 **Nothing here is built yet.** Statements about the frameworks come from reading their code on 28 December 2026, at the versions named below, not from running them.
 
@@ -27,7 +27,7 @@ flowchart LR
 | Part | What it must do |
 |---|---|
 | **Gate** | The only way to a model. Sets temperature 0 and thinking off, lets only the allowed models through, logs every call with question number, tokens and time. Also speaks the Azure path that Eclipse ADL needs |
-| **Model** | Qwen3.8-27B-FP8, commit `c3a462cc3d38` (see `paper/sources/08-prices-models.md`). Version of vLLM and its tool-call setting are fixed and logged before checkpoint 2. Second model later: Gemma 4 31B |
+| **Model** | Qwen3.8-27B-FP8, commit `c3a462cc3d38` (see `paper/08-prices-models.md`). Version of vLLM and its tool-call setting are fixed and logged before checkpoint 2. Second model later: Gemma 4 31B |
 | **Tool server** | Offers the same three tools to all: `lookup_record`, `change_record`, `call_person`. Logs every change |
 | **Records** | About 40 made-up customers per desk, one for each question that needs a record. Set back before every round |
 | **Runner** | Sends each question, about ten side by side, each round apart. Repeats a whole question if the gate shows a failed or late call. A failed call never counts as an answer |

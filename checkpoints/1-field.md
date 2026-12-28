@@ -9,7 +9,7 @@
 - First of all: one more look for a paper that has already answered our question.
 - Finish the search, with the names of platforms (Dify, Coze, n8n, Botpress, Chatwoot, RAGFlow and others) and the words of the papers that were missed. Check it against 60 fitting papers drawn at random from the reference lists of the reviews we found, never used to choose search words. If fewer than 60 fit, take all and print the range.
 - Two AI readers from different makers sort 60 papers by design, apart from each other.
-- Read all kept papers in full, in the order given in plan/design.md, and fill the table of evidence.
+- Read all kept papers in full, in the order given in plan/DESIGN.md, and fill the table of evidence.
 - Pat checks the 20 numbers that carry the main claims, and 30 dropped papers.
 
 ## Pass rule

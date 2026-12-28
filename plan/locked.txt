@@ -1,2 +1,3 @@
 # Fingerprints of locked pages. Lines are only added. See work/check_locks.py.
 # plan/goal.md is NOT locked yet: Pat has not approved it.
+# 28 December 2026: the goal page is now plan/GOAL.md, the design page plan/DESIGN.md. Neither is locked yet.

@@ -31,3 +31,4 @@ What was done, what surprised us. Only add lines at the end, never edit. A mista
 - 01:21 The entries since 01:02, here and in the decisions, were still corrected (mostly their times) before their first push. From this push on, nothing is edited.
 - 01:24 Pat approved fastWorkflow in place of GEPA. The goal, the checkpoints and the start still wait for a yes.
 - 01:28 Pat wants to review the research decisions again the next day. Goal, checkpoints and fastWorkflow are provisional until then. Nothing locked, started or spent.
+- 15:57 Moved to the shared format: `GOAL.md`, `DESIGN.md`, `log/runs.md`, notes directly in `paper/`, research skill added. Out of the current files: version 9 of the plan and two instructions for helpers. The parts of version 9 that stand nowhere else are now `paper/31` (why these five), `paper/32` (map of the papers) and `paper/33` (all 1,905 papers kept).

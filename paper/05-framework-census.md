@@ -1,6 +1,6 @@
 # 05 Framework census: what "all the agent frameworks" means
 
-Checked 27 Dec 2026, evening New York time. Full data: `05-framework-census.csv` (144 candidates, all with source fields).
+Checked 27 Dec 2026, evening New York time. Full data: `work/review/framework_census.csv` (144 candidates, all with source fields).
 
 ## Findings that change the plan
 1. **"All" is a list of 45, made by a rule, out of 144 candidates.** The report can say "every kit that met these seven questions on 27 Dec 2026".

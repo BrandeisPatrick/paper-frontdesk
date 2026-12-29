@@ -2,7 +2,7 @@
 
 As of 28 December 2026, 17:05 New York time. A new file gets a line here when it is made.
 
-**In short:** the only data so far come from the search for papers. There are no test questions, no answers of any framework and no results, because nothing was run.
+The handover covers literature, frameworks and outside material, including the proposed 145-question public check. Our own test questions, model replies and study results do not exist. This inventory reports the previous handover. See [current access](../HANDOFF.md#access-and-limits) before relying on it.
 
 ## Start here: the hand-over data set (private)
 
@@ -48,9 +48,11 @@ The 145 public questions and their pages are in the hand-over data set, not yet 
 
 | What | Made at checkpoint | Goes to |
 |---|---|---|
-| Handbooks, customer records, practice questions | from 2 on | private until the test is over, then public |
-| 640 open and 640 locked questions with right answers | after 3 | private; only the fingerprint is public before the run |
-| Answers, verdicts, call logs | 2 to 8 | private first; tables in `log/runs.md` and on the checkpoint pages |
+| Handbooks, customer records, practice questions | from 2 on | private pending explicit release approval |
+| 640 open and 640 locked questions with right answers | after 3 | private with only a dated fingerprint eligible for approved sharing before the run |
+| Answers, verdicts, call logs | 2 to 8 | private with run metadata in [runs](../log/runs.md) and aggregate results on checkpoint pages |
+
+See the [index](../checkpoints/README.md#shared-controls-and-outputs) for planned outputs at each step. Specific paths for future private artifacts remain unassigned. Add new files to this register and the private manifest when made. Only list safe identifiers and aggregate information here.
 
 ## Only on the temporary machine
 

@@ -28,3 +28,4 @@ Only add lines, never edit. A correction is a new line. Times are New York time.
 | 28 Dec, 15:57 | Layout of this repository | Public; the format shared by all research repositories; the research skill inside; old notes out | One format, clean and easy to pick up | Pat |
 | 28 Dec, 16:09 | Limit $145 (line above, marked open) | Replaced by the proposed $140 in three steps; only that line is still open | An old open line could mislead | Claude |
 | 28 Dec, 16:09 | One yes locks and starts | Two: a yes to the goal and the pages locks them, another yes starts the first step | Pat had given the first one without the second | Claude. **Open** |
+| 28 Dec, 18:08 | Scientific rules remain proposed | [Clarifications and unresolved cases](../plan/PENDING.md) separated for review | Prevent guesses about thresholds, access, costs or fallback comparisons | **Open**. No change to the goal, design or checkpoints |

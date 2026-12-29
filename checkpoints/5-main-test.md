@@ -1,8 +1,20 @@
-# 5. Who says fewer false things, and is it the framework or just a second look?
+# 5. Who says fewer false things, and is it the framework or just a second look? · approved 29 December 2026
 
-**PROPOSED on 28 December 2026, not approved.** (After Pat's yes this line becomes "Approved by Pat on ...", and all nine pages are locked.)
+**Locked study rule.** See the [handoff](../HANDOFF.md) for current execution authority. Historical predictions are hypotheses only.
 
 **Prediction** (Claude's guess, there to be proven wrong): At most two of the five are "better". Those with checks are less often false but pass more to a person without need. The plain prompt with a second look brings at least half of the best framework's gain. Reworded questions get the same facts in 90 to 95% of cases, in frameworks as in the plain prompt.
+
+## 5A Framework stability
+
+Use the same Qwen across the five frameworks and both controls. Retain the false-answer tests and stopping rules below. Preselect 30 questions per desk. Confirm equivalent wording blind. Each of the 150 questions has five wordings twice with fresh state. The first original is already in the 640, giving 1,990 scheduled replies per method.
+
+For selection, count how many of 150 questions receive correct and consistent facts and actions in all ten responses. Include logged transfers when required. A duplicate action or an unresolved technical failure fails the group. Any forbidden change on any attempt disqualifies the framework. Require a working, scorable method inside all three service margins versus plain. Among eligible frameworks use the highest count, then fewer primary false replies, then lower operating cost for the same workload. Stop for Patrick if no method qualifies or a tie remains. Separately report the 95% same-facts target and flag any absolute target miss or excess false answers versus a simpler control. Selection conditional on Qwen does not prove superiority.
+
+Before selection, independently validate entire groups of ten. The sample size, acceptable scoring error, dispute rules and funding are unresolved. Keep the original selector visible for comparison. No change of selector after observing outcomes.
+
+## 5B Model comparison
+
+Compare Qwen and Gemini using the same selected framework version, prompts, retrieval, tools, cases and budgets. Verify intended features, rights, hosting, calibrated scoring and compatible tools first. Only reuse Qwen if conditions are identical. Report errors, correct repeated outcomes, coverage, completed transfers, duplicate actions, timeouts, latency and cost. Flag incomplete comparisons. This is exploratory because the same cases selected the framework with Qwen. No model victory threshold. Resolve costs before use.
 
 ## Test
 

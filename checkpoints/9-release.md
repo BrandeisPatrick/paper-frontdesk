@@ -1,6 +1,6 @@
-# 9. Does the evidence carry every claim?
+# 9. Does the evidence carry every claim? · approved 29 December 2026
 
-**PROPOSED on 28 December 2026, not approved.** (After Pat's yes this line becomes "Approved by Pat on ...", and all nine pages are locked.)
+**Locked study rule.** See the [handoff](../HANDOFF.md) for current execution authority. Historical predictions are hypotheses only.
 
 **Prediction** (Claude's guess, there to be proven wrong): A fresh agent gets every number again from the stored answers.
 

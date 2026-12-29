@@ -1,6 +1,6 @@
 # Checkpoint and experiment index
 
-**All nine checkpoints are proposed, unlocked and unstarted.** [Current handoff](../HANDOFF.md) · [Goal](../plan/GOAL.md) · [Open decisions](../plan/PENDING.md)
+**All nine pages approved on 29 December 2026. The numbered pages take priority over older implementation details in this index.** [Current handoff](../HANDOFF.md) · [Goal](../plan/GOAL.md) · [Open decisions](../plan/PENDING.md)
 
 Use this index to plan the work. The numbered pages hold the exact tests, predictions, pass rules and responses to a miss. The [design](../plan/DESIGN.md) sets the data, measures and limits. Historical estimates, simulations and suggestions cannot change them.
 
@@ -79,6 +79,8 @@ Estimates use the [cost assumptions](../work/stats/checkpoints_cost.py) with tot
 
 ## 5. Main test
 
+[5A](5-main-test.md#5a-framework-stability) selects for correct stable outcomes. [5B](5-main-test.md#5b-model-comparison) compares Qwen and Gemini on the frozen framework. Prior costs exclude this expansion.
+
 [Open experiment](5-main-test.md#test) · [Exact labels and margins](5-main-test.md#pass-rule) · [Change or stop](5-main-test.md#what-happens-then) · [Result](5-main-test.md#result) · [Decision](5-main-test.md#decision)
 
 - Run plain first on 640 open questions for about $3 within the $49 cap. **Stop for the owner below 16 false answers.** Compare the frameworks and second look on the same set with repeats. Also show Dify and CUGA on 160 open questions with full handbook versus own search as a sensitivity check.
@@ -108,7 +110,7 @@ Estimates use the [cost assumptions](../work/stats/checkpoints_cost.py) with tot
 
 - A fresh helper sets up from the written guide alone. Use the 640 sealed questions from five new companies once. Score as at 5. Adjust for four comparisons. Compare our design with plain, second look and best framework, and compare best with plain.
 - Propose our design only with proven reductions and all three limits met against **each** comparator. Apply the exact partial, price, promising or failure wording on the page. The best framework is confirmed only if proven again. Preserve every outcome. No result-based stop or rerun.
-- Then check direction only with Gemma 4 31B and separately with 145 outside questions ([78 WixQA + 67 Corvane Life](../plan/DESIGN.md#2-the-data)). The [cost model](../work/stats/checkpoints_cost.py) assumes four methods, 640 once per method on the second model and 145 per method outside. [Outside keys are unfinished](../plan/PENDING.md#11-outside-checks).
+- The old Gemma 4 31B check is on hold. Check direction separately with 145 outside questions ([78 WixQA + 67 Corvane Life](../plan/DESIGN.md#2-the-data)). The [cost model](../work/stats/checkpoints_cost.py) assumes four methods, 640 once per method on the second model and 145 per method outside. [Outside keys are unfinished](../plan/PENDING.md#11-outside-checks).
 - Keep sealed inputs and raw logs private. Record ranges, claims and both direction checks. Estimated $44.27 within $52, split into $26 locked, $21 second model and $5 outside.
 
 ## 9. Release

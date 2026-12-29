@@ -1,6 +1,6 @@
 # Rules for every agent who works here
 
-**Current scope.** Only local documentation on the isolated draft branch is authorized. No locking, experiments, spending, pushes or publication. This limit overrides standing Git permissions and any automatic start in the research skill. Follow [HANDOFF](HANDOFF.md) and the [checkpoint index](checkpoints/README.md) before any later transition.
+**Current scope, 29 December 2026.** The owner approved the plan and requested a start. Follow [HANDOFF](HANDOFF.md) for the active checkpoint and [checkpoints](checkpoints/README.md) for dependencies. Begin with the free overlap check. Keep prior gates. No push, upload, publication, external contact, paid work or training follows from this entry.
 
 Read this page, [HANDOFF.md](HANDOFF.md) (where we are, what is allowed now), [plan/GOAL.md](plan/GOAL.md), and the page of the current checkpoint. The rest only when you need it.
 
@@ -52,6 +52,6 @@ Tables in `work/review/` come from raw data in the private data set, folder `wor
 
 ## Git
 
-The following standing workflow is suspended for this draft. A push requires separate owner permission.
+The following standing workflow is suspended for this local branch. A push requires separate owner permission.
 
 One branch, `main`. You may push corrections to it without asking. Small commits that say what changed. Look at the diff for private things before every push. Never rewrite the history, delete notes, open a pull request or push to another branch without Pat's yes. No folders inside the folders, except under `work/`. Older log lines name old places: `notes/` and `paper/sources/` are now `paper/`; `stats/` and `review/` are in `work/`; `plan/archive/` (version 9) is only in the history.

@@ -1,6 +1,6 @@
-# 4. Does each framework really do its special thing?
+# 4. Does each framework really do its special thing? · approved 29 December 2026
 
-**PROPOSED on 28 December 2026, not approved.** (After Pat's yes this line becomes "Approved by Pat on ...", and all nine pages are locked.)
+**Locked study rule.** See the [handoff](../HANDOFF.md) for current execution authority. Historical predictions are hypotheses only.
 
 **Prediction** (Claude's guess, there to be proven wrong): Four of the five run. Eclipse ADL is the likeliest to fail.
 

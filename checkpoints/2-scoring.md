@@ -1,6 +1,6 @@
-# 2. Can we trust our own scoring?
+# 2. Can we trust our own scoring? · approved 29 December 2026
 
-**PROPOSED on 28 December 2026, not approved.** (After Pat's yes this line becomes "Approved by Pat on ...", and all nine pages are locked.)
+**Locked study rule.** See the [handoff](../HANDOFF.md) for current execution authority. Historical predictions are hypotheses only.
 
 **Prediction** (Claude's guess, there to be proven wrong): The judges find about 95% of planted mistakes. The plain prompt, run twice, changes between false and not false on fewer than 1 question in 100.
 

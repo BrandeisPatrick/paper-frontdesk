@@ -1,6 +1,6 @@
-# 1. What does the field already know, and did we find it?
+# 1. What does the field already know, and did we find it? · approved 29 December 2026
 
-**PROPOSED on 28 December 2026, not approved.** (After Pat's yes this line becomes "Approved by Pat on ...", and all nine pages are locked.)
+**Locked study rule.** See the [handoff](../HANDOFF.md) for current execution authority. Historical predictions are hypotheses only.
 
 **Prediction** (Claude's guess, there to be proven wrong): Most papers measure solved tasks, not false answers. Fewer than 1 in 10 compare a design with a plain prompt on the same model.
 

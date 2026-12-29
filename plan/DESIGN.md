@@ -1,6 +1,6 @@
-# Design: frameworks, data, measures, cost
+# Design: frameworks, data, measures, cost · approved 29 December 2026
 
-DRAFT of 28 December 2026. This is version 9, which Pat said looks good (kept in the history of this repository, 28 December, 00:51), plus the changes that the proposed checkpoints need. Each change is a line marked "open" in [decisions](../log/decisions.md). The page is locked together with the goal. How to build it: [work/BUILD.md](../work/BUILD.md).
+Approved study design. The original draft remains in local history. Unresolved items in [pending decisions](PENDING.md) need resolution before affected work. Historical setup examples and prices are assumptions. See [implementation notes](../work/BUILD.md).
 
 ## 1. The ways that are compared
 
@@ -19,7 +19,7 @@ Beside them run:
 - **the plain prompt with a second look:** the same, then the same model checks its own draft against the handbook once, and corrects it or calls a person;
 - **a faulty agent** with 20 wrong facts, which must score worse.
 
-Same AI model for all: Qwen3.8-27B, randomness zero, long thinking off. Second model, only at checkpoint 8: Gemma 4 31B.
+Hold one Qwen configuration fixed across frameworks. The reference draft used Qwen3.8-27B with randomness zero and thinking off. Compare Qwen and Gemini on the frozen selection at 5B. Pin exact versions before use. Keep Claude out of tests and judging. The old Gemma directional check is on hold pending reconciliation with the two-family scope.
 
 ## 2. The data
 
@@ -71,11 +71,11 @@ The targets above are for one way alone. Two ways are compared over all 640 ques
 Not designed yet, on purpose: a design now would be a guess. Fixed are only the rules:
 - At most four parts. Every part needs a reason from the review or from a mistake seen in the test.
 - Ours, the best of the five, the plain prompt and the second look get the same three rounds on the same 160 open questions. Ours is designed after seeing the mistakes on all 640; the paper says so.
-- The best of the five is picked by rule: the fewest false answers among those inside the three limits; if none is inside, the fewest false answers.
+- Select for stability as defined in [5A](../checkpoints/5-main-test.md#5a-framework-stability). Show the former selector alongside it, fewest false answers among frameworks inside all three service limits, or fewest false overall if none is inside. Do not switch rules after results. Resolve downstream selection, eligibility and any validation gaps before 5A.
 
 ## 5. The review
 
-Searching and screening are done, apart from one more search: 21,579 records found, 5,412 read as abstracts, 1,905 kept, 1,469 of them with a measured result. Then two AI readers from different makers (Claude and DeepSeek-V4.1-Flash) read in this order: 60 papers to test the sorting rules; all that measure repeats or hand-over; all that compare designs; the rest. Rules: `work/review/SCREEN.md`, `paper/12-review-method.md`. Reporting follows PRISMA-ScR. First choice of journal: Communications of the AIS.
+The historical screening record, pending the final search and independent checks, reported 21,579 records found, 5,412 read as abstracts, 1,905 retained entries before deduplication and 1,469 entries with a measured result. The [data card](../work/DATA-CARD.md) reports 1,904 distinct retained works. These are preparation counts. Then two AI readers from different makers (independent providers to be confirmed, excluding Claude) read in this order: 60 papers to test the sorting rules; all that measure repeats or hand-over; all that compare designs; the rest. Rules: `work/review/SCREEN.md`, `paper/12-review-method.md`. Reporting follows PRISMA-ScR. First choice of journal: Communications of the AIS.
 
 ## 6. Cost
 
@@ -86,9 +86,9 @@ The limits stand in the [goal](GOAL.md). How each splits into rented computers a
 | Checkpoints 1 to 4 | $11 + $9 |
 | Checkpoint 5: main test | $35 + $14 |
 | Checkpoints 6 to 8: own framework, locked questions, second model, public questions | $50 + $21 |
-| All; about $124 of it expected | $96 + $44 |
+| Original combined ceilings before repricing | $96 + $44 |
 
-Worked out in `work/stats/checkpoints_cost.py`. Speeds and calls per answer are assumptions; checkpoint 4 measures them. In the first step there is room for a harder mix at 3 or for a repair at 2, not for both. When a limit is reached, the work stops and Pat is asked. Money left over never moves to another step. Pat's time: about 7 hours in all.
+Worked out in `work/stats/checkpoints_cost.py`. Speeds and calls per answer are assumptions; checkpoint 4 measures them. Either early retry can exceed the AI sublimit. Recheck the price before a retry. No expanded budget is implied by 5A or 5B. When a limit is reached, the work stops and Pat is asked. Money left over never moves to another step. Pat's time: about 7 hours in all.
 
 ## 7. What the test cannot show
 

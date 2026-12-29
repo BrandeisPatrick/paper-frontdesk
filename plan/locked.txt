@@ -1,3 +1,15 @@
 # Fingerprints of locked pages. Lines are only added. See work/check_locks.py.
 # plan/goal.md is NOT locked yet: Pat has not approved it.
 # 28 December 2026: the goal page is now plan/GOAL.md, the design page plan/DESIGN.md. Neither is locked yet.
+# 29 December 2026. Approved local edition. Approval status in the preceding comments is historical.
+8668f2d5d2691e21fe2aa44962359f059042826a47701764a862a095382d81a8  plan/GOAL.md
+281162cdef328de4fbfb705972bd02ad4da5ec3e3409c348defd24b22411b3e4  plan/DESIGN.md
+7d266d72aecd9749b47b8120c062eee9f0c1d0c52db782684947defa6e4a0a83  checkpoints/1-field.md
+038ec78c358690eddb479f9787de0d23db24de9ff735cfcd9cb83a2d92f048d0  checkpoints/2-scoring.md
+6cedba6129484b16fa92f75affdd7b6981535fc62758c6497e739d28e4f62348  checkpoints/3-problem.md
+9ac85482a0c5adb17d1e5ddc4b7cc8438e774bea9ee0cbeeeeffb7ecd27b5b81  checkpoints/4-frameworks.md
+b84dc3a30aad7454bafbcc82985699e69a3fa5affb330964c8745aa7109c276f  checkpoints/5-main-test.md
+e47bd7df9be1e284900e8d1d565f59a6206b0c775dc31cde555f65eeb2a62c83  checkpoints/6-causes.md
+600f3720898c5bb1870f9058ed37357c2fbd992130f9fa4a4c4a10354076d019  checkpoints/7-own-framework.md
+22b65227a7df90227997b1dd854d428ba69e297eaa2a348f84fc0a2f1a1f45bf  checkpoints/8-new-ground.md
+696f89cdf79a9ec329ddc95967e51448293a61cb9227739c2f39967e44324f8d  checkpoints/9-release.md

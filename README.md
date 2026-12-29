@@ -2,7 +2,7 @@
 
 Do five general-purpose frameworks help a service desk give fewer false answers than one plain prompt? Does the answer stay consistent when a customer asks again in other words? This proposed review and comparison is for people who pay for and operate a help desk.
 
-**Planning only · $0 spent · no experiment or checkpoint started.** The owner will review this project separately. The current authorization covers local documentation only.
+**Approved 29 December 2026.** Begin with checkpoint 1. See [handoff](HANDOFF.md). The study compares framework stability with Qwen and then Qwen and Gemini on the selected framework.
 
 ## Where to start
 

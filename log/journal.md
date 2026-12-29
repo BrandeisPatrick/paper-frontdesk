@@ -39,3 +39,7 @@ What was done, what surprised us. Only add lines at the end, never edit. A mista
 - 18:04 The only branch is now `main`.
 - 18:08 Local documentation draft on a separate branch from `main`. Linked the [experiment index](../checkpoints/README.md), [pending decisions](../plan/PENDING.md) and access status so the next reader can resume from the files. No study activity, lock, spending or publication.
 - 18:10 A fresh repository-only readback confirmed the route through all nine checkpoints. Clarified setup, data access boundaries, scoring checks and cost allocations. Earlier screening guidance is separated from the proposed rules. No change to scientific criteria.
+
+## 29 December 2026
+- 14:12 Owner approval and start received. Preserved the earlier verified draft separately. Current upstream matched 5976a25. Two independent critics checked the nine-checkpoint recap before approval. Pilot remains exploratory. No lock or action on main.
+- 14:14 Locked the approved edition locally. Checked the original prediction and pass sections against the preserved draft. CP5 adds the separate stability selection and model comparison. Costs require repricing before the affected work.

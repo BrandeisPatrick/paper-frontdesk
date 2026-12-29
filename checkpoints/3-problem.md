@@ -1,6 +1,6 @@
-# 3. Is there anything to fix?
+# 3. Is there anything to fix? · approved 29 December 2026
 
-**PROPOSED on 28 December 2026, not approved.** (After Pat's yes this line becomes "Approved by Pat on ...", and all nine pages are locked.)
+**Locked study rule.** See the [handoff](../HANDOFF.md) for current execution authority. Historical predictions are hypotheses only.
 
 **Prediction** (Claude's guess, there to be proven wrong): The plain prompt is false in 3 to 8 of 100 answers, mostly where two rules look alike and where it should have called a person.
 

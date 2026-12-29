@@ -34,8 +34,8 @@ All must hold:
 
 ## Result
 
-Empty until the run.
+**29 December 2026 · CP1-A, interim, $0.** The [overlap search](../work/review/CP1-overlap.md) identified substantial prior work. No direct equivalent verified in the evidence inspected. The open thesis from Porto already tests common-model architecture choices, tool outcomes and paraphrases. The methods of Li et al. and the BankOrch support comparison are still unresolved. No formal search-recall, design agreement, headline number or exclusion result yet. No credit from the pilot. No audit retry used.
 
 ## Decision
 
-Empty. Next checkpoint: [2. Can we trust our own scoring?](2-scoring.md)
+**Open.** Refer the substantial overlap to Patrick. Keep [2](2-scoring.md) on hold while methods are unresolved. Verify the missing evidence and the rest of the search before any clearance. A confirmed same-model answer stops for Patrick. No scientific rule has changed.

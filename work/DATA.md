@@ -57,3 +57,6 @@ See the [index](../checkpoints/README.md#shared-controls-and-outputs) for planne
 ## Only on the temporary machine
 
 Nothing that is needed. Downloaded copies of public papers and public code were left there on purpose; the notes in `paper/` hold the links.
+## 29 December 2026 · CP1-A
+
+The [interim report](review/CP1-overlap.md) is the aggregate evidence record. Private local files for CP1-A comprise the query and access registers, catalog metadata by query, a provisional identifier crosswalk, priority notes, selected lawful open texts and integrity checks. No upload. Search hits from different indexes may cover the same work. No new formal audit pool, model output or evaluation set exists.

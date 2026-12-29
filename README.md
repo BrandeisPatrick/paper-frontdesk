@@ -2,13 +2,13 @@
 
 Do five general-purpose frameworks help a service desk give fewer false answers than one plain prompt? Does the answer stay consistent when a customer asks again in other words? This proposed review and comparison is for people who pay for and operate a help desk.
 
-**Approved 29 December 2026.** Begin with checkpoint 1. See [handoff](HANDOFF.md). The study compares framework stability with Qwen and then Qwen and Gemini on the selected framework.
+**Approved 29 December 2026.** [Checkpoint 1 is open](work/review/CP1-overlap.md). Checkpoint 2 is on hold. See [handoff](HANDOFF.md). The study compares framework stability with Qwen and then Qwen and Gemini on the selected framework.
 
 ## Where to start
 
 1. Read the [rules](AGENTS.md), [current handoff](HANDOFF.md), [goal](plan/GOAL.md) and [first checkpoint](checkpoints/1-field.md).
 2. Use the [checkpoint and experiment index](checkpoints/README.md) for the order, controls, sample sizes, exact rules, outputs and spending limits.
-3. Check [pending decisions](plan/PENDING.md) before interpreting a gap in the plan. None of those suggestions has been adopted.
+3. Check [pending decisions](plan/PENDING.md) before interpreting a gap in the plan. The locked edition governs wherever it resolves an earlier suggestion.
 
 ## What the study would do
 

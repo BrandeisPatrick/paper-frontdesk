@@ -1,6 +1,6 @@
 # Rules for every agent who works here
 
-**Current scope, 30 December 2026.** Read the [approved business addendum](plan/PHASES-20261230.md), [current handoff](HANDOFF.md) and [dependency index](checkpoints/README.md). Use the account Research skill and current status here for phase checks. Preserve the original nine identifiers. Current actions are free. No publication, paid action, rental, training, external contact or private upload follows from these approvals.
+**Current scope, 30 December 2026.** Read the [calibration-only exception](plan/CALIBRATION-20261230.md), [approved business addendum](plan/PHASES-20261230.md), [current handoff](HANDOFF.md) and [dependency index](checkpoints/README.md). Use the account Research skill and current status here for phase checks. Preserve the original nine identifiers. Current actions are free. No publication, paid action, rental, training, external contact or private upload follows from these approvals.
 
 Read this page, [HANDOFF.md](HANDOFF.md) (where we are, what is allowed now), [plan/GOAL.md](plan/GOAL.md), and the page of the current checkpoint. The rest only when you need it.
 
@@ -30,7 +30,7 @@ If a page needs Pat, the handover waits for Pat's yes. The rest of checkpoint 1 
 - **Fix the right answers before any run.** Locked questions are opened once.
 - **Same for all:** model, handbook, tools, practice questions, set-up effort. Every change to a framework is written down.
 - **Say who made a number and who sells what.** A vendor's claim is not a finding. Never rank numbers from different tests. Every number carries its date.
-- **Claude is neither tested nor a judge.** Nothing written by Claude goes into anything that learns.
+- **Claude is limited to calibration under the [30 December update](plan/CALIBRATION-20261230.md).** The earlier exclusion continues for other roles. Nothing written by Claude goes into anything that learns.
 - **Downloaded code is not trusted.** Read it first; run it only in a closed container.
 - **Pat has little time.** Ask only for what the goal page or a checkpoint page names, or when the goal drifts or a stop rule is met. Short messages, clear without context: result first, then what is needed.
 

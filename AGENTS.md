@@ -1,6 +1,6 @@
 # Rules for every agent who works here
 
-**Current scope, 29 December 2026.** The owner approved the plan and requested a start. Follow [HANDOFF](HANDOFF.md) for the active checkpoint and [checkpoints](checkpoints/README.md) for dependencies. Begin with the free overlap check. Keep prior gates. No push, upload, publication, external contact, paid work or training follows from this entry.
+**Current scope, 30 December 2026.** Read the [approved business addendum](plan/PHASES-20261230.md), [current handoff](HANDOFF.md) and [dependency index](checkpoints/README.md). Use the account Research skill and current status here for phase checks. Preserve the original nine identifiers. Current actions are free. No publication, paid action, rental, training, external contact or private upload follows from these approvals.
 
 Read this page, [HANDOFF.md](HANDOFF.md) (where we are, what is allowed now), [plan/GOAL.md](plan/GOAL.md), and the page of the current checkpoint. The rest only when you need it.
 
@@ -21,9 +21,9 @@ Pat (GitHub: BrandeisPatrick) owns this project. A yes counts only in Pat's own 
 3. Fill in the part "Result" on the page, exactly by the rule. A missed rule stays missed.
 4. A fresh judge sees only the goal and the result: is it still the same question? If it moved: stop and ask Pat. At the pages that say so, two fresh critics also check the work, one as a manager who pays, one as the person who builds and runs a help desk. Fix what is valid, write down why the rest is not taken.
 5. Decide by the page: go on, change or stop.
-6. Rewrite HANDOFF.md. **A fresh agent takes over after every checkpoint.** It reads only this repository and says back: goal, state, next step, limits. If that is right, it goes on and you stop. If not, repair the files and let it read again.
+6. Rewrite HANDOFF.md. **Use a fresh independent readback after each checkpoint. Keep one lead session unless an actual handoff is directed.** The readback must identify the goal, state, next step and limits. Repair any ambiguity before advancing.
 
-If a page needs Pat, the handover waits for Pat's yes. Checkpoint 1 runs beside 2 to 4, with an agent of its own.
+If a page needs Pat, the handover waits for Pat's yes. The rest of checkpoint 1 may run beside 2 to 4 only after initial clearance.
 
 ## Rules for the work
 
@@ -52,6 +52,8 @@ Tables in `work/review/` come from raw data in the private data set, folder `wor
 
 ## Git
 
-The following standing workflow is suspended for this local branch. A push requires separate owner permission.
+On 30 December the owner authorized continuity saves to the dedicated `frontdesk/approved-20261229` branch only. After each substantive update save the safe files, decision, evidence, failures, cost, blockers and next step together. Check locks and private content. Push only a fast-forward, verify the remote commit and read back the handoff and changed records. Never change main, merge or open a PR. If no safe push is possible, retain a local recovery copy and alert the owner. Keep root records authoritative pending permission for a layout migration.
+
+The following earlier workflow is suspended.
 
 One branch, `main`. You may push corrections to it without asking. Small commits that say what changed. Look at the diff for private things before every push. Never rewrite the history, delete notes, open a pull request or push to another branch without Pat's yes. No folders inside the folders, except under `work/`. Older log lines name old places: `notes/` and `paper/sources/` are now `paper/`; `stats/` and `review/` are in `work/`; `plan/archive/` (version 9) is only in the history.

@@ -45,3 +45,5 @@ Empty until the run.
 ## Decision
 
 Empty. Next checkpoint: [3. Is there anything to fix?](3-problem.md)
+
+**30 December 2026 · setup only.** The separate [local instrument](../work/tracecheck/RESULT.md) matched 8/8 fixed traces at $0. Independent reviews and a separate alignment check verified the scope. No test (a)–(f) attempted. No repair consumed. Calibration remains blocked on access, budget and unresolved definitions. No authority to advance to 3.

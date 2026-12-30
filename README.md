@@ -4,6 +4,8 @@ Do five general-purpose frameworks help a service desk give fewer false answers 
 
 **Phases 1 and 2 approved on 30 December 2026 for internal business use.** Start at the [current handoff](HANDOFF.md), [business addendum](plan/PHASES-20261230.md) and [evidence so far](work/review/CP1-supplement.md). Phase 2 depends on Phase 1 and the financial gates. No Phase 3 execution or public release.
 
+[Local instrumentation](work/tracecheck/RESULT.md) matched 8/8 controlled traces. The formal review and scoring checks remain open. No real model has been evaluated.
+
 ## Where to start
 
 1. Read the [rules](AGENTS.md), [current handoff](HANDOFF.md), [goal](plan/GOAL.md) and [first checkpoint](checkpoints/1-field.md).

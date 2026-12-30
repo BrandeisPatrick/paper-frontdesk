@@ -2,7 +2,14 @@
 
 As of 28 December 2026, 17:05 New York time. A new file gets a line here when it is made.
 
-The handover covers literature, frameworks and outside material, including the proposed 145-question public check. Our own test questions, model replies and study results do not exist. This inventory reports the previous handover. See [current access](../HANDOFF.md#access-and-limits) before relying on it.
+The handover covers literature, frameworks and outside material, including the proposed 145-question public check. Our own test questions, model replies and study results do not exist. This inventory reports the previous handover. See [current access](../HANDOFF.md#limits-and-recovery) before relying on it.
+
+## 30 December 2026 · local evidence only
+
+These records are private siblings of the approved checkout, outside Git. They have not been uploaded to the data set. No real customer data, model output, study answer key or sealed case is needed for these checks.
+
+- `../arxiv-20261230/supplement/`, `../evidence-cp1-20261229/` and `../phase12-20261230/` hold the register, earlier and additional leads, routes, notes and checksums for the [screening supplement](review/CP1-supplement.md). See `source-checks.sha256` in the last folder.
+- Within `../phase12-20261230/`, the private `expected.json` and `controlled-inputs.json` have separately recorded fingerprints in the [journal](../log/journal.md). `controlled-run-01/` contains the original service stores, records, observations and run markers. `controlled-run-01.sha256` lists the files. Its hash is recorded in the [result](tracecheck/RESULT.md). Use the [readback](tracecheck/README.md), never an automatic rerun. If private artifacts are absent, recover authorized originals before making independent validation claims.
 
 ## Start here: the hand-over data set (private)
 

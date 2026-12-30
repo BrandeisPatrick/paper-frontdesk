@@ -39,3 +39,5 @@ All must hold:
 ## Decision
 
 **Open.** Refer the substantial overlap to Patrick. Keep [2](2-scoring.md) on hold while methods are unresolved. Verify the missing evidence and the rest of the search before any clearance. A confirmed same-model answer stops for Patrick. No scientific rule has changed.
+
+**30 December 2026 · initial screen only, $0.** The [supplement](../work/review/CP1-supplement.md) accounts for the 22 additions and 30 extra signals. No verified direct answer. Wang and Kalra require follow-up. Two independent checks and a separate alignment review completed. Under the [approved addendum](../plan/PHASES-20261230.md), proceed only to the eight local instrumentation checks. The earlier hold remains in the history. No missing text counts as read. Retain all four unresolved comparisons, stop on a direct answer, continue the full review and keep 1 open. No formal tests, audit retries or live calls.

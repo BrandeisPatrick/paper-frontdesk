@@ -2,7 +2,7 @@
 
 Do five general-purpose frameworks help a service desk give fewer false answers than one plain prompt? Does the answer stay consistent when a customer asks again in other words? This review and comparison is for people who pay for and operate a help desk.
 
-**Phases 1 and 2 approved on 30 December 2026 for internal business use.** Start at the [current handoff](HANDOFF.md), [business addendum](plan/PHASES-20261230.md) and [evidence so far](work/review/CP1-overlap.md). Phase 2 depends on Phase 1 and the financial gates. No Phase 3 execution or public release.
+**Phases 1 and 2 approved on 30 December 2026 for internal business use.** Start at the [current handoff](HANDOFF.md), [business addendum](plan/PHASES-20261230.md) and [evidence so far](work/review/CP1-supplement.md). Phase 2 depends on Phase 1 and the financial gates. No Phase 3 execution or public release.
 
 ## Where to start
 

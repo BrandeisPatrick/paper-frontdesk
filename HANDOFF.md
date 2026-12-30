@@ -1,6 +1,6 @@
 # Frontdesk · handoff · 30 December 2026
 
-**Resume here. Phase 1, initial literature screen in progress. No scientific checkpoint passed. $0 spent. No jobs running.** Read the [approved addendum](plan/PHASES-20261230.md), [fixed business goal](plan/GOAL.md), [design](plan/DESIGN.md), [original gates](checkpoints/README.md), [decisions](log/decisions.md), [attempts](log/runs.md) and [unresolved definitions](plan/PENDING.md).
+**Resume here. Phase 1, initial screen reviewed. Next up is local instrumentation. No scientific checkpoint passed. $0 spent. No jobs running.** Read the [approved addendum](plan/PHASES-20261230.md), [fixed business goal](plan/GOAL.md), [design](plan/DESIGN.md), [original gates](checkpoints/README.md), [decisions](log/decisions.md), [attempts](log/runs.md) and [unresolved definitions](plan/PENDING.md).
 
 ## Where to resume
 
@@ -10,11 +10,13 @@ The [interim report](work/review/CP1-overlap.md) predates the 30 December approv
 
 The OpenAlex query supplement finished with 9,550 occurrences and 9,413 distinct OpenAlex IDs. Exact identifier grouping across indexes produced 11,004 provisional groups and 82 flagged groups including 22 additions. A second title check flagged another 30 for triage. The two flagged title collisions are the arXiv and publisher versions of Rizki (2612.30753) and Zhao (2609.05736). Preserve both versions and do not double count. The original search cutoff is 29 December. Keep late 2022 separate. Bulk Semantic Scholar and a later OpenAlex metadata request were rate limited.
 
-**Next step.** Finish the supplemental source matrix, review the initial evidence and check goal alignment. Only after clearance proceed to local instrumentation. The eight fixed trace expectations are independent of any model. No formal draw has occurred. Resolve sampling and incomplete text rules, get two independent provider readers and complete owner audits before closing 1. Escalate a direct answer.
+The [supplement](work/review/CP1-supplement.md) accounts for all the additional leads, including the separate unresolved Wang and Kalra comparisons. No direct answer verified. The independent review and alignment check allow local instrumentation only. No general exception to full reading.
+
+**Next step.** Compare service records and logs against the eight private expectations frozen before implementation. Require all eight classifications and effects. Pause on any discrepancy. No formal draw has occurred. Resolve sampling and incomplete text rules, get two independent provider readers and complete owner audits before closing 1. Escalate a direct answer.
 
 ## Limits and recovery
 
-- [Phase 1 and 2 authority](plan/PHASES-20261230.md) and the three original spend gates are distinct. No priced usage or rental authorized in this save. Reprice before any live work, including judges and retries. No general provider credentials assumed. The sorter exception, Dify quiet rule, transfer definition, classification of unavailable methods and group scoring remain unsettled.
+- [Phase 1 and 2 authority](plan/PHASES-20261230.md) and the three original spend gates are distinct. No priced usage or rental authorized in this save. Reprice before any live work, including judges and retries. DeepSeek, OpenAI and Mistral credentials were absent for 2. Google credentials for 5B were also absent. Recheck by name without printing values. The sorter exception, Dify quiet rule, transfer definition, classification of unavailable methods and group scoring remain unsettled.
 - Phase 2 is conditional on Phase 1, its owner review and funding. Phase 3 is outside this approval. No access to sealed data, contact, external release, pull request or merge. Preserve one lead.
 - Resume from branch `frontdesk/approved-20261229`. The public source before these continuity saves was `5976a25`. Run `python3 work/check_locks.py 5976a25` to verify the original 11 documents and one addendum. See [rules](AGENTS.md) for safe continuity saves. Root paths stay authoritative.
 - The [public data register](work/DATA.md) points to authorized private storage. Recent unshared evidence is local to Frontdesk under the ignored `.frontdesk-local/` area, in the dated evidence, arXiv and phase directories. Do not assume these files are in the remote branch or the dataset. Keep raw records, individual cases, review notes, owner text, credentials and unpublished drafts out of Git. If materials are missing, restore an authorized snapshot or reconstruct public evidence before relying on it.

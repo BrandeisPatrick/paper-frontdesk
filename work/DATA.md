@@ -13,6 +13,24 @@ These records are private siblings of the approved checkout, outside Git. They h
 
 - A local, restricted recovery archive `../phase12-20261230/phase1-restricted-20261230.tar.gz` preserves the private inputs needed for the two offline replays, captures and supporting records. All 65 entries were verified against the originals. SHA-256 `4e4a38c0422865a102f02d53855f55ec113b7d34e8f9c31da0de8af2e5882244`. It is separate from Git and from the previous private data set. The archive is local only. No remote copy is implied. Never upload it to a public host.
 
+### Read-only recovery check
+
+On 30 December a clean local folder reproduced both checks using only the 65 archived files and the committed software at `a4d4129`. This verifies local recoverability. If the archive is unavailable, Git alone can recover the public work and disposition but cannot establish an independent replay.
+
+Use a restricted, empty parent folder with the checkout as one child. Verify the archive fingerprint above. Restore only the verified archive outside the checkout, preserving its three sibling directories. In `phase12-20261230`, check the lists in `source-checks.sha256`, `preimplementation.sha256` and `controlled-run-01.sha256`. Then from the checkout, run these read-only commands. Never invoke the original runner to reconstruct missing measurements.
+
+```sh
+python3 -B -m work.tracecheck.readback
+python3 -B work/review/replay_supplement.py \
+  ../arxiv-20261230/supplement/joined/register.csv \
+  ../evidence-cp1-20261229/priority-notes.csv \
+  ../arxiv-20261230/supplement/additional-leads.csv \
+  ../phase12-20261230/screen-signals.csv \
+  ../phase12-20261230/triage.csv
+```
+
+Compare with the [local result](tracecheck/RESULT.md) and [supplement](review/CP1-supplement.md). A mismatch requires investigation. The archive covers the inputs to these two checks. It is not a complete index of the underlying literature or a copy of the earlier data set.
+
 ## Start here: the hand-over data set (private)
 
 In the folder `dataset/` of Pat's private Hugging Face data set `BrandeisPatrick/front-desk-agents-private`: 14 MB, seven tables in one format (JSON, one row per line). Every row has its source, licence and allowed use. The [data card](DATA-CARD.md) explains the columns, the cleaning, the licences and what is missing.

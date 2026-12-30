@@ -2,7 +2,9 @@
 
 30 December 2026 · [Owner direction](../../plan/CALIBRATION-20261230.md) · [Original 2](../../checkpoints/2-scoring.md) · $0 spent
 
-**No model was called.** The API was reachable. Its unauthenticated [model listing](https://platform.claude.com/docs/en/api/models/list) returned HTTP 401. There was no configured Anthropic key, cloud model binding or verified alternative. The three existing credentials passed read-only GitHub, Hugging Face and RunPod checks on their respective services. Neither the [Hugging Face public catalog](https://router.huggingface.co/v1/models) nor [RunPod's model list](https://docs.runpod.io/model-apis/reference) established access to Claude. [GitHub Models](https://docs.github.com/en/github-models) is retired. Project access cannot establish model access.
+**Anthropic authentication verified on 30 December 2026.** The cloud HTTP secret `ANT_KEY` authenticated to the [model listing](https://platform.claude.com/docs/en/api/models/list). All three proposed identifiers below were listed, and the individual metadata requests returned HTTP 200 with the exact IDs. No inference, billing or batch capability was tested. No cases were sent.
+
+The earlier unauthenticated listing returned HTTP 401. The three existing credentials passed read-only GitHub, Hugging Face and RunPod checks on their respective services. Neither the [Hugging Face public catalog](https://router.huggingface.co/v1/models) nor [RunPod's model list](https://docs.runpod.io/model-apis/reference) established access to Claude. [GitHub Models](https://docs.github.com/en/github-models) is retired. Project access cannot establish model access.
 
 ## What the local code checks
 
@@ -14,7 +16,7 @@ The request bodies and response reader follow the [Messages format](https://plat
 
 ## Cost before choosing a configuration
 
-The owner chose the provider for calibration. The following model versions, order and use of batches remain **proposals**. Confirm access first, particularly for [legacy Haiku 4.5](https://platform.claude.com/docs/en/models/haiku-4-5/overview). No automatic fallback. Prices are USD for original 2(a) only.
+The owner chose the provider for calibration. The following model versions, order and use of batches remain **proposals**. Recheck availability before any approved run, particularly for [legacy Haiku 4.5](https://platform.claude.com/docs/en/models/haiku-4-5/overview). No automatic fallback. Prices are USD for original 2(a) only.
 
 | Candidate role and [API model](https://platform.claude.com/docs/en/models/overview) | Per million input / output | Assumed tokens per case | Standard, 600 | Batch, 600 |
 |---|---:|---:|---:|---:|
@@ -29,7 +31,7 @@ For scale, replacing just the old 2(a) line in the earlier two-batch estimate le
 
 ## What must happen next
 
-1. Obtain authorized access and check the exact available versions using metadata only. Use a cloud HTTP secret named `ANTHROPIC_API_KEY` limited to `api.anthropic.com`. No keys in files or chat.
+1. Use the existing `ANT_KEY` binding only with `api.anthropic.com`. The verified configuration requires no rename. Keep keys out of files, logs and chat.
 2. Resolve which judge configuration the calibration will qualify. Three models from one developer may share mistakes. Their result cannot validate another panel. Keep the separate maker requirement for the literature review. Original 2(d) specifies Mistral for checking the key. Do not silently substitute a model. No change to Qwen, Gemini or subsequent study judgments.
 3. Preserve the three rounds on 60 practice items and freeze both controls. Establish the authorized private cases, reference quality, blinding, exact settings and response handling. Fix formal attempt status before scoring. No calibration set is ready. All six checks and the single repair remain unused.
 4. Verify permitted processing, retention, actual token counts including thinking, retries, later scoring and full remaining commitments. Even [free token counting](https://platform.claude.com/docs/en/build-with-claude/token-counting) would transmit data. Seek funding only against a complete estimate. Keep the existing holds in force.

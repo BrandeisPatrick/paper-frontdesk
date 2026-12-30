@@ -2,7 +2,7 @@
 
 A guide, not a locked page: steps and tools here may change, with the reason in the [journal](../log/journal.md). What is measured, on which data, and for how much money stands in [plan/DESIGN.md](../plan/DESIGN.md); the pass rules stand on the [checkpoint pages](../checkpoints/README.md).
 
-**Nothing here is built yet.** Statements about the frameworks come from reading their code on 28 December 2026, at the versions named below, not from running them.
+**A separate [local service check](tracecheck/README.md) is available. The full experiment is unbuilt.** Model and version examples here are historical. Follow the [approved scope](../plan/PHASES-20261230.md). Statements about the frameworks come from reading their code on 28 December 2026, at the versions named below, not from running them.
 
 ## 1. The parts
 

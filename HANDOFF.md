@@ -1,6 +1,6 @@
 # Frontdesk · handoff · 30 December 2026
 
-**Resume here. Phase 1, initial screen reviewed. Next up is local instrumentation. No scientific checkpoint passed. $0 spent. No jobs running.** Read the [approved addendum](plan/PHASES-20261230.md), [fixed business goal](plan/GOAL.md), [design](plan/DESIGN.md), [original gates](checkpoints/README.md), [decisions](log/decisions.md), [attempts](log/runs.md) and [unresolved definitions](plan/PENDING.md).
+**Resume here. Phase 1, initial screen reviewed. Local instrumentation prepared, no attempt yet. No scientific checkpoint passed. $0 spent. No jobs running.** Read the [approved addendum](plan/PHASES-20261230.md), [fixed business goal](plan/GOAL.md), [design](plan/DESIGN.md), [original gates](checkpoints/README.md), [decisions](log/decisions.md), [attempts](log/runs.md) and [unresolved definitions](plan/PENDING.md).
 
 ## Where to resume
 
@@ -12,7 +12,7 @@ The OpenAlex query supplement finished with 9,550 occurrences and 9,413 distinct
 
 The [supplement](work/review/CP1-supplement.md) accounts for all the additional leads, including the separate unresolved Wang and Kalra comparisons. No direct answer verified. The independent review and alignment check allow local instrumentation only. No general exception to full reading.
 
-**Next step.** Compare service records and logs against the eight private expectations frozen before implementation. Require all eight classifications and effects. Pause on any discrepancy. No formal draw has occurred. Resolve sampling and incomplete text rules, get two independent provider readers and complete owner audits before closing 1. Escalate a direct answer.
+**Next step.** Check [recovery instructions](work/tracecheck/README.md) and both private fingerprints in the [journal](log/journal.md). The sibling folder `../phase12-20261230/` holds `expected.json` and `controlled-inputs.json`. Restore originals if unavailable. If no attempt exists, run the authorized eight local checks exactly once. Compare service records and logs against the frozen expectations. Require all eight classifications and effects. Pause on any discrepancy. No formal draw has occurred. Resolve sampling and incomplete text rules, get two independent provider readers and complete owner audits before closing 1. Escalate a direct answer.
 
 ## Limits and recovery
 
@@ -24,5 +24,5 @@ The [supplement](work/review/CP1-supplement.md) accounts for all the additional 
 ## What exists
 
 - The [paper map](paper/32-map-of-papers.md) and [screening records](work/review/SCREEN.md) are preparation. The final search, full reading and checks of reported numbers are outstanding. Do not reuse the earlier known-paper sample as independent evidence.
-- The [file register](work/DATA.md) describes seven private tables including outside questions. The [public card](work/DATA-CARD.md) reports missing fields, unavailable full texts and unfinished answer checks. The study's own desks, questions, keys, runner, outputs and results do not exist. [BUILD](work/BUILD.md) is a guide.
+- The [file register](work/DATA.md) describes seven private tables including outside questions. The [public card](work/DATA-CARD.md) reports missing fields, unavailable full texts and unfinished answer checks. The local service check is isolated. The study's own desks, questions, keys, full runner, outputs and results do not exist. [BUILD](work/BUILD.md) is a guide.
 - Historical setup notes reflect earlier machines and versions. Verify the planned versions before authorized use. Watch for cached answers or learning in fastWorkflow, Java and Azure requirements in Eclipse ADL, Dify network limits and generated code in CUGA. Use isolated environments and review downloaded code first.

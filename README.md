@@ -4,7 +4,7 @@ Do five general-purpose frameworks help a service desk give fewer false answers 
 
 **Phases 1 and 2 approved on 30 December 2026 for internal business use.** Start at the [current handoff](HANDOFF.md), [business addendum](plan/PHASES-20261230.md) and [evidence so far](work/review/CP1-supplement.md). Phase 2 depends on Phase 1 and the financial gates. No Phase 3 execution or public release.
 
-[Local instrumentation](work/tracecheck/RESULT.md) matched 8/8 controlled traces. The formal review and scoring checks remain open. No real model has been evaluated.
+[Local instrumentation](work/tracecheck/RESULT.md) matched 8/8 controlled traces. The formal review and scoring checks remain open. No real model has been evaluated. See [access, cost and the pause before live scoring](work/stats/ROUTES-20261230.md).
 
 ## Where to start
 

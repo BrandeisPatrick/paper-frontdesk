@@ -11,6 +11,8 @@ These records are private siblings of the approved checkout, outside Git. They h
 - `../arxiv-20261230/supplement/`, `../evidence-cp1-20261229/` and `../phase12-20261230/` hold the register, earlier and additional leads, routes, notes and checksums for the [screening supplement](review/CP1-supplement.md). See `source-checks.sha256` in the last folder.
 - Within `../phase12-20261230/`, the private `expected.json` and `controlled-inputs.json` have separately recorded fingerprints in the [journal](../log/journal.md). `controlled-run-01/` contains the original service stores, records, observations and run markers. `controlled-run-01.sha256` lists the files. Its hash is recorded in the [result](tracecheck/RESULT.md). Use the [readback](tracecheck/README.md), never an automatic rerun. If private artifacts are absent, recover authorized originals before making independent validation claims.
 
+- A local, restricted recovery archive `../phase12-20261230/phase1-restricted-20261230.tar.gz` preserves the private inputs needed for the two offline replays, captures and supporting records. All 65 entries were verified against the originals. SHA-256 `4e4a38c0422865a102f02d53855f55ec113b7d34e8f9c31da0de8af2e5882244`. It is separate from Git and from the previous private data set. The archive is local only. No remote copy is implied. Never upload it to a public host.
+
 ## Start here: the hand-over data set (private)
 
 In the folder `dataset/` of Pat's private Hugging Face data set `BrandeisPatrick/front-desk-agents-private`: 14 MB, seven tables in one format (JSON, one row per line). Every row has its source, licence and allowed use. The [data card](DATA-CARD.md) explains the columns, the cleaning, the licences and what is missing.

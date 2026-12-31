@@ -1,5 +1,7 @@
 # Fresh calibration candidate · 30 December 2026, 20:30 New York
 
+**Closed for delivery. [Hold before scoring](HOLD-02.md).** No retrieval or submission is outstanding. Keep the second answer key closed. Earlier instructions below are historical.
+
 **Offline implementation of the [one repair](REPAIR.md).** The only change to the scoring procedure is the prompt and output schema for the first two judges. One complete run will count as the second formal attempt. The sensitivity and false-alarm requirements apply to both the majority and the unchanged third judge. One missed limit ends the study. No pooling, extra experiment, exclusion, override or automatic retry.
 
 ## Freshness and difficulty

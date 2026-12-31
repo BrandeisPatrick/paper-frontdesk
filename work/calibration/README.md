@@ -48,11 +48,11 @@ The owner chose the provider for calibration. The following model versions, orde
 
 For scale, replacing just the old 2(a) line in the earlier two-batch estimate leaves $5.531488 of other assumed work. At 300 output tokens including thinking, the illustrative break-even is 2,229 input tokens per judge per item. Equal 2,000-token inputs would give about $3.26 for 2(a) and $8.79 in combination. Repeating the entire 2(a) test once on fresh items would bring that illustration to $12.04. The estimates omit unresolved reading costs and other retries. They do not establish affordability or imply the old judges can be used without their own calibration. Never cut relevant evidence or sample size to meet this illustration. [Cache hits in batches](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) are uncertain and no savings are assumed. Batch processing may store data for up to 29 days.
 
-## What must happen next
+## Historical preparation checklist · superseded by the [current hold](HOLD-02.md)
 
 1. Use the existing `ANT_KEY` binding only with `api.anthropic.com`. The verified configuration requires no rename. Keep keys out of files, logs and chat.
 2. Resolve which judge configuration the calibration will qualify. Three models from one developer may share mistakes. Their result cannot validate another panel. Keep the separate maker requirement for the literature review. Original 2(d) specifies Mistral for checking the key. Do not silently substitute a model. No change to Qwen, Gemini or subsequent study judgments.
-3. Preserve the three rounds on 60 practice items and freeze both controls. Establish the authorized private cases, reference quality, blinding, exact settings and response handling. Fix formal attempt status before scoring. The [synthetic drafts](PREPARATION.md) are unscored and require review. All six checks and the single repair remain unused.
+3. Preserve the three rounds on 60 practice items and freeze both controls. Establish the authorized private cases, reference quality, blinding, exact settings and response handling. Fix formal attempt status before scoring. The [first attempt](RESULT-01.md) was scored. The sole repair was used and is blocked before scoring. Do not send any additional requests. Checks (b)–(f) have no results.
 4. Verify permitted processing, retention, actual token counts including thinking, retries, later scoring and full remaining commitments. Even [free token counting](https://platform.claude.com/docs/en/build-with-claude/token-counting) would transmit data. Seek funding only against a complete estimate. Keep the existing holds in force.
 
 ## Reproduce offline

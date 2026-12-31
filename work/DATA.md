@@ -1,12 +1,14 @@
 # Data and result files
 
-As of 28 December 2026, 17:05 New York time. A new file gets a line here when it is made.
+**30 December 2026 · current recovery scope.** Recent private evidence exists only in the authorized Frontdesk workspace. No public repository or previous private dataset contains it. Preserve the [first terminal archive](calibration/ATTEMPT-01.md), [second setup](calibration/ATTEMPT-02.md#commitments) and [second terminal archive](calibration/HOLD-02.md#private-recovery) separately. All were verified locally. The second attempt is held. Do not reissue requests, poll the closed jobs or open the answer key. The earlier inventories below describe their respective dates.
+
+## Historical inventory · 28 December 2026, 17:05 New York time
 
 The handover covers literature, frameworks and outside material, including the proposed 145-question public check. Our own test questions, model replies and study results do not exist. This inventory reports the previous handover. See [current access](../HANDOFF.md#limits-and-recovery) before relying on it.
 
 ## 30 December 2026 · calibration and setup
 
-The private `../authorized-2a-20261230/` area contains isolated provider format results, invented practice handbooks, setup questions and synthetic judge examples. No open or sealed company is involved. [Preparation](calibration/PREPARATION.md) records earlier superseded drafts. The current offline copy is `prep-save-03/private.tar.gz` with archive SHA-256 `d7be51ee50c145d2d00bcfc23c2fdbd8ba51ff47938c0db18476093c367f1886`. Its 699-file index has SHA-256 `fbbb94b1c2f140bc4e5b268bce30b3b62689bef9fd58721e22f494e37a864b6a`. All members were checked against their originals. A clean local recovery on 30 December verified all 699 files, the index, the two separate evidence checks and exact request fingerprint using `4e29662`. Local only. Use authorized private recovery if the machine is replaced. No uploads.
+The private `../authorized-2a-20261230/` area contains isolated provider format results, invented practice handbooks, setup questions and synthetic judge examples. No open or sealed company is involved. [Preparation](calibration/PREPARATION.md) records earlier superseded drafts. The pre-run copy was `prep-save-03/private.tar.gz` with archive SHA-256 `d7be51ee50c145d2d00bcfc23c2fdbd8ba51ff47938c0db18476093c367f1886`. Its 699-file index has SHA-256 `fbbb94b1c2f140bc4e5b268bce30b3b62689bef9fd58721e22f494e37a864b6a`. All members were checked against their originals. A clean local recovery on 30 December verified all 699 files, the index, the two separate evidence checks and exact request fingerprint using `4e29662`. Local only. Use authorized private recovery if the machine is replaced. No uploads.
 
 Use `pending/draft4/` with `rev4/` and `setup-01/` with `setup-src/`. On a private copy, after verifying the digests, put the approved checkout on the Python import path. From that private area, `python3 -B rev4/verify.py pending/draft4`, `python3 -B rev4/preflight.py pending/draft4` and `python3 -B setup-src/audit.py setup-01 pending/draft4` only read existing evidence and print aggregate checks. Do not invoke the authoring or provider scripts during recovery. No private file in Git.
 
@@ -71,7 +73,7 @@ The readable list of all 1,905 papers kept: [paper/33-papers-kept.md](../paper/3
 
 ## Private: Hugging Face data set `BrandeisPatrick/front-desk-agents-private`
 
-Holds the hand-over data set (above) and everything else that must not be public. The list of its files, with sizes and checksums, is inside it: `MANIFEST.csv`. The tables above can be made again from it. Access: only with Pat's Hugging Face account.
+Contains the earlier handover dataset described above. Its `MANIFEST.csv` lists the contents, sizes and checksums. It does not contain the new calibration archives or private manuscript. Use only authorized access.
 
 ## Outside data the plan will use
 
@@ -87,9 +89,10 @@ The 145 public questions and their pages are in the hand-over data set, not yet 
 
 See the [index](../checkpoints/README.md#shared-controls-and-outputs) for planned outputs at each step. Specific paths for future private artifacts remain unassigned. Add new files to this register and the private manifest when made. Only list safe identifiers and aggregate information here.
 
-## Only on the temporary machine
+## Earlier temporary machine · 28 December only
 
-Nothing that is needed. Downloaded copies of public papers and public code were left there on purpose; the notes in `paper/` hold the links.
+Public papers and code could be retrieved again from links in `paper/`. This historical description does not apply to the new private evidence above.
+
 ## 29 December 2026 · CP1-A
 
 The [interim report](review/CP1-overlap.md) is the aggregate evidence record. Private local files for CP1-A comprise the query and access registers, catalog metadata by query, a provisional identifier crosswalk, priority notes, selected lawful open texts and integrity checks. No upload. Search hits from different indexes may cover the same work. No new formal audit pool, model output or evaluation set exists.

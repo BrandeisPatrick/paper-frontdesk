@@ -1,5 +1,7 @@
 # Original 2(a) · first formal attempt · 30 December 2026
 
+**Closed.** [First result](RESULT-01.md) · [Current hold](HOLD-02.md). All delivery instructions below describe a past run. Never repeat them.
+
 The [order approval](../../plan/ORDER-20261230.md) and procedure were committed as `5c4ba44cc6dff89971d85fb2ee339e0d095f29a8` before input counting. Use only [draft 4](PREPARATION.md) with [these settings](PROTOCOL.md). Two independent reviews reproduced the 600 labels, 330 action histories, 60 disjoint practice questions, duties of the three judges and request fingerprint. No backend, role or sample change. This check can qualify only these exact Claude judges on the calibration task. No customer, research manuscript, personal information or private label was provided to the service.
 
 ## Pricing and reservation before submission

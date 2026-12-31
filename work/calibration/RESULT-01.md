@@ -1,6 +1,6 @@
 # First calibration result · 30 December 2026
 
-**Original 2(a), first formal miss.** Do not use this panel to rank service systems. It missed 22 of 200 planted errors and accused 93 of 400 correct answers. The third judge alone succeeded on both counts. The [locked rule](../../checkpoints/2-scoring.md) requires both to succeed. One diagnosed repair on fresh cases remains. A second miss ends the study.
+**Original 2(a), first formal miss.** Do not use this panel to rank service systems. It missed 22 of 200 planted errors and accused 93 of 400 correct answers. The third judge alone succeeded on both counts. The [locked rule](../../checkpoints/2-scoring.md) requires both to succeed. At that point one diagnosed repair on fresh cases remained. It has since been used. See the [unscored repair and current hold](HOLD-02.md). No attempt remains.
 
 ## Evidence
 

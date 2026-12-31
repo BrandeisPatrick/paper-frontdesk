@@ -2,6 +2,8 @@
 
 30 December 2026 · [Owner direction](../../plan/CALIBRATION-20261230.md) · [Original 2](../../checkpoints/2-scoring.md) · [Updated budget](../../plan/BUDGET-20261230.md)
 
+[First formal result](RESULT-01.md) · [Execution and recovery](ATTEMPT-01.md). The first panel missed both targets. The earlier readiness notes below describe setup.
+
 ## Live interface checks · 30 December, 19:04–19:06 New York
 
 Three [token counts](https://platform.claude.com/docs/en/build-with-claude/token-counting) followed by three [Messages](https://platform.claude.com/docs/en/api/messages/create) calls returned the expected boolean on an isolated formatting instruction. No study example or source document was used. All three model names matched. The API reported batch and structured output support. Batch delivery and accuracy remain untested.

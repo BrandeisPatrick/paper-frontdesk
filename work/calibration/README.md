@@ -57,7 +57,7 @@ For scale, replacing just the old 2(a) line in the earlier two-batch estimate le
 
 ```sh
 python3 -B -m work.calibration.price
-python3 -B -m unittest work.calibration.test_anthropic
+python3 -B -m unittest work.calibration.test_anthropic work.calibration.test_guard
 ```
 
-Ten software tests passed using generated counters, including an all-disagreement case for the first two judges. They cover the numeric boundaries, keyed joins, response validation, separate program flags and price arithmetic. These offline tests make no live requests and earn no calibration credit.
+Fifteen software tests passed using generated counters, including an all-disagreement case for the first two judges. They cover the numeric boundaries, keyed joins, response validation, separate program flags price arithmetic and incomplete or over-budget submissions. The [cost guard](guard.py) is offline. Read [the proposed procedure](PROTOCOL.md) before use. These offline tests make no live requests and earn no calibration credit.

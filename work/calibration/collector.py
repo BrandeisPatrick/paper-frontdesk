@@ -107,32 +107,8 @@ def _call(folder, transport, method, path, data):
     return result
 
 
-class FirstBatch:
-    """Reviewed frozen payload plus an injected transport. Only one attempt path.
-
-    The owner decision is a substantive prerequisite checked by the lead,
-    not a claim a function argument alone can prove.
-    """
-
-    def __init__(self, private_root, evidence, nonce, fingerprint, *,
-                 approval_commit, key_digest, family_digest, transport):
-        require(private_root.is_dir() and not private_root.is_symlink() and
-                private_root.stat().st_mode & 0o077 == 0, "need private storage")
-        self.root = private_root
-        self.evidence = tuple(evidence)
-        self.nonce = nonce
-        self.manifest = freeze(list(self.evidence), nonce)
-        require(self.manifest.fingerprint == fingerprint, "manifest changed")
-        require(re.fullmatch(r"[a-f0-9]{40}", approval_commit) and
-                all(re.fullmatch(r"[a-f0-9]{64}", h) for h in (key_digest, family_digest)),
-                "missing commitment")
-        self.fingerprint = fingerprint
-        self.approval = approval_commit
-        self.key_digest = key_digest
-        self.family_digest = family_digest
-        self.transport = transport
-        self.attempt = private_root / "original-2a-attempt-1"
-        self.counts = private_root / ("counts-" + fingerprint)
+class CountRequests:
+    """Collect measured inputs with no access to a batch submission method."""
 
     def _row(self, number):
         require(type(number) is int and 0 <= number < len(self.manifest.entries),
@@ -168,6 +144,34 @@ class FirstBatch:
         n = item["reply"]["input_tokens"]
         require(type(n) is int and n > 0, "invalid measured count")
         return (ref, n)
+
+
+class FirstBatch(CountRequests):
+    """Reviewed frozen payload plus an injected transport. Only one attempt path.
+
+    The owner decision is a substantive prerequisite checked by the lead,
+    not a claim a function argument alone can prove.
+    """
+
+    def __init__(self, private_root, evidence, nonce, fingerprint, *,
+                 approval_commit, key_digest, family_digest, transport):
+        require(private_root.is_dir() and not private_root.is_symlink() and
+                private_root.stat().st_mode & 0o077 == 0, "need private storage")
+        self.root = private_root
+        self.evidence = tuple(evidence)
+        self.nonce = nonce
+        self.manifest = freeze(list(self.evidence), nonce)
+        require(self.manifest.fingerprint == fingerprint, "manifest changed")
+        require(re.fullmatch(r"[a-f0-9]{40}", approval_commit) and
+                all(re.fullmatch(r"[a-f0-9]{64}", h) for h in (key_digest, family_digest)),
+                "missing commitment")
+        self.fingerprint = fingerprint
+        self.approval = approval_commit
+        self.key_digest = key_digest
+        self.family_digest = family_digest
+        self.transport = transport
+        self.attempt = private_root / "original-2a-attempt-1"
+        self.counts = private_root / ("counts-" + fingerprint)
 
     def reserve_once(self, *, incurred, outstanding, fees):
         counts = [self._read_count(*self._row(i)) for i in range(len(self.manifest.entries))]

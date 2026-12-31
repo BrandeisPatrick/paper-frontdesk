@@ -17,14 +17,14 @@ from .guard import FIRST_BATCH, OUTPUT_LIMIT, TOTAL, reconcile, reserve
 from .price import MODELS, SIZE
 
 
-def divide(manifest):
+def divide(manifest, *, repair=False):
     rows = _decode(manifest.payload)["requests"]
     parts = []
     for model in MODELS:
         group = [r for r in rows if r["params"]["model"] == model]
         require(len(group) == SIZE, "incorrect projection")
         body = _encode({"requests": group})
-        require(len(body) <= 5_400_000, "envelope above verified range")
+        require(len(body) <= (6_200_000 if repair else 5_400_000), "envelope above verified range")
         parts.append(body)
     union = sorted((r for body in parts for r in _decode(body)["requests"]),
                    key=lambda r: r["custom_id"])
@@ -55,10 +55,12 @@ def _total(status, ended=False):
 class Delivery:
     """One shared immutable reservation with three disjoint, one-use postings."""
 
+    repair = False
+
     def __init__(self, client, *, approved_hashes, disposition, reservation_digest):
         self.c = client
         self.root = client.attempt
-        self.bodies = divide(client.manifest)
+        self.bodies = divide(client.manifest, repair=self.repair)
         require(tuple(map(_hash, self.bodies)) == tuple(approved_hashes), "unreviewed bytes")
         self.hashes = list(approved_hashes)
         self.incident = disposition
@@ -202,7 +204,7 @@ class Delivery:
         require(len(rows) == SIZE and {r["custom_id"] for r in rows} == self.ids[i],
                 "wrong projection members")
         for row in rows:
-            _vote(row["result"], MODELS[i])
+            _vote(row["result"], MODELS[i], repair=self.repair)
         return rows
 
     def capture(self, i):
@@ -231,7 +233,8 @@ class Delivery:
             rows.extend(self._parse(i, _expected(path, "results", entry["capture"])))
             digests.append(_hash(raw))
         meta, _ = self._source()
-        amounts = reconcile(list(self.c.evidence), self.c.nonce, self.c.fingerprint, rows)
+        amounts = reconcile(list(self.c.evidence), self.c.nonce, self.c.fingerprint, rows,
+                            repair=self.repair)
         gross = sum(amounts.values()) + D(meta["fees"])
         require(gross <= FIRST_BATCH and
                 gross + D(meta["previous"]) + D(meta["other"]) <= TOTAL, "overrun")
@@ -258,5 +261,7 @@ class Delivery:
                 and all(type(x) is int and 0 <= x < 20 for x in families.values()),
                 "family mapping mismatch")
         evidence = list(self.c.evidence)
-        result = score(evidence, keys, rows, run_nonce=self.c.nonce, max_tokens=OUTPUT_LIMIT)
-        return _diagnostics(evidence, self.c.nonce, rows, keys, families, result)
+        result = score(evidence, keys, rows, run_nonce=self.c.nonce, max_tokens=OUTPUT_LIMIT,
+                       repair=self.repair)
+        return _diagnostics(evidence, self.c.nonce, rows, keys, families, result,
+                            repair=self.repair)

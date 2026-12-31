@@ -10,6 +10,7 @@ from hashlib import sha256
 import json
 import re
 
+from . import basis
 from .price import MODELS, SIZE
 
 
@@ -68,7 +69,7 @@ def generation_settings(model):
             "thinking": {"type": "adaptive" if model == MODELS[2] else "disabled"}}
 
 
-def _rows(evidence, run_nonce, max_tokens):
+def _rows(evidence, run_nonce, max_tokens, *, repair=False):
     _check_id(run_nonce)
     require(type(max_tokens) is int and max_tokens > 0, "invalid output limit")
     require(len(evidence) == SIZE, "wrong number of records")
@@ -91,15 +92,17 @@ def _rows(evidence, run_nonce, max_tokens):
             params = {"model": model, "max_tokens": max_tokens, "system": RUBRIC,
                       "messages": [{"role": "user", "content": body}],
                       **generation_settings(model)}
+            if repair:
+                basis.revise(params)
             # The case, run, exact bytes, settings and model determine the join key.
             raw = _json([run_nonce, case.case_id, params]).encode()
             yield case.case_id, {"custom_id": sha256(raw).hexdigest(), "params": params}
 
 
-def prepare(evidence, run_nonce, max_tokens):
+def prepare(evidence, run_nonce, max_tokens, *, repair=False):
     """In-memory candidate inputs in separate model-specific orders. No files or API."""
     batches = {model: [] for model in MODELS}
-    for _, row in _rows(evidence, run_nonce, max_tokens):
+    for _, row in _rows(evidence, run_nonce, max_tokens, repair=repair):
         batches[row["params"]["model"]].append(row)
     for batch in batches.values():
         batch.sort(key=lambda r: r["custom_id"])
@@ -112,7 +115,7 @@ def _unique_members(pairs):
     return obj
 
 
-def _vote(result, model):
+def _vote(result, model, *, repair=False):
     require(type(result) is dict and result.get("type") == "succeeded", "unfinished item")
     message = result.get("message")
     require(type(message) is dict and message.get("model") == model and
@@ -129,8 +132,11 @@ def _vote(result, model):
         obj = json.loads(texts[0], object_pairs_hook=_unique_members)
     except ValueError:
         raise ValueError("unreadable verdict") from None
-    require(type(obj) is dict and set(obj) == {"flag"} and type(obj["flag"]) is bool,
-            "expected one boolean flag")
+    if repair and model in MODELS[:2]:
+        require(basis.well_formed(obj), "invalid comparison fields or verdict")
+    else:
+        require(type(obj) is dict and set(obj) == {"flag"} and type(obj["flag"]) is bool,
+                "expected one boolean flag")
     return identity, obj["flag"]
 
 
@@ -145,14 +151,14 @@ def _within(counts):
     return counts["found"] >= 186 and counts["false_flags"] <= 4
 
 
-def score(evidence, reference, responses, *, run_nonce, max_tokens):
+def score(evidence, reference, responses, *, run_nonce, max_tokens, repair=False):
     """Reconcile a complete blind batch and apply the two numeric checks only.
 
     Pass decoded provider rows from a trusted capture. Caller must independently
     verify provenance, the frozen input fingerprints and billing records.
     """
     expected = {row["custom_id"]: (case_id, row["params"]["model"])
-                for case_id, row in _rows(evidence, run_nonce, max_tokens)}
+                for case_id, row in _rows(evidence, run_nonce, max_tokens, repair=repair)}
     require(len(expected) == SIZE * 3, "incomplete request manifest")
     gold = {}
     for key in reference:
@@ -170,7 +176,7 @@ def score(evidence, reference, responses, *, run_nonce, max_tokens):
         custom_id = response["custom_id"]
         require(custom_id in expected, "duplicate or unrelated response")
         case_id, model = expected.pop(custom_id)
-        identity, value = _vote(response.get("result"), model)
+        identity, value = _vote(response.get("result"), model, repair=repair)
         require(identity not in messages, "reused response")
         messages.add(identity)
         votes[case_id, model] = value

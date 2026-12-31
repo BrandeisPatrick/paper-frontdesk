@@ -216,16 +216,16 @@ def wilson(success, total):
     return [max(0.0, center-width), min(1.0, center+width)]
 
 
-def _diagnostics(evidence, nonce, rows, keys, families, summary):
+def _diagnostics(evidence, nonce, rows, keys, families, summary, *, repair=False):
     groups = {k: {"planted": 0, "clean": 0, "panel_missed": 0, "panel_false_flags": 0,
                   "third_missed": 0, "third_false_flags": 0} for k in range(20)}
     individual = {m: {"missed": 0, "false_flags": 0} for m in MODELS}
     ordered = {row["custom_id"]: (cid, row["params"]["model"])
-               for cid, row in _rows(evidence, nonce, OUTPUT_LIMIT)}
+               for cid, row in _rows(evidence, nonce, OUTPUT_LIMIT, repair=repair)}
     votes = {}
     for row in rows:
         cid, model = ordered[row["custom_id"]]
-        votes[cid, model] = _vote(row["result"], model)[1]
+        votes[cid, model] = _vote(row["result"], model, repair=repair)[1]
     for key in keys:
         g = groups[families[key.case_id]]
         g["planted" if key.planted else "clean"] += 1

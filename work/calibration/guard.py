@@ -36,9 +36,9 @@ class Estimate:
     remaining_after_reservation: D
 
 
-def freeze(evidence, nonce):
+def freeze(evidence, nonce, *, repair=False):
     """Produce stable bytes with joined IDs and disjoint order for each model."""
-    batches = prepare(evidence, nonce, OUTPUT_LIMIT)
+    batches = prepare(evidence, nonce, OUTPUT_LIMIT, repair=repair)
     rows = sorted((r for batch in batches.values() for r in batch),
                   key=lambda r: r["custom_id"])
     payload = _json({"requests": rows}).encode()
@@ -62,14 +62,14 @@ def stress_price(manifest):
                for _, m, n in manifest.entries)
 
 
-def reserve(evidence, nonce, fingerprint, measurements, *, incurred, outstanding, fees):
+def reserve(evidence, nonce, fingerprint, measurements, *, incurred, outstanding, fees, repair=False):
     """Measurements are independent (request ID, input token count) pairs.
 
     Require complete vendor counts. Use the larger of padded estimates and a
     conservative byte scenario, plus known additional charges. Hold the full
     tranche through any ambiguous submission. No account side effects.
     """
-    manifest = freeze(evidence, nonce)
+    manifest = freeze(evidence, nonce, repair=repair)
     require(manifest.fingerprint == fingerprint, "request bytes changed")
     expected = {k: m for k, m, _ in manifest.entries}
     measured = D(0)
@@ -80,7 +80,7 @@ def reserve(evidence, nonce, fingerprint, measurements, *, incurred, outstanding
     require(not expected, "not all inputs counted")
     stress = stress_price(manifest)
     require(max(measured, stress) + _amount(fees) <= FIRST_BATCH,
-            "first batch would exceed its allowance")
+            "batch would exceed its allowance")
     left = TOTAL - _amount(incurred) - _amount(outstanding) - FIRST_BATCH
     require(left >= 0, "not enough left for the reservation")
     return Estimate(stress, measured, FIRST_BATCH, left)
@@ -92,14 +92,14 @@ def _billed(usage, field):
     return n
 
 
-def reconcile(evidence, nonce, fingerprint, responses):
+def reconcile(evidence, nonce, fingerprint, responses, *, repair=False):
     """Preflight provider-captured results before opening the label key.
 
     Capture and keep every raw status and bill privately even on failure. Return
     list-price usage using the recorded batch tariff. Unknown usage, nonzero
     cache creation or extra tool charges require manual billing reconciliation.
     """
-    manifest = freeze(evidence, nonce)
+    manifest = freeze(evidence, nonce, repair=repair)
     require(manifest.fingerprint == fingerprint, "different frozen inputs")
     expected = {k: m for k, m, _ in manifest.entries}
     amounts = {m: D(0) for m in MODELS}
@@ -108,7 +108,7 @@ def reconcile(evidence, nonce, fingerprint, responses):
         require(type(row) is dict and type(row.get("custom_id")) is str and
                 row["custom_id"] in expected, "unexpected call identity")
         model = expected.pop(row["custom_id"])
-        ident, _ = _vote(row.get("result"), model)
+        ident, _ = _vote(row.get("result"), model, repair=repair)
         require(ident not in seen, "duplicate message")
         seen.add(ident)
         usage = row["result"]["message"].get("usage")

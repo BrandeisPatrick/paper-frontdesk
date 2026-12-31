@@ -1,1 +1,1 @@
-"""Offline only. No client, account, stored credentials, live cases or study results."""
+"""Judge preparation and guarded collection. No import-time network or stored cases."""

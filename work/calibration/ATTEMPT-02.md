@@ -48,3 +48,19 @@ Within the private Frontdesk folder `authorized-2a-20261230`, use `python3 -B re
 At 20:29, the official model catalog and all three individually queried versions returned HTTP 200 with batch and structured response support. No independently accessible weights revision. The [published prices](https://platform.claude.com/docs/en/about-claude/pricing) still give $0.05/$0.25, $0.50/$2.50 and $1/$5 per million batch input/output tokens in order for the planned lengths. [Counting](https://platform.claude.com/docs/en/build-with-claude/token-counting) is free and transmits the inputs. [Batch storage](https://platform.claude.com/docs/en/build-with-claude/batch-processing) can retain requests and replies up to 29 days. Only the five approved fields of newly invented material cross the provider boundary. Do not send key files, raw journals, project details or earlier outputs.
 
 The conservative byte comparison is $11.41958600 with 1,024 extra input tokens and all 512 outputs per call. It is a stress estimate. The second $12.60 allowance only applies if all counts also fit, prices hold and the full ledger is clear. With prior estimated use of $2.67199005 this would leave $34.72800995 unreserved under $50. Reconcile on actual usage. No new count or judgment at this offline stage.
+
+## Second formal attempt · fixed at 20:36 New York
+
+The [implementation](https://github.com/BrandeisPatrick/paper-frontdesk/commit/a930ca5bd486302ec84dd08b100f4d3b1f73fd67) and [repair protocol](https://github.com/BrandeisPatrick/paper-frontdesk/commit/bba096e4a9542bd4c7ee0e632530bb89c311501b) were fixed before counting. Two independent checks reproduced the 600 labels, 330 journal effects and histories, 1,800 five-field inputs, role-specific settings, fingerprints, boundary decisions and price calculation. Recurring forms of callback answers may offer cues. Queue acceptance records receipt by the team and never implies a person has answered. No case or label edits.
+
+The lead reconfirmed all three prior jobs ended, setup costs matched and no known outstanding usage. No invoice access. Provider counts at 20:35–20:36 matched 1,800/1,800 requests. Only the output cap was omitted from count parameters. Each job uses the [frozen bindings](#commitments) above.
+
+| Role | Counted calls | Inputs | Range |
+|---|---:|---:|---:|
+| Haiku 5.5 | 600 | 1,982,294 | 3,088–3,556 |
+| Haiku 4.5 | 600 | 1,420,975 | 2,211–2,565 |
+| Sonnet 5.6 | 600 | 1,782,494 | 2,755–3,223 |
+
+Counts with padding and maximum outputs cost $5.92521620. The $11.41958600 byte scenario is higher. A single $12.60 reservation was recorded before dispatch. Prior usage $2.67199005, other known liabilities $0, uncommitted $34.72800995. The measured file SHA-256 is `cbac1aa32a4262c6102d27df080f56da4bd1259798f1c7a12efe0a63575710ee`. Reservation SHA-256 is `f59ba918f7178aa55e1b46b4a66aa5661e491dba54a251f210ec84962a102479`. Count and execution helper SHA-256 digests are `71f7c138531db0f67eb804670ddc28c21b1845ab92d8f4b9ee9316cc709a42f9` and `9113e08c64a90046b403d1e09121a8630fa0bd05c97e8f3642b316083ebd50cb`.
+
+Designate this as the **only repair and second formal 2(a) attempt** under the [funding](../../plan/BUDGET-20261230.md) and [order](../../plan/ORDER-20261230.md) decisions. Maintain the [four thresholds and all holds](REPAIR.md). Check `original-2a-attempt-2` in the canonical private directory and honor all existing one-use markers. Do not repost after uncertainty. A second valid miss ends the study. No post hoc exclusion or reinterpretation.

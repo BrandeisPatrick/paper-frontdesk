@@ -40,3 +40,7 @@ Under the [implementation authority](../../AGENTS.md) only, replace the single d
 | Sonnet 5.6 | 600 | 5,045,185 | `c54c3da9b4a50d92fdcb8b3461aa32f3f8c67a9a746c486518e7840734080a8a` |
 
 Bind each envelope to its own one-use marker inside the same private attempt directory. Reconcile the original listing once more before delivery. Stop on any ambiguity. Require three distinct provider jobs, three complete 600-item captures, and the full original manifest, unique replies and gross ledger across all jobs before loading the key. No partial analysis, no repeated POST, no replacement cases and no new reservation. Record the coupling of judge and queue time as a limitation.
+
+### Delivery checks · 20:11 New York
+
+The [three-envelope collector](delivery.py) has no command-line launch. It shares the existing request, measured ledger, key, family and reservation hashes. The model-specific projections reassembled to the original 15,121,727 bytes. The prior rejection event digest was verified privately. [Seven new tests](test_delivery.py) exercise duplicate replies across jobs, changed reservations, wrong statuses, interrupted transfers, alternate jobs, swapped bodies, partial results and delayed key access. All 45 combined software tests passed. No synthetic software output counts as a result.

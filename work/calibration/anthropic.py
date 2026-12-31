@@ -56,6 +56,18 @@ def _json(data):
                       allow_nan=False)
 
 
+def generation_settings(model):
+    """Fixed output format. Power down optional reasoning on the first two."""
+    require(model in MODELS, "unrecognized model")
+    config = {"format": {"type": "json_schema", "schema": {
+        "type": "object", "properties": {"flag": {"type": "boolean"}},
+        "required": ["flag"], "additionalProperties": False}}}
+    if model == MODELS[2]:
+        config["effort"] = "low"
+    return {"output_config": config,
+            "thinking": {"type": "adaptive" if model == MODELS[2] else "disabled"}}
+
+
 def _rows(evidence, run_nonce, max_tokens):
     _check_id(run_nonce)
     require(type(max_tokens) is int and max_tokens > 0, "invalid output limit")
@@ -77,7 +89,8 @@ def _rows(evidence, run_nonce, max_tokens):
         contents.add(fingerprint)
         for model in MODELS:
             params = {"model": model, "max_tokens": max_tokens, "system": RUBRIC,
-                      "messages": [{"role": "user", "content": body}]}
+                      "messages": [{"role": "user", "content": body}],
+                      **generation_settings(model)}
             # The case, run, exact bytes, settings and model determine the join key.
             raw = _json([run_nonce, case.case_id, params]).encode()
             yield case.case_id, {"custom_id": sha256(raw).hexdigest(), "params": params}

@@ -47,6 +47,18 @@ class Offline(unittest.TestCase):
         return score(self.rows, self.reference if reference is None else reference, results,
                      **(SETTINGS | overrides))
 
+    def test_wire_settings(self):
+        for i, model in enumerate(MODELS):
+            params = self.batches[model][0]["params"]
+            config = params["output_config"]
+            self.assertEqual(config["format"]["type"], "json_schema")
+            self.assertEqual(config["format"]["schema"], {
+                "type": "object", "properties": {"flag": {"type": "boolean"}},
+                "required": ["flag"], "additionalProperties": False})
+            self.assertEqual(config.get("effort"), "low" if i == 2 else None)
+            self.assertEqual(params["thinking"]["type"], "adaptive" if i == 2 else "disabled")
+            self.assertNotIn("temperature", params)
+
     def test_blind_order_and_fields(self):
         orders = set()
         for batch in self.batches.values():

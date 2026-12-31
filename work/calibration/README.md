@@ -1,6 +1,23 @@
 # Anthropic calibration readiness
 
-30 December 2026 · [Owner direction](../../plan/CALIBRATION-20261230.md) · [Original 2](../../checkpoints/2-scoring.md) · $0 spent
+30 December 2026 · [Owner direction](../../plan/CALIBRATION-20261230.md) · [Original 2](../../checkpoints/2-scoring.md) · [Updated budget](../../plan/BUDGET-20261230.md)
+
+## Live interface checks · 30 December, 19:04–19:06 New York
+
+Three [token counts](https://platform.claude.com/docs/en/build-with-claude/token-counting) followed by three [Messages](https://platform.claude.com/docs/en/api/messages/create) calls returned the expected boolean on an isolated formatting instruction. No study example or source document was used. All three model names matched. The API reported batch and structured output support. Batch delivery and accuracy remain untested.
+
+| Exact identifier | Input | Output | Gross USD at standard rates |
+|---|---:|---:|---:|
+| claude-haiku-5-5 | 213 | 8 | 0.0000253 |
+| claude-haiku-4-5-20251001 | 158 | 8 | 0.000198 |
+| claude-sonnet-5-6 | 213 | 9 | 0.000516 |
+| **Total** | **584** | **25** | **0.0007393** |
+
+Gross metered estimate before possible credits or taxes, no invoice access. Allow up to 512 output tokens. Disable thinking on Haiku. Sonnet uses adaptive thinking and low effort. Use the same strict Boolean [schema and input fingerprint](anthropic.py) for all. Never infer agreement from this formatting exercise.
+
+The [Hugging Face catalog](https://router.huggingface.co/v1/models) listed Qwen3.8-27B with tools and FP8 via DeepInfra at $0.15/$1.875 per million input/output. Its first isolated tool request returned [HTTP 402](https://huggingface.co/docs/inference-providers/pricing). No response tokens or free route. This catalog also does not establish the backend weight revision. [RunPod v2](https://docs.runpod.io/api-reference-v2/overview) returned HTTP 200 for pod listing and 403 for GPU catalog read. The older management host failed at the network proxy. [Hosting Qwen](https://www.runpod.io/blog/qwen3-8-27b-runpod-serverless) would require deploying a GPU worker. Local resources include 16 GiB RAM and no GPU. No rental or credit purchase made. Keep the two controls and matched three practice rounds. Seek an explicit decision before any reordering.
+
+## Initial checks before the funding decision
 
 **Anthropic authentication verified on 30 December 2026.** The cloud HTTP secret `ANT_KEY` authenticated to the [model listing](https://platform.claude.com/docs/en/api/models/list). All three proposed identifiers below were listed, and the individual metadata requests returned HTTP 200 with the exact IDs. No inference, billing or batch capability was tested. No cases were sent.
 
@@ -25,7 +42,7 @@ The owner chose the provider for calibration. The following model versions, orde
 | Third and solo, `claude-sonnet-5-6` | $2 / $10 | 14,000 / 300 | $18.60 | $9.30 |
 | **Total** | | 1,800 requests | **$25.20** | **$12.60** |
 
-[Anthropic prices](https://platform.claude.com/docs/en/about-claude/pricing) and the [previous volume assumptions](../stats/ROUTES-20261230.md) give these estimates. All three must see the same relevant evidence. Historical token lengths are for cost sensitivity, without prescribing different evidence. At equal 8,500 inputs and 300 outputs per judge, batch cost is still $9.30. The AI limit is $9 for original 1–4 together. Keep rental funds separate.
+[Anthropic prices](https://platform.claude.com/docs/en/about-claude/pricing) and the [previous volume assumptions](../stats/ROUTES-20261230.md) give these estimates. All three must see the same relevant evidence. Historical token lengths are for cost sensitivity, without prescribing different evidence. At equal 8,500 inputs and 300 outputs per judge, batch cost is still $9.30. The original AI limit was $9 for 1–4 together. See the [dated exception](../../plan/BUDGET-20261230.md). Keep rental funds separate.
 
 For scale, replacing just the old 2(a) line in the earlier two-batch estimate leaves $5.531488 of other assumed work. At 300 output tokens including thinking, the illustrative break-even is 2,229 input tokens per judge per item. Equal 2,000-token inputs would give about $3.26 for 2(a) and $8.79 in combination. Repeating the entire 2(a) test once on fresh items would bring that illustration to $12.04. The estimates omit unresolved reading costs and other retries. They do not establish affordability or imply the old judges can be used without their own calibration. Never cut relevant evidence or sample size to meet this illustration. [Cache hits in batches](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) are uncertain and no savings are assumed. Batch processing may store data for up to 29 days.
 
@@ -43,4 +60,4 @@ python3 -B -m work.calibration.price
 python3 -B -m unittest work.calibration.test_anthropic
 ```
 
-Nine software tests passed using generated counters, including an all-disagreement case for the first two judges. They cover the numeric boundaries, keyed joins, response validation, separate program flags and price arithmetic. No live request, billing, calibration credit or study output.
+Ten software tests passed using generated counters, including an all-disagreement case for the first two judges. They cover the numeric boundaries, keyed joins, response validation, separate program flags and price arithmetic. These offline tests make no live requests and earn no calibration credit.

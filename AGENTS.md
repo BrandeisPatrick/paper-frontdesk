@@ -1,6 +1,6 @@
 # Rules for every agent who works here
 
-**Current scope, 30 December 2026.** Read the [calibration-only exception](plan/CALIBRATION-20261230.md), [approved business addendum](plan/PHASES-20261230.md), [current handoff](HANDOFF.md) and [dependency index](checkpoints/README.md). Use the account Research skill and current status here for phase checks. Preserve the original nine identifiers. Read the subsequent [calibration funding decision](plan/BUDGET-20261230.md) for the limited paid scope. No publication, other paid action, rental, training, external contact or private upload follows from these approvals.
+**Current scope, 30 December 2026.** Read the [calibration-only exception](plan/CALIBRATION-20261230.md), [approved business addendum](plan/PHASES-20261230.md), [current handoff](HANDOFF.md) and [dependency index](checkpoints/README.md). Use the account Research skill and current status here for phase checks. Preserve the original nine identifiers. Read the [calibration funding decision](plan/BUDGET-20261230.md) and [specific order change](plan/ORDER-20261230.md) before work. No publication, other paid action, rental, training, external contact or private upload follows from these approvals.
 
 Read this page, [HANDOFF.md](HANDOFF.md) (where we are, what is allowed now), [plan/GOAL.md](plan/GOAL.md), and the page of the current checkpoint. The rest only when you need it.
 

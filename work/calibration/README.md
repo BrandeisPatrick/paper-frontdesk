@@ -50,7 +50,7 @@ For scale, replacing just the old 2(a) line in the earlier two-batch estimate le
 
 1. Use the existing `ANT_KEY` binding only with `api.anthropic.com`. The verified configuration requires no rename. Keep keys out of files, logs and chat.
 2. Resolve which judge configuration the calibration will qualify. Three models from one developer may share mistakes. Their result cannot validate another panel. Keep the separate maker requirement for the literature review. Original 2(d) specifies Mistral for checking the key. Do not silently substitute a model. No change to Qwen, Gemini or subsequent study judgments.
-3. Preserve the three rounds on 60 practice items and freeze both controls. Establish the authorized private cases, reference quality, blinding, exact settings and response handling. Fix formal attempt status before scoring. No calibration set is ready. All six checks and the single repair remain unused.
+3. Preserve the three rounds on 60 practice items and freeze both controls. Establish the authorized private cases, reference quality, blinding, exact settings and response handling. Fix formal attempt status before scoring. The [synthetic drafts](PREPARATION.md) are unscored and require review. All six checks and the single repair remain unused.
 4. Verify permitted processing, retention, actual token counts including thinking, retries, later scoring and full remaining commitments. Even [free token counting](https://platform.claude.com/docs/en/build-with-claude/token-counting) would transmit data. Seek funding only against a complete estimate. Keep the existing holds in force.
 
 ## Reproduce offline

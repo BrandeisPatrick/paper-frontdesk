@@ -79,7 +79,7 @@ The readable list of all 1,905 papers kept: [paper/33-papers-kept.md](../paper/3
 
 ## Private: Hugging Face data set `BrandeisPatrick/front-desk-agents-private`
 
-Contains the earlier handover dataset described above. Its `MANIFEST.csv` lists the contents, sizes and checksums. It does not contain the new calibration archives or private manuscript. Use only authorized access.
+Contains the earlier handover dataset described above. Its `MANIFEST.csv` lists the contents, sizes and checksums. It does not contain the new calibration archives or manuscript recovery package. The reviewed working paper and aggregate reproduction files are [on the manuscripts draft branch](https://github.com/BrandeisPatrick/manuscripts/tree/223c0ed963fd34e59be406bd5985c2423a7f220c/frontdesk). Use only authorized access.
 
 ## Outside data the plan will use
 

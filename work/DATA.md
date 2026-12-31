@@ -2,6 +2,12 @@
 
 **30 December 2026 · current recovery scope.** Recent private evidence exists only in the authorized Frontdesk workspace. No public repository or previous private dataset contains it. Preserve the [first terminal archive](calibration/ATTEMPT-01.md), [second setup](calibration/ATTEMPT-02.md#commitments) and [second terminal archive](calibration/HOLD-02.md#private-recovery) separately. All were verified locally. The second attempt is held. Do not reissue requests, poll the closed jobs or open the answer key. The earlier inventories below describe their respective dates.
 
+### Held repair integrity check · 30 December 2026, 22:01 New York
+
+A [read-only check](calibration/verify_hold.py) verified the committed archive digest, the internal index, all 7,301 listed members in memory and the corresponding 7,301 working files. The fixed index covers the blind input and draw. The separate repair key and family file are outside this check. It reconstructs the three request bodies, checks original input counts individually against billed inputs, confirms the terminal records, validates response structure and enforces the previously published hashes, two anomalies and itemized costs. It never compares votes or processes a repair key. These checks cannot establish independent provider authenticity, the final invoice or whether anyone elsewhere viewed data.
+
+For recovery on this machine only, use the original private execution directory with the approved checkout on the Python import path. Run `python3 -B -m work.calibration.verify_hold` there. A mismatch requires investigation. Do not create a meter, read out the votes or change any capture. This verifies a [hold](calibration/HOLD-02.md), with no scoring decision. [Unit tests](calibration/test_verify_hold.py) exercise failures in invented fixtures. Only the lead ran the integrated private check.
+
 ## Historical inventory · 28 December 2026, 17:05 New York time
 
 The handover covers literature, frameworks and outside material, including the proposed 145-question public check. Our own test questions, model replies and study results do not exist. This inventory reports the previous handover. See [current access](../HANDOFF.md#limits-and-recovery) before relying on it.

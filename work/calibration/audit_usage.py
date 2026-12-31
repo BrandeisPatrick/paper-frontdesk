@@ -50,7 +50,9 @@ def receipt_chain(folder, ident, binding, raw):
                 and digest and end["response"] == digest, "transport digest or route mismatch")
 
 
-def inspect(root):
+def inspect(root, *, measured=None):
+    """Keep only format, billing and capture summaries, never votes or case IDs."""
+    reports = []
     require(not (root / "projection-meter").exists() and not (root / "score-02.json").exists(),
             "this audit is for an unscored hold")
     _expected(root, "reservation", RESERVATION)
@@ -58,6 +60,8 @@ def inspect(root):
     rows = _decode(_expected(root, "request", BODY))["requests"]
     expected = {r["custom_id"]: r["params"]["model"] for r in rows}
     require(len(rows) == len(expected) == SIZE * len(MODELS), "manifest mismatch")
+    if measured is not None:
+        require(set(measured) == set(expected), "missing or extra input measurements")
     jobs, messages = set(), set()
     total = D(0)
     for i, model in enumerate(MODELS):
@@ -106,15 +110,19 @@ def inspect(root):
                     0 < m <= OUTPUT_LIMIT and not any(usage.get(k) for k in (
                         "cache_creation_input_tokens", "cache_read_input_tokens",
                         "server_tool_use", "iterations")), "unexpected billing")
+            if measured is not None:
+                require(n == measured[row["custom_id"]], "input count differs from preflight")
             read += n
             written += m
             charge += per_call(model, n, m, batch=True)
+        reports.append((model, dict(invalid), read, written, charge, _hash(raw)))
         total += charge
         print(model, "format failures", dict(invalid), "tokens", read, written,
               "USD", charge, "raw sha256", _hash(raw))
     require(not expected and len(messages) == 1800 and len(jobs) == 3, "incomplete account")
     print("held run usage", total, "cumulative", total + PREVIOUS,
           "headroom", D(50) - total - PREVIOUS)
+    return tuple(reports)
 
 
 if __name__ == "__main__":

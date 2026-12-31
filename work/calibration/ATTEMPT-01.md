@@ -44,3 +44,11 @@ Bind each envelope to its own one-use marker inside the same private attempt dir
 ### Delivery checks · 20:11 New York
 
 The [three-envelope collector](delivery.py) has no command-line launch. It shares the existing request, measured ledger, key, family and reservation hashes. The model-specific projections reassembled to the original 15,121,727 bytes. The prior rejection event digest was verified privately. [Seven new tests](test_delivery.py) exercise duplicate replies across jobs, changed reservations, wrong statuses, interrupted transfers, alternate jobs, swapped bodies, partial results and delayed key access. All 45 combined software tests passed. No synthetic software output counts as a result.
+
+## Three confirmed jobs
+
+After the [delivery commitment](https://github.com/BrandeisPatrick/paper-frontdesk/commit/2990335c4ee12e0db99994becb5562a2bed78949), the complete listing still showed no original 1,800-item job. The projection plan was attached to the same reservation. The three disjoint jobs were each acknowledged exactly once, starting at 20:12:14, 20:12:20 and 20:12:25 New York. The provider returned three distinct identifiers, each with 600 processing. Keep the identifiers in private storage. No further creation requests.
+
+Only within the private Frontdesk execution root `authorized-2a-20261230/`, use the approved checkout on the Python import path, no bytecode and restrictive permissions. Inspect markers in `original-2a-attempt-1/envelope-{0,1,2}`. Use `python3 -B same_attempt.py poll` to read the existing jobs. The capture step requires all three successful terminal states. Do not analyze a partial or unreconciled capture. Use the existing collector, original reservation and latest private evidence. Never create replacement jobs. The admission-time recovery copy is historical and does not authorize repeating later actions.
+
+The private local admission snapshot `admitted-save/private.tar.gz` has SHA-256 `703606b3be99106cfe144b6702c260b1ea8637ff5cbb327850bef86d21b3bbd4`. The 7,927-file index SHA-256 is `448b7297517ead154462bbd8b9755b7aa1fece1b2d84ad34ab907b23ee1290f7`. All members were checked. No remote copy or final outcome implied.

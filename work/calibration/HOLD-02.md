@@ -10,6 +10,8 @@ The [first formal miss](RESULT-01.md) remains the only scored run. The second ru
 - The provider schema specifies required strings. It allows empty strings and whitespace. The [local check](basis.py) applies the stricter published rule. One response has an empty evidence field and a different response has only whitespace in the supported result field. The other 1,798 meet the format checks. A response can meet a format check and still be factually wrong.
 - During collection the first envelope validated, the second was quarantined intact and the third was separately retrieved for preservation. The trusted meter and scoring markers were never created. A [read-only audit](audit_usage.py) checked structure, IDs and costs, with no key access, agreement count, vote estimate or score. Its first local cost calculation rejected a job total passed to the per-request tariff. Applying the tariff to each request reproduced the complete ledger. No live retry.
 
+Two independent reviews reproduced all three transport records, 1,800 bindings, validation failures and charges without consulting outcomes or keys. A separate alignment check confirmed the hold. The read-only audit now verifies every logged request route and response digest, including the quarantined body. The entire audit reproduced with unchanged figures.
+
 ## Usage
 
 | Role | Input tokens | Output tokens | Gross USD estimate |

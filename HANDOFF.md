@@ -1,6 +1,6 @@
 # Frontdesk · handoff · 30 December 2026
 
-**Resume here. HOLD on original 2(a). One valid miss. The final repair has two format violations and no score. All jobs closed. Estimated $5.63956325 used of $50. Never resubmit.** Read the [new spending authority](plan/BUDGET-20261230.md), [calibration provider decision](plan/CALIBRATION-20261230.md), [approved phase addendum](plan/PHASES-20261230.md), [fixed business goal](plan/GOAL.md), [design](plan/DESIGN.md), [original gates](checkpoints/README.md), [decisions](log/decisions.md), [attempts](log/runs.md) and [unresolved definitions](plan/PENDING.md).
+**Resume here. HOLD on original 2(a). One valid miss. The final repair has two format violations and no score. All jobs closed and two independent audits complete. Estimated $5.63956325 used of $50. Never resubmit.** Read the [new spending authority](plan/BUDGET-20261230.md), [calibration provider decision](plan/CALIBRATION-20261230.md), [approved phase addendum](plan/PHASES-20261230.md), [fixed business goal](plan/GOAL.md), [design](plan/DESIGN.md), [original gates](checkpoints/README.md), [decisions](log/decisions.md), [attempts](log/runs.md) and [unresolved definitions](plan/PENDING.md).
 
 ## Where to resume
 

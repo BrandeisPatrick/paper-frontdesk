@@ -11,6 +11,7 @@ import sys
 from .anthropic import _vote, require
 from .basis import SUPPORT
 from .capture import _decode, _expected, _hash
+from .collector import BASE
 from .delivery import _identity, _total
 from .guard import OUTPUT_LIMIT
 from .price import MODELS, SIZE, per_call
@@ -19,6 +20,34 @@ from .repair import PREVIOUS
 BODY = "d8421d7e7a438271637966a93afe19eb8d2d3eb4bac084c0e1d4fdc0147b428a"
 RESERVATION = "f59ba918f7178aa55e1b46b4a66aa5661e491dba54a251f210ec84962a102479"
 PLAN = "506f13c5b80f1db149f45a12e328e0dc95433337cd0d49a4e0798b61c10a21c4"
+
+
+def receipt_chain(folder, ident, binding, raw):
+    events = sorted(folder.glob("event-*.start"))
+    require(len(events) == len(list(folder.glob("event-*.end"))) >= 3,
+            "unpaired transport event")
+    job = BASE + "/" + ident
+    statuses = sorted(folder.glob("status-*"))
+    require(len(statuses) == len(events) - 2, "unmatched status records")
+    for pos, item in enumerate(events):
+        start = _decode(item.read_bytes())
+        end = _decode(item.with_suffix(".end").read_bytes())
+        method, route, body = "GET", job, None
+        if pos == 0:
+            method, route, body = "POST", BASE, binding["body"]
+            digest = binding["ack"]
+        elif pos == len(events) - 1:
+            route += "/results"
+            digest = _hash(raw)
+        else:
+            status = statuses[pos - 1].read_bytes()
+            require(_identity(_decode(status)) == ident, "unexpected status binding")
+            if pos == len(events) - 2:
+                require(status == (folder / "terminal").read_bytes(), "terminal mismatch")
+            digest = _hash(status)
+        require(start["method"] == method and start["route_digest"] == _hash(route.encode())
+                and start["body"] == body and end["status"] == 200
+                and digest and end["response"] == digest, "transport digest or route mismatch")
 
 
 def inspect(root):
@@ -44,6 +73,7 @@ def inspect(root):
         files = list(folder.glob("unreconciled-*")) + list(folder.glob("results"))
         require(len(files) == 1, "unique raw response required")
         raw = files[0].read_bytes()
+        receipt_chain(folder, ident, binding, raw)
         if files[0].name == "results":
             require(_hash(raw) == _decode((folder / "receipt").read_bytes())["capture"],
                     "changed capture")

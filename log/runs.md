@@ -82,3 +82,4 @@ One line per run, also for failed runs. Lines are only added.
 | 30 Dec 2026, 20:14 | 2(a) A1-H45 settled | A1-H45-END | Terminal success | claude-haiku-4-5-20251001 | 2990335 | No new requests | 600 | 0 | 0.6485495 | 103 detections, 141 false flags | [Results](../work/calibration/RESULT-01.md) |
 | 30 Dec 2026, 20:14 | 2(a) A1-S56 settled | A1-S56-END | Terminal success | claude-sonnet-5-6 | 2990335 | No new requests | 600 | 0 | 1.932535 | 200 detections, 0 false flags | [Results](../work/calibration/RESULT-01.md) |
 | 30 Dec 2026, 20:20 | 2(a) verification | A1-READ | Offline ID and usage reconciliation | Same panel | 597f46e | No new requests | 1,800 read | 0 | 0 | Majority 178/200, 93/400. Miss | [Aggregate](../work/calibration/aggregate-01.json) |
+| 30 Dec 2026, 20:23 | 2(a) repair preparation | SIZE-02 | Neutral count-only transport check | Haiku 5.5 | 22a0a9c | 6.2 MB | No cases | 0 | 0 | HTTP 200. No new judgment | [Plan](../work/calibration/REPAIR.md) |

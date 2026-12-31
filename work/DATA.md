@@ -4,6 +4,12 @@ As of 28 December 2026, 17:05 New York time. A new file gets a line here when it
 
 The handover covers literature, frameworks and outside material, including the proposed 145-question public check. Our own test questions, model replies and study results do not exist. This inventory reports the previous handover. See [current access](../HANDOFF.md#limits-and-recovery) before relying on it.
 
+## 30 December 2026 · calibration and setup
+
+The private `../authorized-2a-20261230/` area contains isolated provider format results, invented practice handbooks, setup questions and synthetic judge examples. No open or sealed company is involved. [Preparation](calibration/PREPARATION.md) records earlier superseded drafts. The current offline copy is `prep-save-03/private.tar.gz` with archive SHA-256 `d7be51ee50c145d2d00bcfc23c2fdbd8ba51ff47938c0db18476093c367f1886`. Its 699-file index has SHA-256 `fbbb94b1c2f140bc4e5b268bce30b3b62689bef9fd58721e22f494e37a864b6a`. All members were checked against their originals. Local only. Use authorized private recovery if the machine is replaced. No uploads.
+
+Use `pending/draft4/` with `rev4/` and `setup-01/` with `setup-src/`. On a private copy, after verifying the digests, put the approved checkout on the Python import path. From that private area, `python3 -B rev4/verify.py pending/draft4`, `python3 -B rev4/preflight.py pending/draft4` and `python3 -B setup-src/audit.py setup-01 pending/draft4` only read existing evidence and print aggregate checks. Do not invoke the authoring or provider scripts during recovery. No private file in Git.
+
 ## 30 December 2026 · local evidence only
 
 These records are private siblings of the approved checkout, outside Git. They have not been uploaded to the data set. No real customer data, model output, study answer key or sealed case is needed for these checks.

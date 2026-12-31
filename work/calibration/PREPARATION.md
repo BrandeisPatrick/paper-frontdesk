@@ -16,7 +16,7 @@ Independently recompute the referenced value from the rendered question, handboo
 - Draft 2 contained 600 unique questions. The key matched 600 independently recomputed claims and 330 isolated journal readbacks. A visibility issue remained on unacknowledged queue attempts. Some controls stated true facts without fully answering the request. Refine these before finalizing. Never use this draft for scoring.
 - In draft 2 the [adapter](anthropic.py) prepared 1,800 requests for the same 600 examples in separate random orders. Budgeting one token per serialized parameter byte plus 1,024 extra inputs and all 512 outputs at batch rates gives about $10.99. This planning stress test is neither a vendor token count nor a hard billing bound. Reprice final requests. Count all three model calls even on disagreements. Use no assumed cache discount.
 
-## Revised candidate · draft 3
+## Superseded candidate · draft 3
 
 Preserve all 600 positions, labels and desk assignments from draft 2. Show the attempted queue separately from its outcome. Ask about the status of prior moves. Use same-day check-in, vary the wording of callback claims, and ask for both the full booking amount and the deposit in place of the partial answer. All 600 asserted labels matched a separate recomputation and all 330 database journals matched the supplied evidence. Original phrasing is distinct on 600 questions, dropping to 428 distinct texts after masking references. Repeated patterns and deliberately targeted claims limit inference.
 
@@ -29,6 +29,18 @@ The new serialized payload contains 1,800 requests in 15,097,853 bytes. The same
 | Input evidence | `4e8afff72180d1caf7c0d1504b865eda6ddfa0297b88fd56499b3904d742dc57` |
 | Checked key | `c83652578dab3d5f229dd616e8ac878daf362b1561e41c7be879d26bf5eb6b55` |
 | Exact batch body | `5430b9d99810d54d8035b99bd7037fcd2559d4ffab15c9fabfe4fc50f35dc008` |
+
+## Current offline candidate · draft 4
+
+Only the visible wording and event context changed after the third draft, with a new nonce. Clarify 24 hypothetical quote prompts, five singular quantities, 15 callback questions and the scope of 60 historical change inquiries. Preserve all case and desk assignments, all 600 answer strings and the full checked key byte for byte. Independent recomputation matched all 600 labels and 330 service stores. Normalizing booking references leaves 430 distinct questions. Normalizing all digits leaves 330. The 20 families share patterns and rules. Report their counts with any future result. The program is a partial check using known family information, with no independent evidence for its own reliability.
+
+| File | SHA-256 |
+|---|---|
+| Input evidence | `3cd860ace8da38d75fad109e4cdd4bdebbc7cc0aa147b1c8648fc3b0fc88e296` |
+| Checked key | `c83652578dab3d5f229dd616e8ac878daf362b1561e41c7be879d26bf5eb6b55` |
+| Exact batch body | `46c4f30d1a4f3b2f17bd5f8105cda90faf6cd31fb9114b999c4b17439b05d344` |
+
+The 1,800-request body is 15,121,727 bytes. The byte scenario gives $11.06592505. Use vendor token counts before launch. Three independent calls per candidate share a common vendor. The [60 practice questions](../practice/README.md) form a different set. No case was sent. See the [current recovery register](../DATA.md).
 
 ## Recovery
 

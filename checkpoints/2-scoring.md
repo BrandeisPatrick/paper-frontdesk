@@ -42,6 +42,8 @@ Two fresh critics check the result before the decision.
 
 **30 December 2026 · (a) first attempt missed.** [Verified results](../work/calibration/RESULT-01.md). The panel found 178/200 and flagged 93/400. The third alone found 200/200 and flagged 0/400. No results for (b)–(f).
 
+**30 December 2026 · (a) second attempt held.** All 1,800 replies arrived. Two blank required fields blocked the scoring procedure before key release. [Unscored attempt and cost](../work/calibration/HOLD-02.md).
+
 ## Decision
 
 Empty. Next checkpoint: [3. Is there anything to fix?](3-problem.md)
@@ -49,3 +51,5 @@ Empty. Next checkpoint: [3. Is there anything to fix?](3-problem.md)
 **30 December 2026 · setup only.** The separate [local instrument](../work/tracecheck/RESULT.md) matched 8/8 fixed traces at $0. Independent reviews and a separate alignment check verified the scope. No test (a)–(f) attempted. No repair consumed. Calibration remains blocked on access, budget and unresolved definitions. No authority to advance to 3.
 
 **30 December 2026 · first valid miss of (a).** Investigate a single repair on fresh cases under the existing rule. Keep all thresholds. A second failure of (a) stops the study. No advance to 3.
+
+**30 December 2026 · hold.** Retain the first miss. No second verdict, automatic retry, or advance. Owner disposition required.

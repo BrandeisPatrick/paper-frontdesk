@@ -70,3 +70,7 @@ Designate this as the **only repair and second formal 2(a) attempt** under the [
 After the [remote commitment](https://github.com/BrandeisPatrick/paper-frontdesk/commit/f6ed37ac6ddb96e4b30d4bfd0862a3ab70feade0), the provider admitted Haiku 5.5 at 20:37:09, Haiku 4.5 at 20:37:12 and Sonnet 5.6 at 20:37:15 New York. Exactly 600 processing each with three distinct bindings. No further creation requests. The private plan digest is `506f13c5b80f1db149f45a12e328e0dc95433337cd0d49a4e0798b61c10a21c4`.
 
 Within the original private Frontdesk execution root with the approved checkout on the Python path and restrictive permissions, read only with `python3 -B repair_proc.py read`. Inspect the existing receipt and terminal markers before any recovery. Capture only after all three ended with all replies successful. Reconcile every message and cost before loading labels. A missing or failed item or any uncertainty blocks scoring. Never re-arm or resend. The local admission archive `r02-admitted/private.tar.gz` SHA-256 is `f56a4c4e08fbf435e3324836f388f75e348971003442f78a5926633cb1496cf6`. All 7,910 indexed files verified, index SHA-256 `ece67f3743df4a775ee35827353317011404b6e4a5779022723eb2cb54fefe53`. No private uploads.
+
+## Closed for delivery, held for analysis
+
+[Terminal state and costs](HOLD-02.md). All three jobs ended. No more collection or submission. Do not use the earlier instructions to proceed. The original second-attempt meter cannot be certified and no scoring key was loaded.

@@ -53,3 +53,5 @@ Empty. Next checkpoint: [3. Is there anything to fix?](3-problem.md)
 **30 December 2026 · first valid miss of (a).** Investigate a single repair on fresh cases under the existing rule. Keep all thresholds. A second failure of (a) stops the study. No advance to 3.
 
 **30 December 2026 · hold.** Retain the first miss. No second verdict, automatic retry, or advance. Owner disposition required.
+
+**1 January 2027 · before outcome access.** Owner delegated the pending procedural choice. The lead adopted the [separate eligibility amendment](../plan/ELIGIBILITY-20270101.md) for (a) only. Keep the original format failure. Freeze and verify the reviewed reader before any comparison. No score or advance yet.

@@ -1,6 +1,6 @@
 # Anthropic calibration readiness
 
-1 January 2027 · [Eligibility amendment](../../plan/ELIGIBILITY-20270101.md) · [Offline procedure and tests](READBACK-02.md). The notes below record the earlier hold.
+1 January 2027 · [Amended result](RESULT-02.md) · [Eligibility amendment](../../plan/ELIGIBILITY-20270101.md) · [Offline procedure and tests](READBACK-02.md). The notes below record the earlier hold.
 
 30 December 2026 · [Owner direction](../../plan/CALIBRATION-20261230.md) · [Original 2](../../checkpoints/2-scoring.md) · [Updated budget](../../plan/BUDGET-20261230.md)
 

@@ -44,6 +44,8 @@ Two fresh critics check the result before the decision.
 
 **30 December 2026 · (a) second attempt held.** All 1,800 replies arrived. Two blank required fields blocked the scoring procedure before key release. [Unscored attempt and cost](../work/calibration/HOLD-02.md).
 
+**1 January 2027 · (a) amended analysis.** The recorded majority detected 199/200 errors but flagged 10/400 correct answers. The third judge found 200/200 and flagged 3/400. No choice of the two disputed votes can reduce ten false alarms to four. [Full result and limitations](../work/calibration/RESULT-02.md). The original format failure remains.
+
 ## Decision
 
 Empty. Next checkpoint: [3. Is there anything to fix?](3-problem.md)
@@ -55,3 +57,5 @@ Empty. Next checkpoint: [3. Is there anything to fix?](3-problem.md)
 **30 December 2026 · hold.** Retain the first miss. No second verdict, automatic retry, or advance. Owner disposition required.
 
 **1 January 2027 · before outcome access.** Owner delegated the pending procedural choice. The lead adopted the [separate eligibility amendment](../plan/ELIGIBILITY-20270101.md) for (a) only. Keep the original format failure. Freeze and verify the reviewed reader before any comparison. No score or advance yet.
+
+**1 January 2027 · stop.** After two independent result checks and a separate goal check, record a second valid miss under the [specific amendment](../plan/ELIGIBILITY-20270101.md). No attempts remain. Phase 1 ended early. No results for (b)–(f), no advance to 3 and no Phase 2. The earlier unamended format rejection stands.

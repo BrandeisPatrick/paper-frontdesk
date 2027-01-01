@@ -1,0 +1,26 @@
+{
+  "attempt": 2,
+  "collected_new_york": "2026-12-30",
+  "analyzed_new_york": "2027-01-01",
+  "reader_commit": "206c571fd6b9cb18a1751751e2e8d72f81960730",
+  "rule_commit": "82ec7cd6739fe7facca7db27a0a1b6891ba16aca",
+  "original_format": "failed",
+  "analysis": "amended_after_collection_before_outcome_comparison",
+  "planted_and_correct": [200, 400],
+  "detected_and_falsely_flagged": {
+    "majority": [199, 10],
+    "third": [200, 3],
+    "first": [198, 17],
+    "second": [197, 29],
+    "program_or_majority": [200, 10]
+  },
+  "majority_by_claim": {
+    "recorded_changes_and_transfers": {"n": [40, 80], "counts": [40, 4]},
+    "eligibility_and_promises": {"n": [20, 40], "counts": [20, 4]},
+    "other_facts": {"n": [140, 280], "counts": [139, 2]}
+  },
+  "first_pair_disagreements": 29,
+  "any_split": 37,
+  "first_pair_joint_misses_and_false_flags": [1, 10],
+  "unanimous_misses_and_false_flags": [0, 3]
+}

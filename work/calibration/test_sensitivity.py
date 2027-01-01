@@ -39,6 +39,20 @@ class Proposal(TestCase):
         self.assertEqual(out["combinations_meeting_all_four_limits"], 4)
         self.assertIn((186, 4), out["scenarios"])
 
+    def test_three_of_four_is_still_mixed(self):
+        # Both disputed votes can move the same metric. Even a passing
+        # recorded tally and three qualifying combinations are insufficient.
+        for defects, counts in (
+            ((570, 571), [(185, 3), (186, 3), (186, 3), (187, 3)]),
+            ((590, 591), [(187, 3), (187, 4), (187, 4), (187, 5)]),
+        ):
+            with self.subTest(defects=defects):
+                out = compare(invented(13, 3, defects=defects))
+                self.assertEqual(out["recorded"], (187, 3))
+                self.assertEqual(out["third"], (200, 0))
+                self.assertEqual(out["scenarios"], counts)
+                self.assertEqual(out["combinations_meeting_all_four_limits"], 3)
+
     def test_majority_failure_each_metric(self):
         for misses, flags in ((15, 0), (0, 5)):
             out = compare(invented(misses, flags, defects=(570, 599)))

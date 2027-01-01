@@ -105,3 +105,4 @@ What was done, what surprised us. Only add lines at the end, never edit. A mista
 
 ## 1 January 2027 · New York
 - 17:26 Confirmed the clean branch at 6ecaa61, all 15 prior locks, main at 5976a25 and presence of the private practice and recovery directories. Recorded the direct delegation for the previously reviewed option. No examination of held evidence. Original calibration, cost and format rulings preserved. Next prepare and independently review a separate offline reader.
+- 17:31 Prepared a separate reader after the rule was fixed at 82ec7cd. Verified the pre-run source hash and family meanings without opening held votes or labels. Two independent assessments found no blocking issue in the method or reader. Kept recorded outcomes distinct from eligibility and guarantees. The 25 targeted checks and the complete 69-test offline suite passed. No private readback at this point.

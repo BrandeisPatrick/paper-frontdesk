@@ -1,6 +1,6 @@
 # Frontdesk · handoff · 1 January 2027, New York
 
-**Resume here. [Specific eligibility decision](plan/ELIGIBILITY-20270101.md) made before outcome access. One valid miss. Repair format failure preserved and unscored pending reader freeze. All jobs closed. Estimated $5.63956325 used of $50. Never resubmit.** Read the [spending authority](plan/BUDGET-20261230.md), [calibration provider decision](plan/CALIBRATION-20261230.md), [approved phase addendum](plan/PHASES-20261230.md), [fixed business goal](plan/GOAL.md), [design](plan/DESIGN.md), [original gates](checkpoints/README.md), [decisions](log/decisions.md), [attempts](log/runs.md) and [unresolved definitions](plan/PENDING.md).
+**Resume here. [Specific eligibility decision](plan/ELIGIBILITY-20270101.md) made before outcome access. One valid miss. Repair format failure preserved and reader frozen for the separate amended analysis. All jobs closed. Estimated $5.63956325 used of $50. Never resubmit.** Read the [spending authority](plan/BUDGET-20261230.md), [calibration provider decision](plan/CALIBRATION-20261230.md), [approved phase addendum](plan/PHASES-20261230.md), [fixed business goal](plan/GOAL.md), [design](plan/DESIGN.md), [original gates](checkpoints/README.md), [decisions](log/decisions.md), [attempts](log/runs.md) and [unresolved definitions](plan/PENDING.md).
 
 ## Where to resume
 
@@ -18,7 +18,7 @@ The [supplement](work/review/CP1-supplement.md) accounts for all the additional 
 
 **Next · Phase 1 Evaluation, original 2(a).** Keep the [first formal miss](work/calibration/RESULT-01.md) and [format failure](work/calibration/HOLD-02.md). The sole repair returned 1,800 votes. Two required explanations were blank. No attempt remains.
 
-The owner delegated the [specific pending decision](work/calibration/OPTIONS-02.md#owner-decision--31-december-2026-new-york). The lead adopted the [four-combination rule](plan/ELIGIBILITY-20270101.md) before seeing outcomes. Keep votes and key closed until independent review, freeze and remote verification of the separate offline reader and tests. Then reconcile all original evidence before joining. Hold on any discrepancy. No service testing or Phase 2 advance follows.
+The owner delegated the [specific pending decision](work/calibration/OPTIONS-02.md#owner-decision--31-december-2026-new-york). The lead adopted the [four-combination rule](plan/ELIGIBILITY-20270101.md) before seeing outcomes. Two new independent reviewers checked the [offline reader and procedure](work/calibration/READBACK-02.md). All 69 offline tests passed. No repair outcome or key access at this freeze. Verify the remote commit and check for any existing private start or result before proceeding. Reconcile original evidence before joining. Hold on any discrepancy. No service testing or Phase 2 advance follows.
 
 **Checked without held evidence.** Two fresh independent reviewers examined the proposal. A separate alignment check confirmed the hold. All [ten synthetic tests](work/calibration/test_sensitivity.py) passed, including an example where three of four combinations qualify and the result must remain inconclusive. These tests provide no information about the actual repair. The [earlier recovery check](work/DATA.md#held-repair-integrity-check--30-december-2026-2201-new-york) supplied no score.
 

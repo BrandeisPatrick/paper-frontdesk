@@ -1,5 +1,7 @@
 # Data and result files
 
+**1 January 2027 · limited exception to the historical hold below.** [Locked eligibility](../plan/ELIGIBILITY-20270101.md) and [separate readback](calibration/READBACK-02.md) govern the sole amended analysis. Check first for `amendment-20270101/` in the existing private practice root. Keep the original files and quarantined reply unchanged. No new collection or private transfer.
+
 **30 December 2026 · current recovery scope.** Recent private evidence exists only in the authorized Frontdesk workspace. No public repository or previous private dataset contains it. Preserve the [first terminal archive](calibration/ATTEMPT-01.md), [second setup](calibration/ATTEMPT-02.md#commitments) and [second terminal archive](calibration/HOLD-02.md#private-recovery) separately. All were verified locally. The second attempt is held. Do not reissue requests, poll the closed jobs or open the answer key. The earlier inventories below describe their respective dates.
 
 ### Held repair integrity check · 30 December 2026, 22:01 New York

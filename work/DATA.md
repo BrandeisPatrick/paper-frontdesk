@@ -1,5 +1,7 @@
 # Data and result files
 
+**January review copy.** See [draft and evidence recovery](../HANDOFF.md#draft-and-evidence-recovery) for the local PDF, source ZIP, checksums and public December edition. The new source bundle contains only the paper and public aggregate evidence. No raw captures or keys are required to reproduce the figures.
+
 **1 January 2027 · amended analysis complete.** [Locked eligibility](../plan/ELIGIBILITY-20270101.md) and [separate readback](calibration/READBACK-02.md) govern the [reported totals](calibration/RESULT-02.md). In the private practice root, `amendment-20270101/` holds an exclusive start record at `206c571`, internal aggregates and a completion record binding their SHA-256. The public [arithmetic check](calibration/check_aggregate_02.py) needs none of those files. Original files and quarantined reply remain unchanged. Keep the private records local. Do not repeat, collect or transfer.
 
 **30 December 2026 · current recovery scope.** Recent private evidence exists only in the authorized Frontdesk workspace. No public repository or previous private dataset contains it. Preserve the [first terminal archive](calibration/ATTEMPT-01.md), [second setup](calibration/ATTEMPT-02.md#commitments) and [second terminal archive](calibration/HOLD-02.md#private-recovery) separately. All were verified locally. The second attempt is held. Do not reissue requests, poll the closed jobs or open the answer key. The earlier inventories below describe their respective dates.

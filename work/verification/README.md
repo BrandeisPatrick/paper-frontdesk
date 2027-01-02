@@ -11,7 +11,7 @@
 
 ## Execution record requirements
 
-The sole authorized invocation is `timeout 60s python3 -I -B -S work/verification/verify.py` from the project root, using a clean Python 3.12 environment after the verified software freeze. The receipt is created exclusively at `work/verification/V1.jsonl`. Keep even a partial file. An absent receipt cannot authorize a replacement if dispatch occurred. Record the process outcome separately.
+**Historical execution complete.** The [one dispatch](V1.launch) used `timeout 60s python3 -I -B -S work/verification/verify.py` from the project root with Python 3.12.14 after the verified software freeze. The [saved receipt](V1.jsonl) and [reviewed result](RESULT.md) close this exercise. No replay. The reporting shell anomaly and observed process outcome are documented separately.
 
 Read-only integrity checks from the project root use `sha256sum -c work/verification/V1.sha256` and `python3 -B work/check_locks.py 5976a25`. Check the ledger and remote commit first. Neither command runs the software exercise.
 

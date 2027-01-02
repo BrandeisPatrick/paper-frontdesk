@@ -61,3 +61,5 @@ Empty. Next checkpoint: [3. Is there anything to fix?](3-problem.md)
 **1 January 2027 · stop.** After two independent result checks and a separate goal check, record a second valid miss under the [specific amendment](../plan/ELIGIBILITY-20270101.md). No attempts remain. Phase 1 ended early. No results for (b)–(f), no advance to 3 and no Phase 2. The earlier unamended format rejection stands.
 
 **1 January 2027 · after closure.** The [alternative design](../work/review/verification-design.md) and [local software protocol](../work/verification/PROTOCOL.md) have no calibration credit. No change to the verdict or remaining attempts.
+
+**1 January 2027 · software only.** [V1](../work/verification/RESULT.md) met its symbolic requirements. No scoring of prose or service and no new attempt at 2(a).

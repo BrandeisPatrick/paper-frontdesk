@@ -1,0 +1,9 @@
+V1 one local dispatch, no retry
+spec 5aa7bccb2ab404b305afbd76723047ca8d74a6cc
+code 40287f9f4d009ba8d1dd210b837126831de01284
+timeout 60s python3 -I -B -S work/verification/verify.py
+launch_utc=2027-01-02T04:12:23.923699647Z
+end_utc=2027-01-02T04:12:24.028520351Z
+process_exit=0
+process_elapsed_ns=100377471
+7b316e9268ca8c5721008815304056229d2d776cd21093533967830cd81a0a10  work/verification/V1.jsonl

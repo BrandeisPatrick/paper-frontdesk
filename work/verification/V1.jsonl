@@ -1,0 +1,5 @@
+{"planned": {"A.integrity": 24, "A.literals": 96, "A.omissions": 24, "A.records": 24, "B.integrity": 12, "B.pair": 256, "B.single": 16, "C.length": 2, "C.mixed": 3, "C.patterns": 1024, "C.slots": 40}, "python": "3.12.14", "start": "V1", "utc": "2027-01-02T04:12:24.009747+00:00"}
+{"cumulative": {"A.integrity": 24, "A.literals": 96, "A.omissions": 24, "A.records": 24}, "finished": "actions", "mismatches": 0, "utc": "2027-01-02T04:12:24.011881+00:00"}
+{"cumulative": {"A.integrity": 24, "A.literals": 96, "A.omissions": 24, "A.records": 24, "B.integrity": 12, "B.pair": 256, "B.single": 16}, "finished": "routing", "mismatches": 0, "utc": "2027-01-02T04:12:24.013649+00:00"}
+{"cumulative": {"A.integrity": 24, "A.literals": 96, "A.omissions": 24, "A.records": 24, "B.integrity": 12, "B.pair": 256, "B.single": 16, "C.length": 2, "C.mixed": 3, "C.patterns": 1024, "C.slots": 40}, "finished": "groups", "mismatches": 0, "utc": "2027-01-02T04:12:24.016852+00:00"}
+{"completed": 1521, "elapsed_ns": 7190220, "exception": null, "intended_exit": 0, "mismatches": 0, "missing": {}, "utc": "2027-01-02T04:12:24.016916+00:00"}

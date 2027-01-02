@@ -6,7 +6,7 @@ Do five general-purpose frameworks help a service desk give fewer false answers 
 
 The [first miss](work/calibration/RESULT-01.md), [original format failure](work/calibration/HOLD-02.md) and [public arithmetic check](work/calibration/check_aggregate_02.py) are preserved. [Earlier working paper](https://github.com/BrandeisPatrick/manuscripts/blob/223c0ed963fd34e59be406bd5985c2423a7f220c/frontdesk/paper.pdf) predates the amendment. Its unscored status describes December only. The [initial literature screen](work/review/CP1-supplement.md) and [local instrumentation](work/tracecheck/RESULT.md) cannot answer which framework to buy.
 
-**Separate methods work.** The [verification proposal](work/review/verification-design.md) distinguishes what a service actually did from what the customer was told. The [local software protocol](work/verification/PROTOCOL.md) tests logic on abstract symbols only. It cannot qualify a scorer, reopen the study or select a product.
+**Separate methods work.** The [verification proposal](work/review/verification-design.md) distinguishes what a service actually did from what the customer was told. The [local check](work/verification/RESULT.md) matched 1,521 symbolic expectations in three separate components. It cannot qualify a scorer, reopen the study or select a product.
 
 ## Where to start
 

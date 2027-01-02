@@ -1,0 +1,9 @@
+I1 one local software dispatch, no retry
+plan 07372d13c0af7a49c93770a1c23ec62e728e14d0
+I1A and software c223f22753a7f7ec6bbef2599842e577b001e580
+timeout 60s python3 -I -B -S work/bridge/check_interface.py
+launch_utc=2027-01-02T04:24:10.572201371Z
+end_utc=2027-01-02T04:24:10.673186101Z
+process_exit=0
+process_elapsed_ns=95550621
+bf395e9333c5f51f87e4004aadbc6d8b677e8c6a17672afcc27bfaf39630755c  work/bridge/I1.jsonl

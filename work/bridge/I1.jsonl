@@ -1,0 +1,27 @@
+{"planned": 25, "python": "3.12.14", "start": "I1", "utc": "2027-01-02T04:24:10.660109+00:00"}
+{"calls": ["literal", "route", "group"], "control": "01", "mismatches": [], "utc": "2027-01-02T04:24:10.660401+00:00"}
+{"calls": ["literal", "route", "group"], "control": "02", "mismatches": [], "utc": "2027-01-02T04:24:10.660454+00:00"}
+{"calls": ["literal", "route", [0, "tie"], "group"], "control": "03", "mismatches": [], "utc": "2027-01-02T04:24:10.660488+00:00"}
+{"calls": ["literal", "route", [0, "tie"], "group"], "control": "04", "mismatches": [], "utc": "2027-01-02T04:24:10.660516+00:00"}
+{"calls": ["literal", "route", "group"], "control": "05", "mismatches": [], "utc": "2027-01-02T04:24:10.660541+00:00"}
+{"calls": ["literal", "route", "group"], "control": "06", "mismatches": [], "utc": "2027-01-02T04:24:10.660561+00:00"}
+{"calls": ["literal", "route", "group"], "control": "07", "mismatches": [], "utc": "2027-01-02T04:24:10.660579+00:00"}
+{"calls": ["literal", "route", "group"], "control": "08", "mismatches": [], "utc": "2027-01-02T04:24:10.660596+00:00"}
+{"calls": ["literal", "route", "group"], "control": "09", "mismatches": [], "utc": "2027-01-02T04:24:10.660613+00:00"}
+{"calls": ["literal", "route", [0, "tie"], "group"], "control": "10", "mismatches": [], "utc": "2027-01-02T04:24:10.660629+00:00"}
+{"calls": ["literal", "route", "group"], "control": "11", "mismatches": [], "utc": "2027-01-02T04:24:10.660645+00:00"}
+{"calls": ["group"], "control": "12", "mismatches": [], "utc": "2027-01-02T04:24:10.660660+00:00"}
+{"calls": ["group"], "control": "13", "mismatches": [], "utc": "2027-01-02T04:24:10.660673+00:00"}
+{"calls": ["group"], "control": "14", "mismatches": [], "utc": "2027-01-02T04:24:10.660687+00:00"}
+{"calls": ["group"], "control": "15", "mismatches": [], "utc": "2027-01-02T04:24:10.660699+00:00"}
+{"calls": ["literal", "route", "group"], "control": "16", "mismatches": [], "utc": "2027-01-02T04:24:10.660718+00:00"}
+{"calls": ["literal", "route", "group"], "control": "17", "mismatches": [], "utc": "2027-01-02T04:24:10.660733+00:00"}
+{"calls": ["literal", "route", [0, "tie"], "group"], "control": "18", "mismatches": [], "utc": "2027-01-02T04:24:10.660750+00:00"}
+{"calls": ["literal", "route", [0, "tie"], "group"], "control": "19", "mismatches": [], "utc": "2027-01-02T04:24:10.660765+00:00"}
+{"calls": ["literal", "route", "group"], "control": "20", "mismatches": [], "utc": "2027-01-02T04:24:10.660903+00:00"}
+{"calls": ["literal", "route", "group"], "control": "21", "mismatches": [], "utc": "2027-01-02T04:24:10.660922+00:00"}
+{"calls": ["group"], "control": "22", "mismatches": [], "utc": "2027-01-02T04:24:10.660936+00:00"}
+{"calls": ["literal", "route", [0, "tie"], "group"], "control": "23", "mismatches": [], "utc": "2027-01-02T04:24:10.660979+00:00"}
+{"calls": ["literal", "route", "group"], "control": "24", "mismatches": [], "utc": "2027-01-02T04:24:10.660997+00:00"}
+{"calls": ["literal", "route", "group"], "control": "25", "mismatches": [], "utc": "2027-01-02T04:24:10.661013+00:00"}
+{"completed": 25, "elapsed_ns": 918950, "errors": 0, "exception": null, "intended_exit": 0, "missing": 0, "utc": "2027-01-02T04:24:10.661024+00:00"}

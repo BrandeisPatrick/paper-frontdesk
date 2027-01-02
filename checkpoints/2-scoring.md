@@ -59,3 +59,5 @@ Empty. Next checkpoint: [3. Is there anything to fix?](3-problem.md)
 **1 January 2027 · before outcome access.** Owner delegated the pending procedural choice. The lead adopted the [separate eligibility amendment](../plan/ELIGIBILITY-20270101.md) for (a) only. Keep the original format failure. Freeze and verify the reviewed reader before any comparison. No score or advance yet.
 
 **1 January 2027 · stop.** After two independent result checks and a separate goal check, record a second valid miss under the [specific amendment](../plan/ELIGIBILITY-20270101.md). No attempts remain. Phase 1 ended early. No results for (b)–(f), no advance to 3 and no Phase 2. The earlier unamended format rejection stands.
+
+**1 January 2027 · after closure.** The [alternative design](../work/review/verification-design.md) and [local software protocol](../work/verification/PROTOCOL.md) have no calibration credit. No change to the verdict or remaining attempts.
